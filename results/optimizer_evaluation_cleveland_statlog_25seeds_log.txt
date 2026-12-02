@@ -1,0 +1,2840 @@
+>> evaluate_optimizers
+
+======================================================
+   STARTING EVALUATION FOR: CLEVELAND
+======================================================
+
+=== SEED 1 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5501 | Feats:  6 | Radius: 0.39
+Gen  2 | Best Fit:  1.6002 | Feats:  7 | Radius: 0.66
+Gen  3 | Best Fit:  1.6211 | Feats:  4 | Radius: 0.63
+Gen  4 | Best Fit:  1.6277 | Feats:  6 | Radius: 0.34
+Gen  5 | Best Fit:  1.6277 | Feats:  6 | Radius: 0.34
+Gen  6 | Best Fit:  1.6277 | Feats:  6 | Radius: 0.34
+Gen  7 | Best Fit:  1.6692 | Feats:  5 | Radius: 0.88
+Gen  8 | Best Fit:  1.6692 | Feats:  5 | Radius: 0.88
+Gen  9 | Best Fit:  1.6692 | Feats:  5 | Radius: 0.88
+Gen 10 | Best Fit:  1.6692 | Feats:  5 | Radius: 0.88
+
+Extracting Best Configuration...
+Best Fit = 1.6692 | Feats = 5 | Params = [0.88, 1.94, 0.54, 0.27]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.584          -1.463        0
+    1              20          -1.584          -1.099        0
+    2              30          -1.613          -1.221        0
+    3              40          -1.613          -1.456        1
+    4              50          -1.628          -1.552        0
+    5              60          -1.643           -1.54        0
+    6              70          -1.668          -1.567        0
+    7              80          -1.681          -1.548        0
+    8              90          -1.681          -1.597        1
+    9             100          -1.681          -1.474        2
+   10             110          -1.681          -1.609        3
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6812 | Feats = 5 | Params = [1.00, 2.00, 0.87, 0.48]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7020 | Feats:  3 | Q: 0.70
+Gen  2 | Best Fit:  1.7020 | Feats:  3 | Q: 0.42
+Gen  3 | Best Fit:  1.7020 | Feats:  3 | Q: 0.25
+Gen  4 | Best Fit:  1.7020 | Feats:  3 | Q: 0.15
+Gen  5 | Best Fit:  1.7020 | Feats:  3 | Q: 0.09
+Gen  6 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  6 | Best Fit:  1.7020 | Feats:  3 | Q: 0.05
+Gen  7 | Best Fit:  1.7020 | Feats:  3 | Q: 0.03
+Gen  8 | Best Fit:  1.7020 | Feats:  3 | Q: 0.02
+Gen  9 | DISPERSAL TRIGGERED (Q=0.01)
+Gen  9 | Best Fit:  1.7020 | Feats:  3 | Q: 0.01
+Gen 10 | Best Fit:  1.7020 | Feats:  3 | Q: 0.01
+
+Extracting Best Configuration...
+Best Fit = 1.7020 | Feats = 3 | Params = [0.91, 0.76, 0.65, 0.11]
+  RS   -> Acc: 0.7458, AUC: 0.8420, F1: 0.7170
+  PSO  -> Acc: 0.7627, AUC: 0.8779, F1: 0.7407
+  QSDO -> Acc: 0.7458, AUC: 0.7795, F1: 0.7368
+
+=== SEED 2 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5232 | Feats:  6 | Radius: 0.39
+Gen  2 | Best Fit:  1.5548 | Feats:  3 | Radius: 0.40
+Gen  3 | Best Fit:  1.6529 | Feats:  6 | Radius: 0.86
+Gen  4 | Best Fit:  1.6623 | Feats:  7 | Radius: 0.21
+Gen  5 | Best Fit:  1.6623 | Feats:  7 | Radius: 0.21
+Gen  6 | Best Fit:  1.6623 | Feats:  7 | Radius: 0.21
+Gen  7 | Best Fit:  1.6623 | Feats:  7 | Radius: 0.21
+Gen  8 | Best Fit:  1.6623 | Feats:  7 | Radius: 0.21
+Gen  9 | Best Fit:  1.6623 | Feats:  7 | Radius: 0.21
+Gen 10 | Best Fit:  1.6623 | Feats:  7 | Radius: 0.21
+
+Extracting Best Configuration...
+Best Fit = 1.6623 | Feats = 7 | Params = [0.21, 1.85, 0.76, 0.38]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10           -1.58          -1.496        0
+    1              20           -1.58          -1.082        0
+    2              30          -1.592          -1.269        0
+    3              40          -1.683          -1.404        0
+    4              50          -1.683          -1.448        1
+    5              60          -1.683          -1.416        2
+    6              70          -1.683          -1.592        3
+    7              80          -1.689          -1.499        0
+    8              90          -1.695          -1.543        0
+    9             100          -1.695          -1.505        1
+   10             110          -1.695           -1.61        2
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6949 | Feats = 6 | Params = [0.98, 2.00, 0.61, 0.41]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7054 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.7792 | Feats:  4 | Q: 0.82
+Gen  3 | Best Fit:  1.7792 | Feats:  4 | Q: 0.49
+Gen  4 | Best Fit:  1.7792 | Feats:  4 | Q: 0.30
+Gen  5 | Best Fit:  1.8129 | Feats:  5 | Q: 0.58
+Gen  6 | Best Fit:  1.8129 | Feats:  5 | Q: 0.35
+Gen  7 | Best Fit:  1.8129 | Feats:  5 | Q: 0.21
+Gen  8 | Best Fit:  1.8465 | Feats:  5 | Q: 0.52
+Gen  9 | Best Fit:  1.8465 | Feats:  5 | Q: 0.31
+Gen 10 | Best Fit:  1.8465 | Feats:  5 | Q: 0.19
+
+Extracting Best Configuration...
+Best Fit = 1.8465 | Feats = 5 | Params = [0.91, 2.00, 0.87, 0.50]
+  RS   -> Acc: 0.7966, AUC: 0.8611, F1: 0.7857
+  PSO  -> Acc: 0.7627, AUC: 0.8507, F1: 0.7308
+  QSDO -> Acc: 0.7119, AUC: 0.8333, F1: 0.6667
+
+=== SEED 3 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.4847 | Feats:  3 | Radius: 0.97
+Gen  2 | Best Fit:  1.5126 | Feats:  4 | Radius: 0.74
+Gen  3 | Best Fit:  1.6342 | Feats:  4 | Radius: 0.70
+Gen  4 | Best Fit:  1.6342 | Feats:  4 | Radius: 0.70
+Gen  5 | Best Fit:  1.6342 | Feats:  4 | Radius: 0.70
+Gen  6 | Best Fit:  1.6342 | Feats:  4 | Radius: 0.70
+Gen  7 | Best Fit:  1.6342 | Feats:  4 | Radius: 0.70
+Gen  8 | Best Fit:  1.6342 | Feats:  4 | Radius: 0.70
+Gen  9 | Best Fit:  1.6342 | Feats:  4 | Radius: 0.70
+Gen 10 | Best Fit:  1.6342 | Feats:  4 | Radius: 0.70
+
+Extracting Best Configuration...
+Best Fit = 1.6342 | Feats = 4 | Params = [0.70, 1.07, 0.53, 0.28]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.607          -1.471        0
+    1              20          -1.607          -1.052        0
+    2              30          -1.624          -1.119        0
+    3              40          -1.641          -1.373        0
+    4              50          -1.641          -1.357        1
+    5              60          -1.641          -1.352        2
+    6              70          -1.641          -1.518        3
+    7              80          -1.641          -1.495        4
+    8              90          -1.641          -1.393        5
+    9             100          -1.641          -1.405        6
+   10             110          -1.641          -1.536        7
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6408 | Feats = 6 | Params = [0.98, 1.76, 0.86, 0.49]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7839 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.7839 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.7839 | Feats:  5 | Q: 0.25
+Gen  4 | Best Fit:  1.7839 | Feats:  5 | Q: 0.15
+Gen  5 | Best Fit:  1.7839 | Feats:  5 | Q: 0.09
+Gen  6 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  6 | Best Fit:  1.7839 | Feats:  5 | Q: 0.05
+Gen  7 | Best Fit:  1.8001 | Feats:  6 | Q: 0.43
+Gen  8 | Best Fit:  1.8001 | Feats:  6 | Q: 0.26
+Gen  9 | Best Fit:  1.8079 | Feats:  5 | Q: 0.56
+Gen 10 | Best Fit:  1.8079 | Feats:  5 | Q: 0.33
+
+Extracting Best Configuration...
+Best Fit = 1.8079 | Feats = 5 | Params = [0.71, 1.88, 0.82, 0.44]
+  RS   -> Acc: 0.7627, AUC: 0.8478, F1: 0.7407
+  PSO  -> Acc: 0.7797, AUC: 0.8426, F1: 0.7719
+  QSDO -> Acc: 0.7627, AUC: 0.8108, F1: 0.7308
+
+=== SEED 4 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5038 | Feats:  5 | Radius: 0.51
+Gen  2 | Best Fit:  1.5166 | Feats:  3 | Radius: 0.40
+Gen  3 | Best Fit:  1.6401 | Feats:  5 | Radius: 0.88
+Gen  4 | Best Fit:  1.6401 | Feats:  5 | Radius: 0.88
+Gen  5 | Best Fit:  1.6401 | Feats:  5 | Radius: 0.88
+Gen  6 | Best Fit:  1.6401 | Feats:  5 | Radius: 0.88
+Gen  7 | Best Fit:  1.6401 | Feats:  5 | Radius: 0.88
+Gen  8 | Best Fit:  1.6401 | Feats:  5 | Radius: 0.88
+Gen  9 | Best Fit:  1.6401 | Feats:  5 | Radius: 0.88
+Gen 10 | Best Fit:  1.6401 | Feats:  5 | Radius: 0.88
+
+Extracting Best Configuration...
+Best Fit = 1.6401 | Feats = 5 | Params = [0.88, 1.65, 0.72, 0.36]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.593          -1.439        0
+    1              20          -1.593          -1.026        0
+    2              30          -1.593          -1.333        1
+    3              40           -1.65          -1.444        0
+    4              50           -1.65          -1.556        1
+    5              60           -1.65          -1.529        2
+    6              70           -1.65          -1.473        3
+    7              80           -1.65          -1.529        4
+    8              90          -1.659          -1.476        0
+    9             100          -1.668          -1.604        0
+   10             110          -1.668          -1.445        1
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6679 | Feats = 5 | Params = [1.00, 2.00, 0.84, 0.50]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.6583 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.6583 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.7216 | Feats:  6 | Q: 0.65
+Gen  4 | Best Fit:  1.7216 | Feats:  6 | Q: 0.39
+Gen  5 | Best Fit:  1.7216 | Feats:  6 | Q: 0.23
+Gen  6 | Best Fit:  1.7216 | Feats:  6 | Q: 0.14
+Gen  7 | Best Fit:  1.7216 | Feats:  6 | Q: 0.08
+Gen  8 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  8 | Best Fit:  1.7216 | Feats:  6 | Q: 0.05
+Gen  9 | Best Fit:  1.7268 | Feats:  6 | Q: 0.43
+Gen 10 | Best Fit:  1.7268 | Feats:  6 | Q: 0.26
+
+Extracting Best Configuration...
+Best Fit = 1.7268 | Feats = 6 | Params = [0.99, 1.53, 0.73, 0.10]
+  RS   -> Acc: 0.7797, AUC: 0.8426, F1: 0.7347
+  PSO  -> Acc: 0.8305, AUC: 0.8704, F1: 0.8214
+  QSDO -> Acc: 0.8644, AUC: 0.8785, F1: 0.8462
+
+=== SEED 5 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5609 | Feats:  6 | Radius: 0.25
+Gen  2 | Best Fit:  1.6112 | Feats:  7 | Radius: 0.66
+Gen  3 | Best Fit:  1.6320 | Feats:  4 | Radius: 0.70
+Gen  4 | Best Fit:  1.6320 | Feats:  4 | Radius: 0.70
+Gen  5 | Best Fit:  1.6320 | Feats:  4 | Radius: 0.70
+Gen  6 | Best Fit:  1.6320 | Feats:  4 | Radius: 0.70
+Gen  7 | Best Fit:  1.6320 | Feats:  4 | Radius: 0.70
+Gen  8 | Best Fit:  1.6320 | Feats:  4 | Radius: 0.70
+Gen  9 | Best Fit:  1.6320 | Feats:  4 | Radius: 0.70
+Gen 10 | Best Fit:  1.6320 | Feats:  4 | Radius: 0.70
+
+Extracting Best Configuration...
+Best Fit = 1.6320 | Feats = 4 | Params = [0.70, 1.07, 0.53, 0.28]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.606          -1.464        0
+    1              20          -1.606          -1.046        0
+    2              30          -1.606          -1.376        1
+    3              40          -1.606          -1.403        2
+    4              50          -1.613          -1.409        0
+    5              60          -1.613          -1.383        1
+    6              70          -1.617          -1.477        0
+    7              80          -1.648           -1.45        0
+    8              90          -1.648          -1.495        1
+    9             100          -1.651          -1.471        0
+   10             110          -1.651          -1.571        1
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6509 | Feats = 4 | Params = [0.90, 2.00, 0.65, 0.27]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.5784 | Feats:  6 | Q: 0.70
+Gen  2 | Best Fit:  1.5870 | Feats:  3 | Q: 0.82
+Gen  3 | Best Fit:  1.5870 | Feats:  3 | Q: 0.49
+Gen  4 | Best Fit:  1.5870 | Feats:  3 | Q: 0.30
+Gen  5 | Best Fit:  1.5870 | Feats:  3 | Q: 0.18
+Gen  6 | Best Fit:  1.5870 | Feats:  3 | Q: 0.11
+Gen  7 | DISPERSAL TRIGGERED (Q=0.06)
+Gen  7 | Best Fit:  1.5870 | Feats:  3 | Q: 0.06
+Gen  8 | Best Fit:  1.5870 | Feats:  3 | Q: 0.04
+Gen  9 | Best Fit:  1.5870 | Feats:  3 | Q: 0.02
+Gen 10 | Best Fit:  1.5947 | Feats:  4 | Q: 0.41
+
+Extracting Best Configuration...
+Best Fit = 1.5947 | Feats = 4 | Params = [0.69, 0.50, 0.87, 0.12]
+  RS   -> Acc: 0.7797, AUC: 0.8744, F1: 0.7547
+  PSO  -> Acc: 0.7627, AUC: 0.8316, F1: 0.7308
+  QSDO -> Acc: 0.7119, AUC: 0.7465, F1: 0.7018
+
+=== SEED 6 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.4805 | Feats:  3 | Radius: 0.97
+Gen  2 | Best Fit:  1.5162 | Feats:  7 | Radius: 0.66
+Gen  3 | Best Fit:  1.6047 | Feats:  5 | Radius: 0.88
+Gen  4 | Best Fit:  1.6047 | Feats:  5 | Radius: 0.88
+Gen  5 | Best Fit:  1.6047 | Feats:  5 | Radius: 0.88
+Gen  6 | Best Fit:  1.6047 | Feats:  5 | Radius: 0.88
+Gen  7 | Best Fit:  1.6047 | Feats:  5 | Radius: 0.88
+Gen  8 | Best Fit:  1.6047 | Feats:  5 | Radius: 0.88
+Gen  9 | Best Fit:  1.6047 | Feats:  5 | Radius: 0.88
+Gen 10 | Best Fit:  1.6047 | Feats:  5 | Radius: 0.88
+
+Extracting Best Configuration...
+Best Fit = 1.6047 | Feats = 5 | Params = [0.88, 1.65, 0.72, 0.36]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.572          -1.438        0
+    1              20          -1.572          -1.014        0
+    2              30          -1.572          -1.069        1
+    3              40          -1.642          -1.171        0
+    4              50          -1.642          -1.357        1
+    5              60          -1.642          -1.531        2
+    6              70          -1.642          -1.292        3
+    7              80          -1.642          -1.353        4
+    8              90          -1.642          -1.296        5
+    9             100          -1.642          -1.529        6
+   10             110          -1.642          -1.575        7
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6423 | Feats = 7 | Params = [1.00, 2.00, 0.54, 0.50]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.6803 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.6803 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.6803 | Feats:  5 | Q: 0.25
+Gen  4 | Best Fit:  1.6803 | Feats:  5 | Q: 0.15
+Gen  5 | Best Fit:  1.6803 | Feats:  5 | Q: 0.09
+Gen  6 | Best Fit:  1.6846 | Feats:  4 | Q: 0.45
+Gen  7 | Best Fit:  1.6846 | Feats:  4 | Q: 0.27
+Gen  8 | Best Fit:  1.6846 | Feats:  4 | Q: 0.16
+Gen  9 | Best Fit:  1.6881 | Feats:  4 | Q: 0.50
+Gen 10 | Best Fit:  1.6881 | Feats:  4 | Q: 0.30
+
+Extracting Best Configuration...
+Best Fit = 1.6881 | Feats = 4 | Params = [0.82, 1.06, 0.64, 0.29]
+  RS   -> Acc: 0.8136, AUC: 0.9109, F1: 0.8000
+  PSO  -> Acc: 0.8644, AUC: 0.9109, F1: 0.8462
+  QSDO -> Acc: 0.8644, AUC: 0.8756, F1: 0.8519
+
+=== SEED 7 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5215 | Feats:  5 | Radius: 0.51
+Gen  2 | Best Fit:  1.6028 | Feats:  7 | Radius: 0.66
+Gen  3 | Best Fit:  1.6173 | Feats:  5 | Radius: 0.88
+Gen  4 | Best Fit:  1.6173 | Feats:  5 | Radius: 0.88
+Gen  5 | Best Fit:  1.6173 | Feats:  5 | Radius: 0.88
+Gen  6 | Best Fit:  1.6173 | Feats:  5 | Radius: 0.88
+Gen  7 | Best Fit:  1.6173 | Feats:  5 | Radius: 0.88
+Gen  8 | Best Fit:  1.6173 | Feats:  5 | Radius: 0.88
+Gen  9 | Best Fit:  1.6173 | Feats:  5 | Radius: 0.88
+Gen 10 | Best Fit:  1.6173 | Feats:  5 | Radius: 0.88
+
+Extracting Best Configuration...
+Best Fit = 1.6173 | Feats = 5 | Params = [0.88, 1.65, 0.72, 0.36]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.607          -1.467        0
+    1              20          -1.607          -1.197        0
+    2              30          -1.607          -1.245        1
+    3              40          -1.652          -1.474        0
+    4              50          -1.652          -1.578        1
+    5              60          -1.652          -1.551        2
+    6              70          -1.657          -1.622        0
+    7              80          -1.657          -1.616        1
+    8              90          -1.658          -1.586        0
+    9             100          -1.658          -1.595        1
+   10             110          -1.658          -1.513        2
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6584 | Feats = 7 | Params = [0.97, 2.00, 0.71, 0.50]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.6856 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.6856 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.6856 | Feats:  5 | Q: 0.25
+Gen  4 | Best Fit:  1.6856 | Feats:  5 | Q: 0.15
+Gen  5 | Best Fit:  1.6856 | Feats:  5 | Q: 0.09
+Gen  6 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  6 | Best Fit:  1.6856 | Feats:  5 | Q: 0.05
+Gen  7 | Best Fit:  1.6856 | Feats:  5 | Q: 0.03
+Gen  8 | Best Fit:  1.6856 | Feats:  5 | Q: 0.02
+Gen  9 | DISPERSAL TRIGGERED (Q=0.01)
+Gen  9 | Best Fit:  1.6856 | Feats:  5 | Q: 0.01
+Gen 10 | Best Fit:  1.6856 | Feats:  5 | Q: 0.01
+
+Extracting Best Configuration...
+Best Fit = 1.6856 | Feats = 5 | Params = [0.76, 1.68, 0.77, 0.45]
+  RS   -> Acc: 0.7627, AUC: 0.8420, F1: 0.7200
+  PSO  -> Acc: 0.8136, AUC: 0.8588, F1: 0.7660
+  QSDO -> Acc: 0.8136, AUC: 0.8536, F1: 0.7556
+
+=== SEED 8 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5152 | Feats:  5 | Radius: 0.51
+Gen  2 | Best Fit:  1.6152 | Feats:  3 | Radius: 0.40
+Gen  3 | Best Fit:  1.6331 | Feats:  6 | Radius: 0.86
+Gen  4 | Best Fit:  1.6331 | Feats:  6 | Radius: 0.86
+Gen  5 | Best Fit:  1.6447 | Feats:  7 | Radius: 0.99
+Gen  6 | Best Fit:  1.6447 | Feats:  7 | Radius: 0.99
+Gen  7 | Best Fit:  1.6447 | Feats:  7 | Radius: 0.99
+Gen  8 | Best Fit:  1.6447 | Feats:  7 | Radius: 0.99
+Gen  9 | Best Fit:  1.6447 | Feats:  7 | Radius: 0.99
+Gen 10 | Best Fit:  1.6447 | Feats:  7 | Radius: 0.99
+
+Extracting Best Configuration...
+Best Fit = 1.6447 | Feats = 7 | Params = [0.99, 1.23, 0.57, 0.38]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.578          -1.497        0
+    1              20          -1.581           -1.23        0
+    2              30           -1.61          -1.524        0
+    3              40           -1.61          -1.505        1
+    4              50           -1.61           -1.54        2
+    5              60           -1.61          -1.551        3
+    6              70          -1.623           -1.56        0
+    7              80          -1.639          -1.538        0
+    8              90          -1.639          -1.527        1
+    9             100          -1.639          -1.563        2
+   10             110          -1.648          -1.565        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6479 | Feats = 7 | Params = [0.97, 2.00, 0.50, 0.38]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7520 | Feats:  6 | Q: 0.70
+Gen  2 | Best Fit:  1.7520 | Feats:  6 | Q: 0.42
+Gen  3 | Best Fit:  1.7520 | Feats:  6 | Q: 0.25
+Gen  4 | Best Fit:  1.7520 | Feats:  6 | Q: 0.15
+Gen  5 | Best Fit:  1.7520 | Feats:  6 | Q: 0.09
+Gen  6 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  6 | Best Fit:  1.7520 | Feats:  6 | Q: 0.05
+Gen  7 | Best Fit:  1.7520 | Feats:  6 | Q: 0.03
+Gen  8 | Best Fit:  1.7520 | Feats:  6 | Q: 0.02
+Gen  9 | DISPERSAL TRIGGERED (Q=0.01)
+Gen  9 | Best Fit:  1.7520 | Feats:  6 | Q: 0.01
+Gen 10 | Best Fit:  1.7713 | Feats:  9 | Q: 0.41
+
+Extracting Best Configuration...
+Best Fit = 1.7713 | Feats = 9 | Params = [0.98, 0.83, 0.74, 0.50]
+  RS   -> Acc: 0.7458, AUC: 0.8183, F1: 0.7059
+  PSO  -> Acc: 0.8305, AUC: 0.8646, F1: 0.8000
+  QSDO -> Acc: 0.7627, AUC: 0.8715, F1: 0.7200
+
+=== SEED 9 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5254 | Feats:  6 | Radius: 0.39
+Gen  2 | Best Fit:  1.6288 | Feats:  7 | Radius: 0.66
+Gen  3 | Best Fit:  1.6288 | Feats:  7 | Radius: 0.66
+Gen  4 | Best Fit:  1.6288 | Feats:  7 | Radius: 0.66
+Gen  5 | Best Fit:  1.6288 | Feats:  7 | Radius: 0.66
+Gen  6 | Best Fit:  1.6321 | Feats:  7 | Radius: 0.56
+Gen  7 | Best Fit:  1.6321 | Feats:  7 | Radius: 0.56
+Gen  8 | Best Fit:  1.6321 | Feats:  7 | Radius: 0.56
+Gen  9 | Best Fit:  1.6321 | Feats:  7 | Radius: 0.56
+Gen 10 | Best Fit:  1.6321 | Feats:  7 | Radius: 0.56
+
+Extracting Best Configuration...
+Best Fit = 1.6321 | Feats = 7 | Params = [0.56, 1.42, 0.64, 0.35]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.641          -1.472        0
+    1              20          -1.641          -1.043        0
+    2              30          -1.641          -1.228        1
+    3              40           -1.66          -1.424        0
+    4              50           -1.66          -1.583        1
+    5              60          -1.672          -1.601        0
+    6              70          -1.672          -1.482        1
+    7              80          -1.672          -1.567        2
+    8              90          -1.672          -1.593        3
+    9             100          -1.677          -1.651        0
+   10             110          -1.677          -1.563        1
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6771 | Feats = 7 | Params = [1.00, 2.00, 0.81, 0.50]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7209 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.7209 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.7209 | Feats:  5 | Q: 0.25
+Gen  4 | Best Fit:  1.7209 | Feats:  5 | Q: 0.15
+Gen  5 | Best Fit:  1.7209 | Feats:  5 | Q: 0.09
+Gen  6 | Best Fit:  1.7317 | Feats:  6 | Q: 0.45
+Gen  7 | Best Fit:  1.7317 | Feats:  6 | Q: 0.27
+Gen  8 | Best Fit:  1.7317 | Feats:  6 | Q: 0.16
+Gen  9 | Best Fit:  1.7317 | Feats:  6 | Q: 0.10
+Gen 10 | DISPERSAL TRIGGERED (Q=0.06)
+Gen 10 | Best Fit:  1.7317 | Feats:  6 | Q: 0.06
+
+Extracting Best Configuration...
+Best Fit = 1.7317 | Feats = 6 | Params = [1.00, 1.68, 0.74, 0.50]
+  RS   -> Acc: 0.8475, AUC: 0.8507, F1: 0.8235
+  PSO  -> Acc: 0.7966, AUC: 0.8796, F1: 0.7692
+  QSDO -> Acc: 0.7797, AUC: 0.8530, F1: 0.7547
+
+=== SEED 10 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5193 | Feats:  5 | Radius: 0.51
+Gen  2 | Best Fit:  1.6072 | Feats:  7 | Radius: 0.66
+Gen  3 | Best Fit:  1.6072 | Feats:  7 | Radius: 0.66
+Gen  4 | Best Fit:  1.6072 | Feats:  7 | Radius: 0.66
+Gen  5 | Best Fit:  1.6072 | Feats:  7 | Radius: 0.66
+Gen  6 | Best Fit:  1.6072 | Feats:  7 | Radius: 0.66
+Gen  7 | Best Fit:  1.6270 | Feats:  5 | Radius: 0.88
+Gen  8 | Best Fit:  1.6384 | Feats:  7 | Radius: 0.69
+Gen  9 | Best Fit:  1.6384 | Feats:  7 | Radius: 0.69
+Gen 10 | Best Fit:  1.6384 | Feats:  7 | Radius: 0.69
+
+Extracting Best Configuration...
+Best Fit = 1.6384 | Feats = 7 | Params = [0.69, 1.85, 0.68, 0.32]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.565          -1.477        0
+    1              20          -1.565          -1.153        0
+    2              30          -1.578          -1.262        0
+    3              40          -1.602          -1.436        0
+    4              50          -1.606          -1.516        0
+    5              60          -1.606          -1.379        1
+    6              70          -1.646          -1.401        0
+    7              80          -1.646          -1.462        1
+    8              90          -1.646          -1.464        2
+    9             100          -1.655          -1.562        0
+   10             110          -1.684          -1.444        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6839 | Feats = 8 | Params = [0.72, 2.00, 0.86, 0.50]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.6289 | Feats:  4 | Q: 0.70
+Gen  2 | Best Fit:  1.6289 | Feats:  4 | Q: 0.42
+Gen  3 | Best Fit:  1.7071 | Feats:  4 | Q: 0.65
+Gen  4 | Best Fit:  1.7071 | Feats:  4 | Q: 0.39
+Gen  5 | Best Fit:  1.7071 | Feats:  4 | Q: 0.23
+Gen  6 | Best Fit:  1.7436 | Feats:  5 | Q: 0.54
+Gen  7 | Best Fit:  1.7436 | Feats:  5 | Q: 0.32
+Gen  8 | Best Fit:  1.7436 | Feats:  5 | Q: 0.19
+Gen  9 | Best Fit:  1.7436 | Feats:  5 | Q: 0.12
+Gen 10 | DISPERSAL TRIGGERED (Q=0.07)
+Gen 10 | Best Fit:  1.7436 | Feats:  5 | Q: 0.07
+
+Extracting Best Configuration...
+Best Fit = 1.7436 | Feats = 5 | Params = [0.77, 1.71, 0.67, 0.10]
+  RS   -> Acc: 0.7288, AUC: 0.8368, F1: 0.7143
+  PSO  -> Acc: 0.7458, AUC: 0.8090, F1: 0.7170
+  QSDO -> Acc: 0.7288, AUC: 0.7917, F1: 0.6364
+
+=== SEED 11 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.4791 | Feats:  6 | Radius: 0.25
+Gen  2 | Best Fit:  1.5810 | Feats:  3 | Radius: 0.40
+Gen  3 | Best Fit:  1.6053 | Feats:  6 | Radius: 0.86
+Gen  4 | Best Fit:  1.6053 | Feats:  6 | Radius: 0.86
+Gen  5 | Best Fit:  1.6053 | Feats:  6 | Radius: 0.86
+Gen  6 | Best Fit:  1.6053 | Feats:  6 | Radius: 0.86
+Gen  7 | Best Fit:  1.6053 | Feats:  6 | Radius: 0.86
+Gen  8 | Best Fit:  1.6115 | Feats:  7 | Radius: 0.55
+Gen  9 | Best Fit:  1.6115 | Feats:  7 | Radius: 0.55
+Gen 10 | Best Fit:  1.6115 | Feats:  7 | Radius: 0.55
+
+Extracting Best Configuration...
+Best Fit = 1.6115 | Feats = 7 | Params = [0.55, 1.93, 0.51, 0.31]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.616          -1.477        0
+    1              20          -1.616          -1.333        0
+    2              30          -1.616          -1.253        1
+    3              40          -1.639          -1.552        0
+    4              50          -1.653          -1.534        0
+    5              60          -1.653          -1.492        1
+    6              70          -1.653          -1.445        2
+    7              80          -1.653          -1.547        3
+    8              90          -1.655          -1.624        0
+    9             100          -1.655          -1.465        1
+   10             110          -1.655          -1.427        2
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6549 | Feats = 6 | Params = [1.00, 2.00, 0.90, 0.50]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7298 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.7298 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.7298 | Feats:  5 | Q: 0.25
+Gen  4 | Best Fit:  1.7298 | Feats:  5 | Q: 0.15
+Gen  5 | Best Fit:  1.7298 | Feats:  5 | Q: 0.09
+Gen  6 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  6 | Best Fit:  1.7298 | Feats:  5 | Q: 0.05
+Gen  7 | Best Fit:  1.7298 | Feats:  5 | Q: 0.03
+Gen  8 | Best Fit:  1.7298 | Feats:  5 | Q: 0.02
+Gen  9 | DISPERSAL TRIGGERED (Q=0.01)
+Gen  9 | Best Fit:  1.7298 | Feats:  5 | Q: 0.01
+Gen 10 | Best Fit:  1.7298 | Feats:  5 | Q: 0.01
+
+Extracting Best Configuration...
+Best Fit = 1.7298 | Feats = 5 | Params = [0.67, 2.00, 0.80, 0.46]
+  RS   -> Acc: 0.8136, AUC: 0.8600, F1: 0.8070
+  PSO  -> Acc: 0.8136, AUC: 0.8796, F1: 0.8070
+  QSDO -> Acc: 0.8136, AUC: 0.8924, F1: 0.7925
+
+=== SEED 12 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5047 | Feats:  6 | Radius: 0.25
+Gen  2 | Best Fit:  1.5611 | Feats:  3 | Radius: 0.40
+Gen  3 | Best Fit:  1.5900 | Feats:  6 | Radius: 0.86
+Gen  4 | Best Fit:  1.6053 | Feats:  7 | Radius: 0.21
+Gen  5 | Best Fit:  1.6102 | Feats:  7 | Radius: 0.99
+Gen  6 | Best Fit:  1.6102 | Feats:  7 | Radius: 0.99
+Gen  7 | Best Fit:  1.6102 | Feats:  7 | Radius: 0.99
+Gen  8 | Best Fit:  1.6102 | Feats:  7 | Radius: 0.99
+Gen  9 | Best Fit:  1.6102 | Feats:  7 | Radius: 0.99
+Gen 10 | Best Fit:  1.6102 | Feats:  7 | Radius: 0.99
+
+Extracting Best Configuration...
+Best Fit = 1.6102 | Feats = 7 | Params = [0.99, 1.23, 0.57, 0.38]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.595          -1.461        0
+    1              20          -1.595           -1.08        0
+    2              30          -1.595          -1.241        1
+    3              40           -1.65          -1.429        0
+    4              50          -1.661          -1.377        0
+    5              60          -1.661          -1.483        1
+    6              70          -1.661          -1.393        2
+    7              80          -1.661          -1.412        3
+    8              90           -1.67           -1.59        0
+    9             100          -1.673          -1.576        0
+   10             110          -1.673          -1.637        1
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6732 | Feats = 5 | Params = [0.68, 2.00, 0.88, 0.38]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7928 | Feats:  6 | Q: 0.70
+Gen  2 | Best Fit:  1.8021 | Feats:  7 | Q: 0.82
+Gen  3 | Best Fit:  1.8763 | Feats:  6 | Q: 0.89
+Gen  4 | Best Fit:  1.8763 | Feats:  6 | Q: 0.54
+Gen  5 | Best Fit:  1.8763 | Feats:  6 | Q: 0.32
+Gen  6 | Best Fit:  1.8763 | Feats:  6 | Q: 0.19
+Gen  7 | Best Fit:  1.8763 | Feats:  6 | Q: 0.12
+Gen  8 | DISPERSAL TRIGGERED (Q=0.07)
+Gen  8 | Best Fit:  1.8763 | Feats:  6 | Q: 0.07
+Gen  9 | Best Fit:  1.8763 | Feats:  6 | Q: 0.04
+Gen 10 | Best Fit:  1.8763 | Feats:  6 | Q: 0.02
+
+Extracting Best Configuration...
+Best Fit = 1.8763 | Feats = 6 | Params = [0.60, 2.00, 0.73, 0.50]
+  RS   -> Acc: 0.8475, AUC: 0.9294, F1: 0.8163
+  PSO  -> Acc: 0.8305, AUC: 0.9039, F1: 0.7826
+  QSDO -> Acc: 0.8305, AUC: 0.8854, F1: 0.7917
+
+=== SEED 13 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5078 | Feats:  3 | Radius: 0.97
+Gen  2 | Best Fit:  1.5078 | Feats:  3 | Radius: 0.97
+Gen  3 | Best Fit:  1.5763 | Feats:  6 | Radius: 0.86
+Gen  4 | Best Fit:  1.5763 | Feats:  6 | Radius: 0.86
+Gen  5 | Best Fit:  1.5763 | Feats:  6 | Radius: 0.86
+Gen  6 | Best Fit:  1.5763 | Feats:  6 | Radius: 0.86
+Gen  7 | Best Fit:  1.5763 | Feats:  6 | Radius: 0.86
+Gen  8 | Best Fit:  1.5976 | Feats:  7 | Radius: 0.55
+Gen  9 | Best Fit:  1.5976 | Feats:  7 | Radius: 0.55
+Gen 10 | Best Fit:  1.5976 | Feats:  7 | Radius: 0.55
+
+Extracting Best Configuration...
+Best Fit = 1.5976 | Feats = 7 | Params = [0.55, 1.93, 0.51, 0.31]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.547          -1.414        0
+    1              20          -1.547          -1.108        0
+    2              30          -1.586          -1.205        0
+    3              40          -1.593          -1.476        0
+    4              50          -1.613          -1.461        0
+    5              60          -1.613          -1.365        1
+    6              70          -1.613          -1.525        2
+    7              80          -1.617          -1.427        0
+    8              90          -1.617          -1.441        1
+    9             100          -1.617          -1.386        2
+   10             110          -1.623          -1.583        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6229 | Feats = 6 | Params = [0.77, 2.00, 0.85, 0.46]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7349 | Feats:  4 | Q: 0.70
+Gen  2 | Best Fit:  1.7612 | Feats:  5 | Q: 0.82
+Gen  3 | Best Fit:  1.7612 | Feats:  5 | Q: 0.49
+Gen  4 | Best Fit:  1.7944 | Feats:  5 | Q: 0.70
+Gen  5 | Best Fit:  1.7944 | Feats:  5 | Q: 0.42
+Gen  6 | Best Fit:  1.8215 | Feats:  3 | Q: 0.65
+Gen  7 | Best Fit:  1.8215 | Feats:  3 | Q: 0.39
+Gen  8 | Best Fit:  1.8215 | Feats:  3 | Q: 0.23
+Gen  9 | Best Fit:  1.8215 | Feats:  3 | Q: 0.14
+Gen 10 | Best Fit:  1.8366 | Feats:  7 | Q: 0.48
+
+Extracting Best Configuration...
+Best Fit = 1.8366 | Feats = 7 | Params = [0.95, 1.79, 0.86, 0.22]
+  RS   -> Acc: 0.7797, AUC: 0.8704, F1: 0.7937
+  PSO  -> Acc: 0.8814, AUC: 0.9144, F1: 0.8852
+  QSDO -> Acc: 0.8136, AUC: 0.8669, F1: 0.8070
+
+=== SEED 14 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5204 | Feats:  5 | Radius: 0.51
+Gen  2 | Best Fit:  1.5662 | Feats:  3 | Radius: 0.40
+Gen  3 | Best Fit:  1.6097 | Feats:  6 | Radius: 0.86
+Gen  4 | Best Fit:  1.6212 | Feats:  7 | Radius: 0.21
+Gen  5 | Best Fit:  1.6212 | Feats:  7 | Radius: 0.21
+Gen  6 | Best Fit:  1.6212 | Feats:  7 | Radius: 0.21
+Gen  7 | Best Fit:  1.6212 | Feats:  7 | Radius: 0.21
+Gen  8 | Best Fit:  1.6212 | Feats:  7 | Radius: 0.21
+Gen  9 | Best Fit:  1.6212 | Feats:  7 | Radius: 0.21
+Gen 10 | Best Fit:  1.6212 | Feats:  7 | Radius: 0.21
+
+Extracting Best Configuration...
+Best Fit = 1.6212 | Feats = 7 | Params = [0.21, 1.85, 0.76, 0.38]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.544          -1.455        0
+    1              20          -1.544          -1.062        0
+    2              30          -1.544          -1.246        1
+    3              40          -1.639          -1.388        0
+    4              50          -1.654           -1.56        0
+    5              60          -1.654          -1.513        1
+    6              70          -1.654          -1.365        2
+    7              80          -1.659          -1.488        0
+    8              90          -1.659          -1.419        1
+    9             100          -1.659          -1.415        0
+   10             110          -1.659          -1.599        1
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6594 | Feats = 5 | Params = [0.93, 2.00, 0.88, 0.10]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.6734 | Feats:  4 | Q: 0.70
+Gen  2 | Best Fit:  1.6734 | Feats:  4 | Q: 0.42
+Gen  3 | Best Fit:  1.7425 | Feats:  4 | Q: 0.65
+Gen  4 | Best Fit:  1.7425 | Feats:  4 | Q: 0.39
+Gen  5 | Best Fit:  1.7425 | Feats:  4 | Q: 0.23
+Gen  6 | Best Fit:  1.7425 | Feats:  4 | Q: 0.14
+Gen  7 | Best Fit:  1.7490 | Feats:  3 | Q: 0.48
+Gen  8 | Best Fit:  1.8044 | Feats:  5 | Q: 0.69
+Gen  9 | Best Fit:  1.8044 | Feats:  5 | Q: 0.41
+Gen 10 | Best Fit:  1.8061 | Feats:  5 | Q: 0.65
+
+Extracting Best Configuration...
+Best Fit = 1.8061 | Feats = 5 | Params = [0.81, 1.96, 0.64, 0.50]
+  RS   -> Acc: 0.7288, AUC: 0.8322, F1: 0.7419
+  PSO  -> Acc: 0.7288, AUC: 0.8229, F1: 0.7143
+  QSDO -> Acc: 0.7458, AUC: 0.8623, F1: 0.7273
+
+=== SEED 15 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5351 | Feats:  6 | Radius: 0.25
+Gen  2 | Best Fit:  1.5883 | Feats:  3 | Radius: 0.40
+Gen  3 | Best Fit:  1.6764 | Feats:  5 | Radius: 0.88
+Gen  4 | Best Fit:  1.6764 | Feats:  5 | Radius: 0.88
+Gen  5 | Best Fit:  1.6764 | Feats:  5 | Radius: 0.88
+Gen  6 | Best Fit:  1.6764 | Feats:  5 | Radius: 0.88
+Gen  7 | Best Fit:  1.6764 | Feats:  5 | Radius: 0.88
+Gen  8 | Best Fit:  1.6764 | Feats:  5 | Radius: 0.88
+Gen  9 | Best Fit:  1.6764 | Feats:  5 | Radius: 0.88
+Gen 10 | Best Fit:  1.6764 | Feats:  5 | Radius: 0.88
+
+Extracting Best Configuration...
+Best Fit = 1.6764 | Feats = 5 | Params = [0.88, 1.65, 0.72, 0.36]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.624          -1.455        0
+    1              20          -1.624          -1.014        0
+    2              30          -1.624          -1.232        1
+    3              40          -1.672          -1.427        0
+    4              50          -1.672          -1.363        1
+    5              60          -1.672          -1.468        2
+    6              70          -1.682          -1.249        0
+    7              80          -1.682          -1.574        1
+    8              90          -1.682          -1.606        2
+    9             100          -1.682          -1.556        3
+   10             110          -1.686          -1.401        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6860 | Feats = 5 | Params = [1.00, 2.00, 0.89, 0.46]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.6106 | Feats:  3 | Q: 0.70
+Gen  2 | Best Fit:  1.6106 | Feats:  3 | Q: 0.42
+Gen  3 | Best Fit:  1.7052 | Feats:  6 | Q: 0.65
+Gen  4 | Best Fit:  1.7052 | Feats:  6 | Q: 0.39
+Gen  5 | Best Fit:  1.7052 | Feats:  6 | Q: 0.23
+Gen  6 | Best Fit:  1.7052 | Feats:  6 | Q: 0.14
+Gen  7 | Best Fit:  1.7052 | Feats:  6 | Q: 0.08
+Gen  8 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  8 | Best Fit:  1.7052 | Feats:  6 | Q: 0.05
+Gen  9 | Best Fit:  1.7052 | Feats:  6 | Q: 0.03
+Gen 10 | Best Fit:  1.7052 | Feats:  6 | Q: 0.02
+
+Extracting Best Configuration...
+Best Fit = 1.7052 | Feats = 6 | Params = [0.80, 2.00, 0.90, 0.10]
+  RS   -> Acc: 0.7458, AUC: 0.8733, F1: 0.6939
+  PSO  -> Acc: 0.7458, AUC: 0.8495, F1: 0.6939
+  QSDO -> Acc: 0.7288, AUC: 0.8102, F1: 0.7143
+
+=== SEED 16 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5366 | Feats:  6 | Radius: 0.39
+Gen  2 | Best Fit:  1.5485 | Feats:  3 | Radius: 0.40
+Gen  3 | Best Fit:  1.6008 | Feats:  4 | Radius: 0.70
+Gen  4 | Best Fit:  1.6008 | Feats:  4 | Radius: 0.70
+Gen  5 | Best Fit:  1.6008 | Feats:  4 | Radius: 0.70
+Gen  6 | Best Fit:  1.6008 | Feats:  4 | Radius: 0.70
+Gen  7 | Best Fit:  1.6028 | Feats:  5 | Radius: 0.88
+Gen  8 | Best Fit:  1.6028 | Feats:  5 | Radius: 0.88
+Gen  9 | Best Fit:  1.6028 | Feats:  5 | Radius: 0.88
+Gen 10 | Best Fit:  1.6028 | Feats:  5 | Radius: 0.88
+
+Extracting Best Configuration...
+Best Fit = 1.6028 | Feats = 5 | Params = [0.88, 1.94, 0.54, 0.27]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.563          -1.432        0
+    1              20          -1.563           -1.05        0
+    2              30          -1.563          -1.353        1
+    3              40          -1.563          -1.399        2
+    4              50          -1.567          -1.401        0
+    5              60           -1.59          -1.408        0
+    6              70          -1.604          -1.513        0
+    7              80          -1.617          -1.515        0
+    8              90          -1.617          -1.408        1
+    9             100          -1.617          -1.525        2
+   10             110          -1.618          -1.525        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6175 | Feats = 6 | Params = [0.92, 1.98, 0.78, 0.47]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7497 | Feats:  3 | Q: 0.70
+Gen  2 | Best Fit:  1.7497 | Feats:  3 | Q: 0.42
+Gen  3 | Best Fit:  1.7701 | Feats:  7 | Q: 0.65
+Gen  4 | Best Fit:  1.7701 | Feats:  7 | Q: 0.39
+Gen  5 | Best Fit:  1.7701 | Feats:  7 | Q: 0.23
+Gen  6 | Best Fit:  1.7701 | Feats:  7 | Q: 0.14
+Gen  7 | Best Fit:  1.7701 | Feats:  7 | Q: 0.08
+Gen  8 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  8 | Best Fit:  1.7701 | Feats:  7 | Q: 0.05
+Gen  9 | Best Fit:  1.7701 | Feats:  7 | Q: 0.03
+Gen 10 | Best Fit:  1.7701 | Feats:  7 | Q: 0.02
+
+Extracting Best Configuration...
+Best Fit = 1.7701 | Feats = 7 | Params = [0.79, 2.00, 0.90, 0.10]
+  RS   -> Acc: 0.8305, AUC: 0.8553, F1: 0.8276
+  PSO  -> Acc: 0.8305, AUC: 0.8461, F1: 0.8148
+  QSDO -> Acc: 0.7966, AUC: 0.8275, F1: 0.7600
+
+=== SEED 17 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5860 | Feats:  5 | Radius: 0.51
+Gen  2 | Best Fit:  1.6304 | Feats:  7 | Radius: 0.66
+Gen  3 | Best Fit:  1.6752 | Feats:  5 | Radius: 0.88
+Gen  4 | Best Fit:  1.6752 | Feats:  5 | Radius: 0.88
+Gen  5 | Best Fit:  1.6752 | Feats:  5 | Radius: 0.88
+Gen  6 | Best Fit:  1.6752 | Feats:  5 | Radius: 0.88
+Gen  7 | Best Fit:  1.6752 | Feats:  5 | Radius: 0.88
+Gen  8 | Best Fit:  1.6752 | Feats:  5 | Radius: 0.88
+Gen  9 | Best Fit:  1.6752 | Feats:  5 | Radius: 0.88
+Gen 10 | Best Fit:  1.6752 | Feats:  5 | Radius: 0.88
+
+Extracting Best Configuration...
+Best Fit = 1.6752 | Feats = 5 | Params = [0.88, 1.65, 0.72, 0.36]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.662          -1.526        0
+    1              20          -1.662          -1.232        0
+    2              30          -1.662          -1.305        1
+    3              40           -1.68          -1.255        0
+    4              50           -1.68          -1.495        0
+    5              60           -1.68          -1.527        1
+    6              70           -1.68          -1.365        2
+    7              80           -1.68          -1.424        3
+    8              90          -1.688          -1.645        0
+    9             100          -1.688          -1.477        1
+   10             110          -1.688          -1.551        2
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6876 | Feats = 6 | Params = [0.84, 2.00, 0.86, 0.48]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.6489 | Feats:  3 | Q: 0.70
+Gen  2 | Best Fit:  1.6489 | Feats:  3 | Q: 0.42
+Gen  3 | Best Fit:  1.6584 | Feats:  4 | Q: 0.65
+Gen  4 | Best Fit:  1.7187 | Feats:  4 | Q: 0.79
+Gen  5 | Best Fit:  1.7187 | Feats:  4 | Q: 0.47
+Gen  6 | Best Fit:  1.7187 | Feats:  4 | Q: 0.28
+Gen  7 | Best Fit:  1.7232 | Feats:  7 | Q: 0.57
+Gen  8 | Best Fit:  1.7232 | Feats:  7 | Q: 0.34
+Gen  9 | Best Fit:  1.7232 | Feats:  7 | Q: 0.21
+Gen 10 | Best Fit:  1.7339 | Feats:  6 | Q: 0.52
+
+Extracting Best Configuration...
+Best Fit = 1.7339 | Feats = 6 | Params = [0.75, 1.12, 0.50, 0.15]
+  RS   -> Acc: 0.7458, AUC: 0.8125, F1: 0.7458
+  PSO  -> Acc: 0.7458, AUC: 0.7998, F1: 0.7059
+  QSDO -> Acc: 0.6271, AUC: 0.6620, F1: 0.5926
+
+=== SEED 18 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5284 | Feats:  5 | Radius: 0.51
+Gen  2 | Best Fit:  1.5548 | Feats:  7 | Radius: 0.66
+Gen  3 | Best Fit:  1.6689 | Feats:  6 | Radius: 0.86
+Gen  4 | Best Fit:  1.6689 | Feats:  6 | Radius: 0.86
+Gen  5 | Best Fit:  1.6689 | Feats:  6 | Radius: 0.86
+Gen  6 | Best Fit:  1.6689 | Feats:  6 | Radius: 0.86
+Gen  7 | Best Fit:  1.6689 | Feats:  6 | Radius: 0.86
+Gen  8 | Best Fit:  1.6689 | Feats:  6 | Radius: 0.86
+Gen  9 | Best Fit:  1.6689 | Feats:  6 | Radius: 0.86
+Gen 10 | Best Fit:  1.6689 | Feats:  6 | Radius: 0.86
+
+Extracting Best Configuration...
+Best Fit = 1.6689 | Feats = 6 | Params = [0.86, 1.37, 0.53, 0.36]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.593          -1.454        0
+    1              20          -1.593          -1.332        0
+    2              30          -1.609          -1.205        0
+    3              40          -1.633          -1.431        0
+    4              50          -1.633          -1.507        1
+    5              60          -1.654          -1.566        0
+    6              70          -1.654          -1.445        1
+    7              80          -1.654          -1.523        0
+    8              90          -1.654          -1.354        1
+    9             100          -1.654          -1.592        2
+   10             110          -1.662          -1.585        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6622 | Feats = 6 | Params = [0.49, 1.91, 0.53, 0.50]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7734 | Feats:  3 | Q: 0.70
+Gen  2 | Best Fit:  1.7734 | Feats:  3 | Q: 0.42
+Gen  3 | Best Fit:  1.7734 | Feats:  3 | Q: 0.25
+Gen  4 | Best Fit:  1.7734 | Feats:  3 | Q: 0.15
+Gen  5 | Best Fit:  1.7734 | Feats:  3 | Q: 0.09
+Gen  6 | Best Fit:  1.7791 | Feats:  3 | Q: 0.45
+Gen  7 | Best Fit:  1.7818 | Feats:  4 | Q: 0.67
+Gen  8 | Best Fit:  1.7818 | Feats:  4 | Q: 0.40
+Gen  9 | Best Fit:  1.8378 | Feats:  5 | Q: 0.64
+Gen 10 | Best Fit:  1.8378 | Feats:  5 | Q: 0.39
+
+Extracting Best Configuration...
+Best Fit = 1.8378 | Feats = 5 | Params = [0.81, 0.77, 0.75, 0.38]
+  RS   -> Acc: 0.7966, AUC: 0.8796, F1: 0.7857
+  PSO  -> Acc: 0.7797, AUC: 0.8576, F1: 0.7869
+  QSDO -> Acc: 0.7458, AUC: 0.7882, F1: 0.7170
+
+=== SEED 19 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5242 | Feats:  5 | Radius: 0.51
+Gen  2 | Best Fit:  1.5647 | Feats:  7 | Radius: 0.66
+Gen  3 | Best Fit:  1.5647 | Feats:  7 | Radius: 0.66
+Gen  4 | Best Fit:  1.5647 | Feats:  7 | Radius: 0.66
+Gen  5 | Best Fit:  1.5715 | Feats:  6 | Radius: 0.96
+Gen  6 | Best Fit:  1.5759 | Feats:  5 | Radius: 0.73
+Gen  7 | Best Fit:  1.5759 | Feats:  5 | Radius: 0.73
+Gen  8 | Best Fit:  1.5759 | Feats:  5 | Radius: 0.73
+Gen  9 | Best Fit:  1.5759 | Feats:  5 | Radius: 0.73
+Gen 10 | Best Fit:  1.5759 | Feats:  5 | Radius: 0.73
+
+Extracting Best Configuration...
+Best Fit = 1.5759 | Feats = 5 | Params = [0.73, 1.52, 0.56, 0.18]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.556          -1.433        0
+    1              20          -1.556          -1.105        0
+    2              30          -1.557          -1.183        0
+    3              40          -1.557          -1.119        1
+    4              50          -1.562           -1.44        0
+    5              60          -1.562          -1.233        1
+    6              70          -1.562          -1.447        2
+    7              80          -1.562          -1.478        3
+    8              90          -1.584          -1.467        0
+    9             100          -1.599          -1.381        0
+   10             110          -1.599          -1.354        1
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.5985 | Feats = 4 | Params = [1.00, 1.14, 0.90, 0.37]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.5751 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.5874 | Feats:  5 | Q: 0.82
+Gen  3 | Best Fit:  1.6001 | Feats:  4 | Q: 0.89
+Gen  4 | Best Fit:  1.6579 | Feats:  5 | Q: 0.94
+Gen  5 | Best Fit:  1.6579 | Feats:  5 | Q: 0.56
+Gen  6 | Best Fit:  1.6579 | Feats:  5 | Q: 0.34
+Gen  7 | Best Fit:  1.7067 | Feats:  6 | Q: 0.60
+Gen  8 | Best Fit:  1.7067 | Feats:  6 | Q: 0.36
+Gen  9 | Best Fit:  1.7067 | Feats:  6 | Q: 0.22
+Gen 10 | Best Fit:  1.7067 | Feats:  6 | Q: 0.13
+
+Extracting Best Configuration...
+Best Fit = 1.7067 | Feats = 6 | Params = [0.14, 1.33, 0.55, 0.50]
+  RS   -> Acc: 0.7288, AUC: 0.8056, F1: 0.7143
+  PSO  -> Acc: 0.7966, AUC: 0.8692, F1: 0.7692
+  QSDO -> Acc: 0.6780, AUC: 0.7998, F1: 0.6780
+
+=== SEED 20 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5744 | Feats:  6 | Radius: 0.25
+Gen  2 | Best Fit:  1.5744 | Feats:  6 | Radius: 0.25
+Gen  3 | Best Fit:  1.6486 | Feats:  6 | Radius: 0.86
+Gen  4 | Best Fit:  1.6492 | Feats:  6 | Radius: 0.34
+Gen  5 | Best Fit:  1.6492 | Feats:  6 | Radius: 0.34
+Gen  6 | Best Fit:  1.6492 | Feats:  6 | Radius: 0.34
+Gen  7 | Best Fit:  1.6842 | Feats:  5 | Radius: 0.88
+Gen  8 | Best Fit:  1.6842 | Feats:  5 | Radius: 0.88
+Gen  9 | Best Fit:  1.6842 | Feats:  5 | Radius: 0.88
+Gen 10 | Best Fit:  1.6842 | Feats:  5 | Radius: 0.88
+
+Extracting Best Configuration...
+Best Fit = 1.6842 | Feats = 5 | Params = [0.88, 1.94, 0.54, 0.27]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.636          -1.517        0
+    1              20          -1.636          -1.259        0
+    2              30          -1.636          -1.129        1
+    3              40          -1.685          -1.469        0
+    4              50          -1.685          -1.392        1
+    5              60          -1.685          -1.606        2
+    6              70          -1.685          -1.603        3
+    7              80          -1.685          -1.579        4
+    8              90          -1.685          -1.578        5
+    9             100          -1.685          -1.497        6
+   10             110          -1.692          -1.588        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6922 | Feats = 6 | Params = [0.98, 2.00, 0.84, 0.50]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.6349 | Feats:  6 | Q: 0.70
+Gen  2 | Best Fit:  1.6349 | Feats:  6 | Q: 0.42
+Gen  3 | Best Fit:  1.6526 | Feats:  4 | Q: 0.65
+Gen  4 | Best Fit:  1.6526 | Feats:  4 | Q: 0.39
+Gen  5 | Best Fit:  1.6834 | Feats:  5 | Q: 0.63
+Gen  6 | Best Fit:  1.6834 | Feats:  5 | Q: 0.38
+Gen  7 | Best Fit:  1.6834 | Feats:  5 | Q: 0.23
+Gen  8 | Best Fit:  1.6834 | Feats:  5 | Q: 0.14
+Gen  9 | Best Fit:  1.6834 | Feats:  5 | Q: 0.08
+Gen 10 | DISPERSAL TRIGGERED (Q=0.05)
+Gen 10 | Best Fit:  1.6834 | Feats:  5 | Q: 0.05
+
+Extracting Best Configuration...
+Best Fit = 1.6834 | Feats = 5 | Params = [0.97, 2.00, 0.72, 0.50]
+  RS   -> Acc: 0.7458, AUC: 0.7737, F1: 0.6939
+  PSO  -> Acc: 0.7627, AUC: 0.8021, F1: 0.7500
+  QSDO -> Acc: 0.7458, AUC: 0.8264, F1: 0.7368
+
+=== SEED 21 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5440 | Feats:  5 | Radius: 0.51
+Gen  2 | Best Fit:  1.5678 | Feats:  7 | Radius: 0.66
+Gen  3 | Best Fit:  1.5733 | Feats:  4 | Radius: 0.70
+Gen  4 | Best Fit:  1.6238 | Feats:  7 | Radius: 0.21
+Gen  5 | Best Fit:  1.6238 | Feats:  7 | Radius: 0.21
+Gen  6 | Best Fit:  1.6238 | Feats:  7 | Radius: 0.21
+Gen  7 | Best Fit:  1.6238 | Feats:  7 | Radius: 0.21
+Gen  8 | Best Fit:  1.6238 | Feats:  7 | Radius: 0.21
+Gen  9 | Best Fit:  1.6238 | Feats:  7 | Radius: 0.21
+Gen 10 | Best Fit:  1.6238 | Feats:  7 | Radius: 0.21
+
+Extracting Best Configuration...
+Best Fit = 1.6238 | Feats = 7 | Params = [0.21, 1.85, 0.76, 0.38]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.562          -1.473        0
+    1              20          -1.606          -1.213        0
+    2              30          -1.606          -1.409        1
+    3              40          -1.606          -1.496        2
+    4              50          -1.606          -1.304        3
+    5              60          -1.606          -1.476        4
+    6              70          -1.606          -1.448        5
+    7              80          -1.606          -1.409        6
+    8              90          -1.606          -1.477        7
+    9             100          -1.606          -1.435        8
+   10             110          -1.606          -1.491        9
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6056 | Feats = 5 | Params = [0.54, 1.05, 0.52, 0.50]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.6873 | Feats:  4 | Q: 0.70
+Gen  2 | Best Fit:  1.6873 | Feats:  4 | Q: 0.42
+Gen  3 | Best Fit:  1.6873 | Feats:  4 | Q: 0.25
+Gen  4 | Best Fit:  1.7013 | Feats:  4 | Q: 0.55
+Gen  5 | Best Fit:  1.7457 | Feats:  4 | Q: 0.73
+Gen  6 | Best Fit:  1.7457 | Feats:  4 | Q: 0.44
+Gen  7 | Best Fit:  1.7457 | Feats:  4 | Q: 0.26
+Gen  8 | Best Fit:  1.7457 | Feats:  4 | Q: 0.16
+Gen  9 | Best Fit:  1.7457 | Feats:  4 | Q: 0.09
+Gen 10 | DISPERSAL TRIGGERED (Q=0.06)
+Gen 10 | Best Fit:  1.7457 | Feats:  4 | Q: 0.06
+
+Extracting Best Configuration...
+Best Fit = 1.7457 | Feats = 4 | Params = [0.75, 0.94, 0.85, 0.17]
+  RS   -> Acc: 0.7966, AUC: 0.8553, F1: 0.7600
+  PSO  -> Acc: 0.8644, AUC: 0.8970, F1: 0.8333
+  QSDO -> Acc: 0.7966, AUC: 0.7575, F1: 0.7692
+
+=== SEED 22 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.6000 | Feats:  6 | Radius: 0.39
+Gen  2 | Best Fit:  1.6000 | Feats:  6 | Radius: 0.39
+Gen  3 | Best Fit:  1.6636 | Feats:  6 | Radius: 0.86
+Gen  4 | Best Fit:  1.6636 | Feats:  6 | Radius: 0.86
+Gen  5 | Best Fit:  1.6636 | Feats:  6 | Radius: 0.86
+Gen  6 | Best Fit:  1.6636 | Feats:  6 | Radius: 0.86
+Gen  7 | Best Fit:  1.6636 | Feats:  6 | Radius: 0.86
+Gen  8 | Best Fit:  1.6636 | Feats:  6 | Radius: 0.86
+Gen  9 | Best Fit:  1.6636 | Feats:  6 | Radius: 0.86
+Gen 10 | Best Fit:  1.6636 | Feats:  6 | Radius: 0.86
+
+Extracting Best Configuration...
+Best Fit = 1.6636 | Feats = 6 | Params = [0.86, 1.37, 0.53, 0.36]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.624          -1.513        0
+    1              20          -1.624          -1.159        0
+    2              30          -1.624          -1.235        1
+    3              40          -1.663          -1.152        0
+    4              50          -1.663          -1.267        1
+    5              60          -1.663          -1.466        2
+    6              70          -1.663          -1.405        3
+    7              80          -1.675          -1.508        0
+    8              90          -1.675          -1.267        1
+    9             100          -1.675          -1.423        2
+   10             110          -1.675          -1.387        3
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6753 | Feats = 6 | Params = [1.00, 2.00, 0.88, 0.50]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7708 | Feats:  6 | Q: 0.70
+Gen  2 | Best Fit:  1.7708 | Feats:  6 | Q: 0.42
+Gen  3 | Best Fit:  1.7708 | Feats:  6 | Q: 0.25
+Gen  4 | Best Fit:  1.7708 | Feats:  6 | Q: 0.15
+Gen  5 | Best Fit:  1.7708 | Feats:  6 | Q: 0.09
+Gen  6 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  6 | Best Fit:  1.7708 | Feats:  6 | Q: 0.05
+Gen  7 | Best Fit:  1.7756 | Feats:  5 | Q: 0.43
+Gen  8 | Best Fit:  1.7756 | Feats:  5 | Q: 0.26
+Gen  9 | Best Fit:  1.7756 | Feats:  5 | Q: 0.16
+Gen 10 | Best Fit:  1.7756 | Feats:  5 | Q: 0.09
+
+Extracting Best Configuration...
+Best Fit = 1.7756 | Feats = 5 | Params = [0.64, 1.94, 0.63, 0.30]
+  RS   -> Acc: 0.7966, AUC: 0.8206, F1: 0.7857
+  PSO  -> Acc: 0.7288, AUC: 0.8044, F1: 0.7143
+  QSDO -> Acc: 0.7119, AUC: 0.7731, F1: 0.7213
+
+=== SEED 23 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5022 | Feats:  3 | Radius: 0.97
+Gen  2 | Best Fit:  1.5404 | Feats:  7 | Radius: 0.66
+Gen  3 | Best Fit:  1.6102 | Feats:  5 | Radius: 0.88
+Gen  4 | Best Fit:  1.6102 | Feats:  5 | Radius: 0.88
+Gen  5 | Best Fit:  1.6102 | Feats:  5 | Radius: 0.88
+Gen  6 | Best Fit:  1.6102 | Feats:  5 | Radius: 0.88
+Gen  7 | Best Fit:  1.6102 | Feats:  5 | Radius: 0.88
+Gen  8 | Best Fit:  1.6102 | Feats:  5 | Radius: 0.88
+Gen  9 | Best Fit:  1.6102 | Feats:  5 | Radius: 0.88
+Gen 10 | Best Fit:  1.6102 | Feats:  5 | Radius: 0.88
+
+Extracting Best Configuration...
+Best Fit = 1.6102 | Feats = 5 | Params = [0.88, 1.65, 0.72, 0.36]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10           -1.57          -1.441        0
+    1              20           -1.57          -1.152        0
+    2              30          -1.574          -1.366        0
+    3              40          -1.574          -1.402        1
+    4              50           -1.58          -1.507        0
+    5              60           -1.58          -1.507        1
+    6              70           -1.58          -1.474        2
+    7              80          -1.599          -1.455        0
+    8              90          -1.599          -1.391        1
+    9             100          -1.599          -1.508        2
+   10             110          -1.599          -1.498        3
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.5993 | Feats = 4 | Params = [0.89, 1.74, 0.50, 0.41]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.5740 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.6019 | Feats:  6 | Q: 0.82
+Gen  3 | Best Fit:  1.6019 | Feats:  6 | Q: 0.49
+Gen  4 | Best Fit:  1.6019 | Feats:  6 | Q: 0.30
+Gen  5 | Best Fit:  1.6019 | Feats:  6 | Q: 0.18
+Gen  6 | Best Fit:  1.6333 | Feats:  4 | Q: 0.51
+Gen  7 | Best Fit:  1.6368 | Feats:  4 | Q: 0.70
+Gen  8 | Best Fit:  1.6368 | Feats:  4 | Q: 0.42
+Gen  9 | Best Fit:  1.6375 | Feats:  4 | Q: 0.25
+Gen 10 | Best Fit:  1.6375 | Feats:  4 | Q: 0.15
+
+Extracting Best Configuration...
+Best Fit = 1.6375 | Feats = 4 | Params = [0.56, 1.53, 0.80, 0.34]
+  RS   -> Acc: 0.7966, AUC: 0.8924, F1: 0.7857
+  PSO  -> Acc: 0.7797, AUC: 0.7986, F1: 0.7869
+  QSDO -> Acc: 0.7627, AUC: 0.8409, F1: 0.6957
+
+=== SEED 24 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.4862 | Feats:  5 | Radius: 0.51
+Gen  2 | Best Fit:  1.5695 | Feats:  7 | Radius: 0.66
+Gen  3 | Best Fit:  1.5750 | Feats:  5 | Radius: 0.88
+Gen  4 | Best Fit:  1.5750 | Feats:  5 | Radius: 0.88
+Gen  5 | Best Fit:  1.5750 | Feats:  5 | Radius: 0.88
+Gen  6 | Best Fit:  1.5750 | Feats:  5 | Radius: 0.88
+Gen  7 | Best Fit:  1.5979 | Feats:  5 | Radius: 0.88
+Gen  8 | Best Fit:  1.6011 | Feats:  7 | Radius: 0.55
+Gen  9 | Best Fit:  1.6011 | Feats:  7 | Radius: 0.55
+Gen 10 | Best Fit:  1.6011 | Feats:  7 | Radius: 0.55
+
+Extracting Best Configuration...
+Best Fit = 1.6011 | Feats = 7 | Params = [0.55, 1.93, 0.51, 0.31]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.567          -1.465        0
+    1              20          -1.567          -1.152        0
+    2              30          -1.567           -1.22        1
+    3              40          -1.581          -1.219        0
+    4              50          -1.591          -1.424        0
+    5              60          -1.593           -1.51        0
+    6              70          -1.599          -1.425        0
+    7              80          -1.636          -1.335        0
+    8              90          -1.636          -1.536        1
+    9             100          -1.636          -1.455        2
+   10             110          -1.636          -1.431        3
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6357 | Feats = 6 | Params = [1.00, 1.91, 0.62, 0.47]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7998 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.7998 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.7998 | Feats:  5 | Q: 0.25
+Gen  4 | Best Fit:  1.8012 | Feats:  5 | Q: 0.55
+Gen  5 | Best Fit:  1.8012 | Feats:  5 | Q: 0.33
+Gen  6 | Best Fit:  1.8012 | Feats:  5 | Q: 0.20
+Gen  7 | Best Fit:  1.8012 | Feats:  5 | Q: 0.12
+Gen  8 | DISPERSAL TRIGGERED (Q=0.07)
+Gen  8 | Best Fit:  1.8012 | Feats:  5 | Q: 0.07
+Gen  9 | Best Fit:  1.8012 | Feats:  5 | Q: 0.04
+Gen 10 | Best Fit:  1.8012 | Feats:  5 | Q: 0.03
+
+Extracting Best Configuration...
+Best Fit = 1.8012 | Feats = 5 | Params = [0.73, 1.69, 0.76, 0.44]
+  RS   -> Acc: 0.8644, AUC: 0.8866, F1: 0.8462
+  PSO  -> Acc: 0.8814, AUC: 0.9317, F1: 0.8727
+  QSDO -> Acc: 0.8814, AUC: 0.9329, F1: 0.8679
+
+=== SEED 25 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5652 | Feats:  6 | Radius: 0.39
+Gen  2 | Best Fit:  1.5652 | Feats:  6 | Radius: 0.39
+Gen  3 | Best Fit:  1.6135 | Feats:  4 | Radius: 0.63
+Gen  4 | Best Fit:  1.6135 | Feats:  4 | Radius: 0.63
+Gen  5 | Best Fit:  1.6135 | Feats:  4 | Radius: 0.63
+Gen  6 | Best Fit:  1.6135 | Feats:  4 | Radius: 0.63
+Gen  7 | Best Fit:  1.6135 | Feats:  4 | Radius: 0.63
+Gen  8 | Best Fit:  1.6135 | Feats:  4 | Radius: 0.63
+Gen  9 | Best Fit:  1.6135 | Feats:  4 | Radius: 0.63
+Gen 10 | Best Fit:  1.6135 | Feats:  4 | Radius: 0.63
+
+Extracting Best Configuration...
+Best Fit = 1.6135 | Feats = 4 | Params = [0.63, 1.41, 0.59, 0.35]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.606          -1.486        0
+    1              20          -1.609          -1.127        0
+    2              30          -1.609           -1.36        1
+    3              40          -1.609          -1.554        2
+    4              50          -1.609          -1.492        3
+    5              60          -1.609          -1.471        4
+    6              70          -1.609          -1.409        5
+    7              80          -1.609          -1.322        6
+    8              90          -1.609          -1.469        7
+    9             100          -1.609           -1.56        8
+   10             110          -1.609          -1.526        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6087 | Feats = 5 | Params = [0.72, 1.50, 0.90, 0.50]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.6316 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.6316 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.7334 | Feats:  4 | Q: 0.65
+Gen  4 | Best Fit:  1.7334 | Feats:  4 | Q: 0.39
+Gen  5 | Best Fit:  1.7334 | Feats:  4 | Q: 0.23
+Gen  6 | Best Fit:  1.7334 | Feats:  4 | Q: 0.14
+Gen  7 | Best Fit:  1.7334 | Feats:  4 | Q: 0.08
+Gen  8 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  8 | Best Fit:  1.7334 | Feats:  4 | Q: 0.05
+Gen  9 | Best Fit:  1.7334 | Feats:  4 | Q: 0.03
+Gen 10 | Best Fit:  1.7334 | Feats:  4 | Q: 0.02
+
+Extracting Best Configuration...
+Best Fit = 1.7334 | Feats = 4 | Params = [0.78, 0.57, 0.68, 0.29]
+  RS   -> Acc: 0.7288, AUC: 0.7998, F1: 0.6800
+  PSO  -> Acc: 0.7966, AUC: 0.8322, F1: 0.7778
+  QSDO -> Acc: 0.7288, AUC: 0.8507, F1: 0.6667
+
+=== FINAL RESULTS (Mean +/- SD) ===
+RS Accuracy   : 0.7803 +/- 0.0405
+PSO Accuracy  : 0.7966 +/- 0.0462
+QSDO Accuracy : 0.7661 +/- 0.0603
+
+RS AUC        : 0.8509 +/- 0.0354
+PSO AUC       : 0.8562 +/- 0.0382
+QSDO AUC      : 0.8268 +/- 0.0572
+
+RS F1         : 0.7590 +/- 0.0474
+PSO F1        : 0.7756 +/- 0.0516
+QSDO F1       : 0.7375 +/- 0.0659
+
+=== WILCOXON P-VALUES (QSDO vs PSO) ===
+Acc p-value: 0.0008
+AUC p-value: 0.0106
+F1  p-value: 0.0012
+
+======================================================
+   STARTING EVALUATION FOR: STATLOG
+======================================================
+
+=== SEED 1 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5647 | Feats:  4 | Radius: 0.92
+Gen  2 | Best Fit:  1.5687 | Feats:  4 | Radius: 0.97
+Gen  3 | Best Fit:  1.5687 | Feats:  4 | Radius: 0.97
+Gen  4 | Best Fit:  1.5687 | Feats:  4 | Radius: 0.97
+Gen  5 | Best Fit:  1.5864 | Feats:  4 | Radius: 0.70
+Gen  6 | Best Fit:  1.5864 | Feats:  4 | Radius: 0.70
+Gen  7 | Best Fit:  1.5864 | Feats:  4 | Radius: 0.70
+Gen  8 | Best Fit:  1.5864 | Feats:  4 | Radius: 0.70
+Gen  9 | Best Fit:  1.6074 | Feats:  5 | Radius: 0.71
+Gen 10 | Best Fit:  1.6074 | Feats:  5 | Radius: 0.71
+
+Extracting Best Configuration...
+Best Fit = 1.6074 | Feats = 5 | Params = [0.71, 1.35, 0.71, 0.41]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.553          -1.293        0
+    1              20          -1.553         -0.6605        0
+    2              30          -1.606          -1.375        0
+    3              40          -1.606          -1.333        1
+    4              50          -1.606          -1.385        2
+    5              60          -1.606          -1.213        3
+    6              70          -1.606          -1.424        4
+    7              80          -1.615          -1.405        0
+    8              90          -1.616          -1.343        0
+    9             100          -1.616           -1.25        1
+   10             110          -1.617          -1.482        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6165 | Feats = 3 | Params = [0.85, 1.83, 0.50, 0.20]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.8567 | Feats:  6 | Q: 0.70
+Gen  2 | Best Fit:  1.8567 | Feats:  6 | Q: 0.42
+Gen  3 | Best Fit:  1.8567 | Feats:  6 | Q: 0.25
+Gen  4 | Best Fit:  1.8567 | Feats:  6 | Q: 0.15
+Gen  5 | Best Fit:  1.8567 | Feats:  6 | Q: 0.09
+Gen  6 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  6 | Best Fit:  1.8567 | Feats:  6 | Q: 0.05
+Gen  7 | Best Fit:  1.8567 | Feats:  6 | Q: 0.03
+Gen  8 | Best Fit:  1.8567 | Feats:  6 | Q: 0.02
+Gen  9 | DISPERSAL TRIGGERED (Q=0.01)
+Gen  9 | Best Fit:  1.8567 | Feats:  6 | Q: 0.01
+Gen 10 | Best Fit:  1.8567 | Feats:  6 | Q: 0.01
+
+Extracting Best Configuration...
+Best Fit = 1.8567 | Feats = 6 | Params = [0.55, 2.00, 0.50, 0.10]
+  RS   -> Acc: 0.7407, AUC: 0.8361, F1: 0.6957
+  PSO  -> Acc: 0.7778, AUC: 0.8319, F1: 0.7500
+  QSDO -> Acc: 0.7778, AUC: 0.8278, F1: 0.7500
+
+=== SEED 2 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5929 | Feats:  4 | Radius: 0.92
+Gen  2 | Best Fit:  1.6789 | Feats:  4 | Radius: 0.88
+Gen  3 | Best Fit:  1.6789 | Feats:  4 | Radius: 0.88
+Gen  4 | Best Fit:  1.6789 | Feats:  4 | Radius: 0.88
+Gen  5 | Best Fit:  1.6789 | Feats:  4 | Radius: 0.88
+Gen  6 | Best Fit:  1.6789 | Feats:  4 | Radius: 0.88
+Gen  7 | Best Fit:  1.6789 | Feats:  4 | Radius: 0.88
+Gen  8 | Best Fit:  1.6789 | Feats:  4 | Radius: 0.88
+Gen  9 | Best Fit:  1.6789 | Feats:  4 | Radius: 0.88
+Gen 10 | Best Fit:  1.6789 | Feats:  4 | Radius: 0.88
+
+Extracting Best Configuration...
+Best Fit = 1.6789 | Feats = 4 | Params = [0.88, 1.50, 0.54, 0.22]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10           -1.59          -1.326        0
+    1              20           -1.59         -0.7954        0
+    2              30          -1.593           -1.04        0
+    3              40          -1.647          -1.516        0
+    4              50          -1.682          -1.398        0
+    5              60          -1.682          -1.518        1
+    6              70          -1.682          -1.457        2
+    7              80          -1.682          -1.397        3
+    8              90          -1.682           -1.57        4
+    9             100          -1.682          -1.574        5
+   10             110          -1.682          -1.543        6
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6823 | Feats = 4 | Params = [1.00, 1.60, 0.78, 0.11]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.6801 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.8232 | Feats:  5 | Q: 0.82
+Gen  3 | Best Fit:  1.8232 | Feats:  5 | Q: 0.49
+Gen  4 | Best Fit:  1.8232 | Feats:  5 | Q: 0.30
+Gen  5 | Best Fit:  1.8232 | Feats:  5 | Q: 0.18
+Gen  6 | Best Fit:  1.9206 | Feats:  4 | Q: 0.51
+Gen  7 | Best Fit:  1.9206 | Feats:  4 | Q: 0.30
+Gen  8 | Best Fit:  1.9206 | Feats:  4 | Q: 0.18
+Gen  9 | Best Fit:  1.9206 | Feats:  4 | Q: 0.11
+Gen 10 | DISPERSAL TRIGGERED (Q=0.07)
+Gen 10 | Best Fit:  1.9206 | Feats:  4 | Q: 0.07
+
+Extracting Best Configuration...
+Best Fit = 1.9206 | Feats = 4 | Params = [0.50, 2.00, 0.85, 0.29]
+  RS   -> Acc: 0.6852, AUC: 0.7139, F1: 0.6909
+  PSO  -> Acc: 0.7037, AUC: 0.7882, F1: 0.7143
+  QSDO -> Acc: 0.8148, AUC: 0.8354, F1: 0.7826
+
+=== SEED 3 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5990 | Feats:  4 | Radius: 0.92
+Gen  2 | Best Fit:  1.6221 | Feats:  4 | Radius: 0.88
+Gen  3 | Best Fit:  1.6311 | Feats:  6 | Radius: 0.56
+Gen  4 | Best Fit:  1.6311 | Feats:  6 | Radius: 0.56
+Gen  5 | Best Fit:  1.6311 | Feats:  6 | Radius: 0.56
+Gen  6 | Best Fit:  1.6633 | Feats:  5 | Radius: 0.88
+Gen  7 | Best Fit:  1.6633 | Feats:  5 | Radius: 0.88
+Gen  8 | Best Fit:  1.6633 | Feats:  5 | Radius: 0.88
+Gen  9 | Best Fit:  1.6633 | Feats:  5 | Radius: 0.88
+Gen 10 | Best Fit:  1.6633 | Feats:  5 | Radius: 0.88
+
+Extracting Best Configuration...
+Best Fit = 1.6633 | Feats = 5 | Params = [0.88, 1.65, 0.72, 0.36]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.611          -1.376        0
+    1              20          -1.611         -0.6481        0
+    2              30          -1.623          -1.309        0
+    3              40          -1.623          -1.431        1
+    4              50          -1.623          -1.532        2
+    5              60          -1.631         -0.9343        0
+    6              70          -1.636          -1.187        0
+    7              80          -1.641           -1.47        0
+    8              90          -1.641          -1.561        1
+    9             100          -1.664          -1.482        0
+   10             110          -1.676          -1.531        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6759 | Feats = 5 | Params = [1.00, 2.00, 0.50, 0.21]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.6132 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.6546 | Feats:  5 | Q: 0.82
+Gen  3 | Best Fit:  1.7725 | Feats:  3 | Q: 0.89
+Gen  4 | Best Fit:  1.7725 | Feats:  3 | Q: 0.54
+Gen  5 | Best Fit:  1.7725 | Feats:  3 | Q: 0.32
+Gen  6 | Best Fit:  1.7725 | Feats:  3 | Q: 0.19
+Gen  7 | Best Fit:  1.7725 | Feats:  3 | Q: 0.12
+Gen  8 | DISPERSAL TRIGGERED (Q=0.07)
+Gen  8 | Best Fit:  1.7725 | Feats:  3 | Q: 0.07
+Gen  9 | Best Fit:  1.7747 | Feats:  3 | Q: 0.44
+Gen 10 | Best Fit:  1.7901 | Feats:  6 | Q: 0.66
+
+Extracting Best Configuration...
+Best Fit = 1.7901 | Feats = 6 | Params = [0.53, 1.92, 0.77, 0.50]
+  RS   -> Acc: 0.7222, AUC: 0.8486, F1: 0.7059
+  PSO  -> Acc: 0.7593, AUC: 0.8639, F1: 0.7451
+  QSDO -> Acc: 0.6852, AUC: 0.7292, F1: 0.6531
+
+=== SEED 4 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5666 | Feats:  4 | Radius: 0.92
+Gen  2 | Best Fit:  1.5760 | Feats:  4 | Radius: 0.97
+Gen  3 | Best Fit:  1.5760 | Feats:  4 | Radius: 0.97
+Gen  4 | Best Fit:  1.6444 | Feats:  3 | Radius: 0.40
+Gen  5 | Best Fit:  1.6444 | Feats:  3 | Radius: 0.40
+Gen  6 | Best Fit:  1.6444 | Feats:  3 | Radius: 0.40
+Gen  7 | Best Fit:  1.6444 | Feats:  3 | Radius: 0.40
+Gen  8 | Best Fit:  1.6444 | Feats:  3 | Radius: 0.40
+Gen  9 | Best Fit:  1.6444 | Feats:  3 | Radius: 0.40
+Gen 10 | Best Fit:  1.6444 | Feats:  3 | Radius: 0.40
+
+Extracting Best Configuration...
+Best Fit = 1.6444 | Feats = 3 | Params = [0.40, 1.41, 0.79, 0.25]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.609          -1.297        0
+    1              20          -1.609         -0.7323        0
+    2              30          -1.609           -1.23        1
+    3              40          -1.609          -1.169        2
+    4              50          -1.643           -1.33        0
+    5              60          -1.643          -1.425        1
+    6              70          -1.643          -1.566        2
+    7              80          -1.643          -1.591        3
+    8              90          -1.643          -1.584        4
+    9             100          -1.643          -1.585        5
+   10             110          -1.647          -1.566        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6466 | Feats = 5 | Params = [0.99, 1.94, 0.74, 0.10]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.8167 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.8167 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.8167 | Feats:  5 | Q: 0.25
+Gen  4 | Best Fit:  1.8167 | Feats:  5 | Q: 0.15
+Gen  5 | Best Fit:  1.8167 | Feats:  5 | Q: 0.09
+Gen  6 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  6 | Best Fit:  1.8167 | Feats:  5 | Q: 0.05
+Gen  7 | Best Fit:  1.8167 | Feats:  5 | Q: 0.03
+Gen  8 | Best Fit:  1.8167 | Feats:  5 | Q: 0.02
+Gen  9 | DISPERSAL TRIGGERED (Q=0.01)
+Gen  9 | Best Fit:  1.8167 | Feats:  5 | Q: 0.01
+Gen 10 | Best Fit:  1.8167 | Feats:  5 | Q: 0.01
+
+Extracting Best Configuration...
+Best Fit = 1.8167 | Feats = 5 | Params = [0.16, 1.37, 0.90, 0.50]
+  RS   -> Acc: 0.6852, AUC: 0.7403, F1: 0.5854
+  PSO  -> Acc: 0.7037, AUC: 0.8264, F1: 0.6522
+  QSDO -> Acc: 0.7037, AUC: 0.7625, F1: 0.6522
+
+=== SEED 5 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5145 | Feats:  4 | Radius: 0.92
+Gen  2 | Best Fit:  1.5804 | Feats:  4 | Radius: 0.88
+Gen  3 | Best Fit:  1.5804 | Feats:  4 | Radius: 0.88
+Gen  4 | Best Fit:  1.5804 | Feats:  4 | Radius: 0.88
+Gen  5 | Best Fit:  1.5924 | Feats:  4 | Radius: 0.70
+Gen  6 | Best Fit:  1.5924 | Feats:  4 | Radius: 0.70
+Gen  7 | Best Fit:  1.5924 | Feats:  4 | Radius: 0.70
+Gen  8 | Best Fit:  1.5924 | Feats:  4 | Radius: 0.70
+Gen  9 | Best Fit:  1.5924 | Feats:  4 | Radius: 0.70
+Gen 10 | Best Fit:  1.5924 | Feats:  4 | Radius: 0.70
+
+Extracting Best Configuration...
+Best Fit = 1.5924 | Feats = 4 | Params = [0.70, 1.07, 0.53, 0.28]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.526          -1.273        0
+    1              20          -1.526         -0.6358        0
+    2              30          -1.563          -1.143        0
+    3              40          -1.614           -1.49        0
+    4              50          -1.628          -1.493        0
+    5              60          -1.628           -1.51        1
+    6              70          -1.628          -1.505        2
+    7              80          -1.628          -1.452        3
+    8              90          -1.628          -1.574        4
+    9             100          -1.628          -1.572        5
+   10             110          -1.628           -1.57        6
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6276 | Feats = 4 | Params = [1.00, 1.82, 0.50, 0.10]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.6558 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.7052 | Feats:  8 | Q: 0.82
+Gen  3 | Best Fit:  1.7408 | Feats:  7 | Q: 0.89
+Gen  4 | Best Fit:  1.7408 | Feats:  7 | Q: 0.54
+Gen  5 | Best Fit:  1.7408 | Feats:  7 | Q: 0.32
+Gen  6 | Best Fit:  1.7408 | Feats:  7 | Q: 0.19
+Gen  7 | Best Fit:  1.7408 | Feats:  7 | Q: 0.12
+Gen  8 | Best Fit:  1.7995 | Feats:  5 | Q: 0.47
+Gen  9 | Best Fit:  1.7995 | Feats:  5 | Q: 0.28
+Gen 10 | Best Fit:  1.7995 | Feats:  5 | Q: 0.17
+
+Extracting Best Configuration...
+Best Fit = 1.7995 | Feats = 5 | Params = [1.00, 0.95, 0.85, 0.39]
+  RS   -> Acc: 0.7963, AUC: 0.8306, F1: 0.7556
+  PSO  -> Acc: 0.7222, AUC: 0.8500, F1: 0.7170
+  QSDO -> Acc: 0.7963, AUC: 0.8451, F1: 0.7755
+
+=== SEED 6 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5870 | Feats:  7 | Radius: 0.63
+Gen  2 | Best Fit:  1.5870 | Feats:  7 | Radius: 0.63
+Gen  3 | Best Fit:  1.5870 | Feats:  7 | Radius: 0.63
+Gen  4 | Best Fit:  1.5870 | Feats:  7 | Radius: 0.63
+Gen  5 | Best Fit:  1.6434 | Feats:  4 | Radius: 0.70
+Gen  6 | Best Fit:  1.6434 | Feats:  4 | Radius: 0.70
+Gen  7 | Best Fit:  1.6434 | Feats:  4 | Radius: 0.70
+Gen  8 | Best Fit:  1.6434 | Feats:  4 | Radius: 0.70
+Gen  9 | Best Fit:  1.6434 | Feats:  4 | Radius: 0.70
+Gen 10 | Best Fit:  1.6434 | Feats:  4 | Radius: 0.70
+
+Extracting Best Configuration...
+Best Fit = 1.6434 | Feats = 4 | Params = [0.70, 1.07, 0.53, 0.28]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.587          -1.303        0
+    1              20          -1.587         -0.7596        0
+    2              30          -1.622          -1.339        0
+    3              40          -1.622          -1.416        1
+    4              50          -1.634          -1.533        0
+    5              60          -1.634          -1.104        1
+    6              70          -1.634          -1.382        2
+    7              80          -1.634          -1.397        3
+    8              90          -1.634          -1.437        4
+    9             100          -1.634          -1.397        5
+   10             110          -1.634          -1.386        6
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6340 | Feats = 3 | Params = [0.55, 1.78, 0.50, 0.11]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7354 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.7354 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.7354 | Feats:  5 | Q: 0.25
+Gen  4 | Best Fit:  1.7585 | Feats:  5 | Q: 0.55
+Gen  5 | Best Fit:  1.7884 | Feats:  5 | Q: 0.73
+Gen  6 | Best Fit:  1.7884 | Feats:  5 | Q: 0.44
+Gen  7 | Best Fit:  1.7884 | Feats:  5 | Q: 0.26
+Gen  8 | Best Fit:  1.7884 | Feats:  5 | Q: 0.16
+Gen  9 | Best Fit:  1.7884 | Feats:  5 | Q: 0.09
+Gen 10 | DISPERSAL TRIGGERED (Q=0.06)
+Gen 10 | Best Fit:  1.7884 | Feats:  5 | Q: 0.06
+
+Extracting Best Configuration...
+Best Fit = 1.7884 | Feats = 5 | Params = [0.53, 2.00, 0.90, 0.25]
+  RS   -> Acc: 0.7963, AUC: 0.8160, F1: 0.7755
+  PSO  -> Acc: 0.7778, AUC: 0.8083, F1: 0.7273
+  QSDO -> Acc: 0.7963, AUC: 0.8333, F1: 0.7556
+
+=== SEED 7 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5273 | Feats:  7 | Radius: 0.63
+Gen  2 | Best Fit:  1.5775 | Feats:  4 | Radius: 0.97
+Gen  3 | Best Fit:  1.5775 | Feats:  4 | Radius: 0.97
+Gen  4 | Best Fit:  1.5775 | Feats:  4 | Radius: 0.97
+Gen  5 | Best Fit:  1.6121 | Feats:  4 | Radius: 0.70
+Gen  6 | Best Fit:  1.6121 | Feats:  4 | Radius: 0.70
+Gen  7 | Best Fit:  1.6121 | Feats:  4 | Radius: 0.70
+Gen  8 | Best Fit:  1.6121 | Feats:  4 | Radius: 0.70
+Gen  9 | Best Fit:  1.6121 | Feats:  4 | Radius: 0.70
+Gen 10 | Best Fit:  1.6121 | Feats:  4 | Radius: 0.70
+
+Extracting Best Configuration...
+Best Fit = 1.6121 | Feats = 4 | Params = [0.70, 1.07, 0.53, 0.28]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.544          -1.325        0
+    1              20          -1.544         -0.7696        0
+    2              30          -1.642           -1.38        0
+    3              40          -1.642          -1.405        1
+    4              50          -1.642          -1.445        2
+    5              60          -1.642          -1.569        3
+    6              70          -1.642          -1.458        4
+    7              80          -1.649          -1.505        0
+    8              90          -1.649          -1.552        1
+    9             100          -1.649          -1.579        2
+   10             110          -1.649          -1.321        3
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6494 | Feats = 6 | Params = [0.95, 2.00, 0.58, 0.45]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7571 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.7571 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.7571 | Feats:  5 | Q: 0.25
+Gen  4 | Best Fit:  1.7571 | Feats:  5 | Q: 0.15
+Gen  5 | Best Fit:  1.7571 | Feats:  5 | Q: 0.09
+Gen  6 | Best Fit:  1.7839 | Feats:  4 | Q: 0.45
+Gen  7 | Best Fit:  1.7839 | Feats:  4 | Q: 0.27
+Gen  8 | Best Fit:  1.8032 | Feats:  4 | Q: 0.56
+Gen  9 | Best Fit:  1.8032 | Feats:  4 | Q: 0.34
+Gen 10 | Best Fit:  1.8386 | Feats:  3 | Q: 0.60
+
+Extracting Best Configuration...
+Best Fit = 1.8386 | Feats = 3 | Params = [1.00, 1.48, 0.90, 0.20]
+  RS   -> Acc: 0.8148, AUC: 0.8653, F1: 0.7917
+  PSO  -> Acc: 0.7593, AUC: 0.8361, F1: 0.7547
+  QSDO -> Acc: 0.7778, AUC: 0.8514, F1: 0.7500
+
+=== SEED 8 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5807 | Feats:  6 | Radius: 0.29
+Gen  2 | Best Fit:  1.6446 | Feats:  4 | Radius: 0.97
+Gen  3 | Best Fit:  1.6446 | Feats:  4 | Radius: 0.97
+Gen  4 | Best Fit:  1.6446 | Feats:  4 | Radius: 0.97
+Gen  5 | Best Fit:  1.6446 | Feats:  4 | Radius: 0.97
+Gen  6 | Best Fit:  1.6446 | Feats:  4 | Radius: 0.97
+Gen  7 | Best Fit:  1.6446 | Feats:  4 | Radius: 0.97
+Gen  8 | Best Fit:  1.6446 | Feats:  4 | Radius: 0.97
+Gen  9 | Best Fit:  1.6446 | Feats:  4 | Radius: 0.97
+Gen 10 | Best Fit:  1.6446 | Feats:  4 | Radius: 0.97
+
+Extracting Best Configuration...
+Best Fit = 1.6446 | Feats = 4 | Params = [0.97, 1.35, 0.73, 0.25]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.596          -1.339        0
+    1              20          -1.596         -0.8091        0
+    2              30          -1.596          -1.234        1
+    3              40          -1.659          -1.219        0
+    4              50          -1.659          -1.332        1
+    5              60          -1.659          -1.408        2
+    6              70          -1.659          -1.388        3
+    7              80          -1.659          -1.505        4
+    8              90          -1.659          -1.404        5
+    9             100          -1.659          -1.533        6
+   10             110          -1.659          -1.572        7
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6585 | Feats = 4 | Params = [0.85, 1.68, 0.73, 0.10]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7363 | Feats:  6 | Q: 0.70
+Gen  2 | Best Fit:  1.7363 | Feats:  6 | Q: 0.42
+Gen  3 | Best Fit:  1.7363 | Feats:  6 | Q: 0.25
+Gen  4 | Best Fit:  1.7606 | Feats:  6 | Q: 0.55
+Gen  5 | Best Fit:  1.7606 | Feats:  6 | Q: 0.33
+Gen  6 | Best Fit:  1.7606 | Feats:  6 | Q: 0.20
+Gen  7 | Best Fit:  1.7606 | Feats:  6 | Q: 0.12
+Gen  8 | Best Fit:  1.7618 | Feats:  6 | Q: 0.47
+Gen  9 | Best Fit:  1.7755 | Feats:  7 | Q: 0.68
+Gen 10 | Best Fit:  1.7755 | Feats:  7 | Q: 0.41
+
+Extracting Best Configuration...
+Best Fit = 1.7755 | Feats = 7 | Params = [1.00, 1.25, 0.59, 0.10]
+  RS   -> Acc: 0.6852, AUC: 0.7861, F1: 0.6667
+  PSO  -> Acc: 0.7778, AUC: 0.8403, F1: 0.7500
+  QSDO -> Acc: 0.6852, AUC: 0.7736, F1: 0.6222
+
+=== SEED 9 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5829 | Feats:  4 | Radius: 0.92
+Gen  2 | Best Fit:  1.5829 | Feats:  4 | Radius: 0.92
+Gen  3 | Best Fit:  1.5829 | Feats:  4 | Radius: 0.92
+Gen  4 | Best Fit:  1.5829 | Feats:  4 | Radius: 0.92
+Gen  5 | Best Fit:  1.5929 | Feats:  4 | Radius: 0.70
+Gen  6 | Best Fit:  1.6223 | Feats:  6 | Radius: 0.34
+Gen  7 | Best Fit:  1.6223 | Feats:  6 | Radius: 0.34
+Gen  8 | Best Fit:  1.6223 | Feats:  6 | Radius: 0.34
+Gen  9 | Best Fit:  1.6223 | Feats:  6 | Radius: 0.34
+Gen 10 | Best Fit:  1.6223 | Feats:  6 | Radius: 0.34
+
+Extracting Best Configuration...
+Best Fit = 1.6223 | Feats = 6 | Params = [0.34, 1.93, 0.71, 0.41]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.573          -1.313        0
+    1              20          -1.573         -0.7526        0
+    2              30          -1.615            -1.4        0
+    3              40          -1.615          -1.335        1
+    4              50           -1.62          -1.513        0
+    5              60           -1.62          -1.118        1
+    6              70           -1.62           -1.34        2
+    7              80           -1.62          -1.159        3
+    8              90           -1.62          -1.382        4
+    9             100           -1.62          -1.145        5
+   10             110          -1.641          -1.263        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6409 | Feats = 3 | Params = [0.45, 2.00, 0.63, 0.35]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.8331 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.8331 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.8375 | Feats:  6 | Q: 0.65
+Gen  4 | Best Fit:  1.8375 | Feats:  6 | Q: 0.39
+Gen  5 | Best Fit:  1.8375 | Feats:  6 | Q: 0.23
+Gen  6 | Best Fit:  1.8375 | Feats:  6 | Q: 0.14
+Gen  7 | Best Fit:  1.8585 | Feats:  5 | Q: 0.48
+Gen  8 | Best Fit:  1.8661 | Feats:  5 | Q: 0.69
+Gen  9 | Best Fit:  1.8661 | Feats:  5 | Q: 0.41
+Gen 10 | Best Fit:  1.8697 | Feats:  6 | Q: 0.65
+
+Extracting Best Configuration...
+Best Fit = 1.8697 | Feats = 6 | Params = [0.60, 2.00, 0.57, 0.40]
+  RS   -> Acc: 0.8333, AUC: 0.8917, F1: 0.8000
+  PSO  -> Acc: 0.8333, AUC: 0.8743, F1: 0.8000
+  QSDO -> Acc: 0.8519, AUC: 0.8549, F1: 0.8182
+
+=== SEED 10 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5109 | Feats:  4 | Radius: 0.92
+Gen  2 | Best Fit:  1.5523 | Feats:  4 | Radius: 0.54
+Gen  3 | Best Fit:  1.5523 | Feats:  4 | Radius: 0.54
+Gen  4 | Best Fit:  1.5523 | Feats:  4 | Radius: 0.54
+Gen  5 | Best Fit:  1.5538 | Feats:  5 | Radius: 0.25
+Gen  6 | Best Fit:  1.5538 | Feats:  5 | Radius: 0.25
+Gen  7 | Best Fit:  1.5538 | Feats:  5 | Radius: 0.25
+Gen  8 | Best Fit:  1.5538 | Feats:  5 | Radius: 0.25
+Gen  9 | Best Fit:  1.5538 | Feats:  5 | Radius: 0.25
+Gen 10 | Best Fit:  1.5570 | Feats:  3 | Radius: 0.94
+
+Extracting Best Configuration...
+Best Fit = 1.5570 | Feats = 3 | Params = [0.94, 0.82, 0.87, 0.42]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.558          -1.294        0
+    1              20          -1.558          -0.726        0
+    2              30          -1.565          -1.235        0
+    3              40          -1.565          -1.432        1
+    4              50           -1.57          -1.392        0
+    5              60           -1.57          -1.471        1
+    6              70          -1.574          -1.327        0
+    7              80          -1.622          -1.407        0
+    8              90          -1.622          -1.527        1
+    9             100          -1.642          -1.566        0
+   10             110          -1.642          -1.575        1
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6424 | Feats = 5 | Params = [1.00, 2.00, 0.69, 0.50]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7614 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.8095 | Feats:  4 | Q: 0.82
+Gen  3 | Best Fit:  1.8095 | Feats:  4 | Q: 0.49
+Gen  4 | Best Fit:  1.8095 | Feats:  4 | Q: 0.30
+Gen  5 | Best Fit:  1.8095 | Feats:  4 | Q: 0.18
+Gen  6 | Best Fit:  1.8095 | Feats:  4 | Q: 0.11
+Gen  7 | DISPERSAL TRIGGERED (Q=0.06)
+Gen  7 | Best Fit:  1.8095 | Feats:  4 | Q: 0.06
+Gen  8 | Best Fit:  1.8095 | Feats:  4 | Q: 0.04
+Gen  9 | Best Fit:  1.8095 | Feats:  4 | Q: 0.02
+Gen 10 | DISPERSAL TRIGGERED (Q=0.01)
+Gen 10 | Best Fit:  1.8095 | Feats:  4 | Q: 0.01
+
+Extracting Best Configuration...
+Best Fit = 1.8095 | Feats = 4 | Params = [0.69, 0.97, 0.50, 0.43]
+  RS   -> Acc: 0.7037, AUC: 0.8264, F1: 0.6364
+  PSO  -> Acc: 0.7778, AUC: 0.8910, F1: 0.7143
+  QSDO -> Acc: 0.7222, AUC: 0.8222, F1: 0.7273
+
+=== SEED 11 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5258 | Feats:  7 | Radius: 0.63
+Gen  2 | Best Fit:  1.6120 | Feats:  4 | Radius: 0.97
+Gen  3 | Best Fit:  1.6120 | Feats:  4 | Radius: 0.97
+Gen  4 | Best Fit:  1.6120 | Feats:  4 | Radius: 0.97
+Gen  5 | Best Fit:  1.6120 | Feats:  4 | Radius: 0.97
+Gen  6 | Best Fit:  1.6120 | Feats:  4 | Radius: 0.97
+Gen  7 | Best Fit:  1.6120 | Feats:  4 | Radius: 0.97
+Gen  8 | Best Fit:  1.6120 | Feats:  4 | Radius: 0.97
+Gen  9 | Best Fit:  1.6120 | Feats:  4 | Radius: 0.97
+Gen 10 | Best Fit:  1.6120 | Feats:  4 | Radius: 0.97
+
+Extracting Best Configuration...
+Best Fit = 1.6120 | Feats = 4 | Params = [0.97, 1.35, 0.73, 0.25]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.561          -1.301        0
+    1              20          -1.561         -0.7462        0
+    2              30          -1.561          -1.284        1
+    3              40          -1.607          -1.239        0
+    4              50          -1.607          -1.426        1
+    5              60          -1.612          -1.401        0
+    6              70          -1.615          -1.421        0
+    7              80          -1.619          -1.513        0
+    8              90          -1.619          -1.428        1
+    9             100          -1.624          -1.379        0
+   10             110          -1.624          -1.529        1
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6235 | Feats = 6 | Params = [0.96, 2.00, 0.90, 0.23]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.8672 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.8672 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.8672 | Feats:  5 | Q: 0.25
+Gen  4 | Best Fit:  1.8672 | Feats:  5 | Q: 0.15
+Gen  5 | Best Fit:  1.8672 | Feats:  5 | Q: 0.09
+Gen  6 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  6 | Best Fit:  1.8672 | Feats:  5 | Q: 0.05
+Gen  7 | Best Fit:  1.8672 | Feats:  5 | Q: 0.03
+Gen  8 | Best Fit:  1.8672 | Feats:  5 | Q: 0.02
+Gen  9 | DISPERSAL TRIGGERED (Q=0.01)
+Gen  9 | Best Fit:  1.8672 | Feats:  5 | Q: 0.01
+Gen 10 | Best Fit:  1.8672 | Feats:  5 | Q: 0.01
+
+Extracting Best Configuration...
+Best Fit = 1.8672 | Feats = 5 | Params = [0.16, 1.37, 0.90, 0.50]
+  RS   -> Acc: 0.7593, AUC: 0.7431, F1: 0.7234
+  PSO  -> Acc: 0.7593, AUC: 0.7681, F1: 0.6977
+  QSDO -> Acc: 0.8333, AUC: 0.8542, F1: 0.8000
+
+=== SEED 12 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.6118 | Feats:  6 | Radius: 0.29
+Gen  2 | Best Fit:  1.6714 | Feats:  4 | Radius: 0.54
+Gen  3 | Best Fit:  1.6714 | Feats:  4 | Radius: 0.54
+Gen  4 | Best Fit:  1.6714 | Feats:  4 | Radius: 0.54
+Gen  5 | Best Fit:  1.6714 | Feats:  4 | Radius: 0.54
+Gen  6 | Best Fit:  1.6714 | Feats:  4 | Radius: 0.54
+Gen  7 | Best Fit:  1.6714 | Feats:  4 | Radius: 0.54
+Gen  8 | Best Fit:  1.6714 | Feats:  4 | Radius: 0.54
+Gen  9 | Best Fit:  1.6714 | Feats:  4 | Radius: 0.54
+Gen 10 | Best Fit:  1.6714 | Feats:  4 | Radius: 0.54
+
+Extracting Best Configuration...
+Best Fit = 1.6714 | Feats = 4 | Params = [0.54, 1.11, 0.85, 0.42]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.601          -1.321        0
+    1              20          -1.601         -0.8376        0
+    2              30          -1.633          -1.346        0
+    3              40          -1.633          -1.405        1
+    4              50          -1.673          -1.583        0
+    5              60          -1.696           -1.51        0
+    6              70          -1.696          -1.577        1
+    7              80          -1.696          -1.618        2
+    8              90          -1.696          -1.622        3
+    9             100          -1.703          -1.586        0
+   10             110          -1.703          -1.609        1
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.7028 | Feats = 5 | Params = [1.00, 2.00, 0.56, 0.50]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7837 | Feats:  6 | Q: 0.70
+Gen  2 | Best Fit:  1.8621 | Feats:  5 | Q: 0.82
+Gen  3 | Best Fit:  1.8621 | Feats:  5 | Q: 0.49
+Gen  4 | Best Fit:  1.8621 | Feats:  5 | Q: 0.30
+Gen  5 | Best Fit:  1.8621 | Feats:  5 | Q: 0.18
+Gen  6 | Best Fit:  1.8621 | Feats:  5 | Q: 0.11
+Gen  7 | DISPERSAL TRIGGERED (Q=0.06)
+Gen  7 | Best Fit:  1.8621 | Feats:  5 | Q: 0.06
+Gen  8 | Best Fit:  1.8621 | Feats:  5 | Q: 0.04
+Gen  9 | Best Fit:  1.8908 | Feats:  4 | Q: 0.42
+Gen 10 | Best Fit:  1.8908 | Feats:  4 | Q: 0.25
+
+Extracting Best Configuration...
+Best Fit = 1.8908 | Feats = 4 | Params = [1.00, 1.91, 0.90, 0.16]
+  RS   -> Acc: 0.6481, AUC: 0.6896, F1: 0.6275
+  PSO  -> Acc: 0.7407, AUC: 0.8056, F1: 0.6957
+  QSDO -> Acc: 0.7222, AUC: 0.7410, F1: 0.6939
+
+=== SEED 13 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5667 | Feats:  4 | Radius: 0.92
+Gen  2 | Best Fit:  1.6734 | Feats:  4 | Radius: 0.97
+Gen  3 | Best Fit:  1.6734 | Feats:  4 | Radius: 0.97
+Gen  4 | Best Fit:  1.6734 | Feats:  4 | Radius: 0.97
+Gen  5 | Best Fit:  1.6734 | Feats:  4 | Radius: 0.97
+Gen  6 | Best Fit:  1.6734 | Feats:  4 | Radius: 0.97
+Gen  7 | Best Fit:  1.6734 | Feats:  4 | Radius: 0.97
+Gen  8 | Best Fit:  1.6734 | Feats:  4 | Radius: 0.97
+Gen  9 | Best Fit:  1.6734 | Feats:  4 | Radius: 0.97
+Gen 10 | Best Fit:  1.6734 | Feats:  4 | Radius: 0.97
+
+Extracting Best Configuration...
+Best Fit = 1.6734 | Feats = 4 | Params = [0.97, 1.35, 0.73, 0.25]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.599          -1.359        0
+    1              20          -1.599         -0.7655        0
+    2              30          -1.644          -1.422        0
+    3              40           -1.65          -1.432        0
+    4              50          -1.657          -1.573        0
+    5              60          -1.657           -1.24        1
+    6              70          -1.658           -1.59        0
+    7              80          -1.664          -1.483        0
+    8              90          -1.664          -1.541        1
+    9             100          -1.664          -1.597        2
+   10             110          -1.664          -1.571        3
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6641 | Feats = 3 | Params = [0.82, 1.63, 0.50, 0.15]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7828 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.7828 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.7828 | Feats:  5 | Q: 0.25
+Gen  4 | Best Fit:  1.8003 | Feats:  4 | Q: 0.55
+Gen  5 | Best Fit:  1.8148 | Feats:  6 | Q: 0.73
+Gen  6 | Best Fit:  1.8565 | Feats:  4 | Q: 0.84
+Gen  7 | Best Fit:  1.8565 | Feats:  4 | Q: 0.50
+Gen  8 | Best Fit:  1.8565 | Feats:  4 | Q: 0.30
+Gen  9 | Best Fit:  1.8565 | Feats:  4 | Q: 0.18
+Gen 10 | Best Fit:  1.8565 | Feats:  4 | Q: 0.11
+
+Extracting Best Configuration...
+Best Fit = 1.8565 | Feats = 4 | Params = [0.63, 1.17, 0.84, 0.45]
+  RS   -> Acc: 0.6481, AUC: 0.7111, F1: 0.5957
+  PSO  -> Acc: 0.6852, AUC: 0.7750, F1: 0.6792
+  QSDO -> Acc: 0.7037, AUC: 0.7965, F1: 0.7143
+
+=== SEED 14 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5931 | Feats:  4 | Radius: 0.92
+Gen  2 | Best Fit:  1.6502 | Feats:  4 | Radius: 0.97
+Gen  3 | Best Fit:  1.6502 | Feats:  4 | Radius: 0.97
+Gen  4 | Best Fit:  1.6502 | Feats:  4 | Radius: 0.97
+Gen  5 | Best Fit:  1.6502 | Feats:  4 | Radius: 0.97
+Gen  6 | Best Fit:  1.6502 | Feats:  4 | Radius: 0.97
+Gen  7 | Best Fit:  1.6502 | Feats:  4 | Radius: 0.97
+Gen  8 | Best Fit:  1.6502 | Feats:  4 | Radius: 0.97
+Gen  9 | Best Fit:  1.6502 | Feats:  4 | Radius: 0.97
+Gen 10 | Best Fit:  1.6502 | Feats:  4 | Radius: 0.97
+
+Extracting Best Configuration...
+Best Fit = 1.6502 | Feats = 4 | Params = [0.97, 1.35, 0.73, 0.25]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.621          -1.366        0
+    1              20          -1.621         -0.8216        0
+    2              30          -1.621           -1.16        1
+    3              40          -1.643          -1.231        0
+    4              50          -1.643          -1.384        1
+    5              60          -1.643          -1.574        0
+    6              70          -1.648          -1.516        0
+    7              80          -1.678          -1.587        0
+    8              90          -1.678          -1.532        1
+    9             100          -1.679          -1.531        0
+   10             110          -1.679          -1.579        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6794 | Feats = 5 | Params = [0.75, 2.00, 0.90, 0.26]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.8123 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.8123 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.8198 | Feats:  6 | Q: 0.65
+Gen  4 | Best Fit:  1.8488 | Feats:  4 | Q: 0.79
+Gen  5 | Best Fit:  1.8874 | Feats:  5 | Q: 0.87
+Gen  6 | Best Fit:  1.8874 | Feats:  5 | Q: 0.52
+Gen  7 | Best Fit:  1.8874 | Feats:  5 | Q: 0.31
+Gen  8 | Best Fit:  1.8874 | Feats:  5 | Q: 0.19
+Gen  9 | Best Fit:  1.8874 | Feats:  5 | Q: 0.11
+Gen 10 | DISPERSAL TRIGGERED (Q=0.07)
+Gen 10 | Best Fit:  1.8874 | Feats:  5 | Q: 0.07
+
+Extracting Best Configuration...
+Best Fit = 1.8874 | Feats = 5 | Params = [0.86, 2.00, 0.73, 0.24]
+  RS   -> Acc: 0.7593, AUC: 0.7722, F1: 0.7111
+  PSO  -> Acc: 0.7407, AUC: 0.7250, F1: 0.6957
+  QSDO -> Acc: 0.7963, AUC: 0.8368, F1: 0.7660
+
+=== SEED 15 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5536 | Feats:  7 | Radius: 0.63
+Gen  2 | Best Fit:  1.5536 | Feats:  7 | Radius: 0.63
+Gen  3 | Best Fit:  1.5536 | Feats:  7 | Radius: 0.63
+Gen  4 | Best Fit:  1.5536 | Feats:  7 | Radius: 0.63
+Gen  5 | Best Fit:  1.5545 | Feats:  7 | Radius: 0.66
+Gen  6 | Best Fit:  1.6274 | Feats:  6 | Radius: 0.86
+Gen  7 | Best Fit:  1.6274 | Feats:  6 | Radius: 0.86
+Gen  8 | Best Fit:  1.6274 | Feats:  6 | Radius: 0.86
+Gen  9 | Best Fit:  1.6274 | Feats:  6 | Radius: 0.86
+Gen 10 | Best Fit:  1.6274 | Feats:  6 | Radius: 0.86
+
+Extracting Best Configuration...
+Best Fit = 1.6274 | Feats = 6 | Params = [0.86, 1.37, 0.53, 0.36]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.535          -1.306        0
+    1              20          -1.535         -0.7156        0
+    2              30          -1.559          -1.422        0
+    3              40          -1.576          -1.504        0
+    4              50          -1.576            -1.5        1
+    5              60          -1.576          -1.526        2
+    6              70          -1.599          -1.529        0
+    7              80          -1.603          -1.541        0
+    8              90          -1.614          -1.557        0
+    9             100          -1.614          -1.531        1
+   10             110           -1.65          -1.591        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6503 | Feats = 6 | Params = [1.00, 2.00, 0.51, 0.29]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7110 | Feats:  6 | Q: 0.70
+Gen  2 | Best Fit:  1.8263 | Feats:  8 | Q: 0.82
+Gen  3 | Best Fit:  1.8263 | Feats:  8 | Q: 0.49
+Gen  4 | Best Fit:  1.8263 | Feats:  8 | Q: 0.30
+Gen  5 | Best Fit:  1.8263 | Feats:  8 | Q: 0.18
+Gen  6 | Best Fit:  1.8263 | Feats:  8 | Q: 0.11
+Gen  7 | DISPERSAL TRIGGERED (Q=0.06)
+Gen  7 | Best Fit:  1.8263 | Feats:  8 | Q: 0.06
+Gen  8 | Best Fit:  1.8263 | Feats:  8 | Q: 0.04
+Gen  9 | Best Fit:  1.8263 | Feats:  8 | Q: 0.02
+Gen 10 | DISPERSAL TRIGGERED (Q=0.01)
+Gen 10 | Best Fit:  1.8263 | Feats:  8 | Q: 0.01
+
+Extracting Best Configuration...
+Best Fit = 1.8263 | Feats = 8 | Params = [0.78, 1.85, 0.73, 0.50]
+  RS   -> Acc: 0.7593, AUC: 0.8208, F1: 0.7451
+  PSO  -> Acc: 0.7407, AUC: 0.8208, F1: 0.7407
+  QSDO -> Acc: 0.7963, AUC: 0.8722, F1: 0.7755
+
+=== SEED 16 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5813 | Feats:  7 | Radius: 0.63
+Gen  2 | Best Fit:  1.5813 | Feats:  7 | Radius: 0.63
+Gen  3 | Best Fit:  1.5846 | Feats:  6 | Radius: 0.56
+Gen  4 | Best Fit:  1.5963 | Feats:  3 | Radius: 0.40
+Gen  5 | Best Fit:  1.5963 | Feats:  3 | Radius: 0.40
+Gen  6 | Best Fit:  1.6028 | Feats:  5 | Radius: 0.88
+Gen  7 | Best Fit:  1.6061 | Feats:  7 | Radius: 0.99
+Gen  8 | Best Fit:  1.6061 | Feats:  7 | Radius: 0.99
+Gen  9 | Best Fit:  1.6061 | Feats:  7 | Radius: 0.99
+Gen 10 | Best Fit:  1.6061 | Feats:  7 | Radius: 0.99
+
+Extracting Best Configuration...
+Best Fit = 1.6061 | Feats = 7 | Params = [0.99, 1.23, 0.57, 0.38]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.553           -1.29        0
+    1              20          -1.553         -0.7244        0
+    2              30          -1.566          -1.136        0
+    3              40          -1.635          -1.493        0
+    4              50          -1.635          -1.519        1
+    5              60          -1.635          -1.505        2
+    6              70          -1.635          -1.551        3
+    7              80          -1.635          -1.545        4
+    8              90          -1.635          -1.556        5
+    9             100          -1.646          -1.533        0
+   10             110          -1.651          -1.597        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6514 | Feats = 5 | Params = [0.94, 1.83, 0.90, 0.29]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7812 | Feats:  6 | Q: 0.70
+Gen  2 | Best Fit:  1.7812 | Feats:  6 | Q: 0.42
+Gen  3 | Best Fit:  1.7812 | Feats:  6 | Q: 0.25
+Gen  4 | Best Fit:  1.7812 | Feats:  6 | Q: 0.15
+Gen  5 | Best Fit:  1.7915 | Feats:  4 | Q: 0.49
+Gen  6 | Best Fit:  1.7915 | Feats:  4 | Q: 0.29
+Gen  7 | Best Fit:  1.8137 | Feats:  5 | Q: 0.58
+Gen  8 | Best Fit:  1.8601 | Feats:  3 | Q: 0.75
+Gen  9 | Best Fit:  1.8821 | Feats:  4 | Q: 0.85
+Gen 10 | Best Fit:  1.8864 | Feats:  6 | Q: 0.91
+
+Extracting Best Configuration...
+Best Fit = 1.8864 | Feats = 6 | Params = [0.66, 1.53, 0.72, 0.50]
+  RS   -> Acc: 0.7778, AUC: 0.8750, F1: 0.7391
+  PSO  -> Acc: 0.7963, AUC: 0.8507, F1: 0.7660
+  QSDO -> Acc: 0.7778, AUC: 0.8903, F1: 0.7500
+
+=== SEED 17 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5031 | Feats:  4 | Radius: 0.92
+Gen  2 | Best Fit:  1.6362 | Feats:  4 | Radius: 0.88
+Gen  3 | Best Fit:  1.6362 | Feats:  4 | Radius: 0.88
+Gen  4 | Best Fit:  1.6362 | Feats:  4 | Radius: 0.88
+Gen  5 | Best Fit:  1.6362 | Feats:  4 | Radius: 0.88
+Gen  6 | Best Fit:  1.6362 | Feats:  4 | Radius: 0.88
+Gen  7 | Best Fit:  1.6362 | Feats:  4 | Radius: 0.88
+Gen  8 | Best Fit:  1.6362 | Feats:  4 | Radius: 0.88
+Gen  9 | Best Fit:  1.6362 | Feats:  4 | Radius: 0.88
+Gen 10 | Best Fit:  1.6362 | Feats:  4 | Radius: 0.88
+
+Extracting Best Configuration...
+Best Fit = 1.6362 | Feats = 4 | Params = [0.88, 1.50, 0.54, 0.22]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.584           -1.31        0
+    1              20          -1.584         -0.7601        0
+    2              30           -1.64          -1.431        0
+    3              40           -1.64          -1.484        1
+    4              50           -1.64          -1.549        2
+    5              60           -1.64          -1.459        3
+    6              70          -1.642          -1.514        0
+    7              80          -1.642          -1.552        1
+    8              90          -1.642          -1.563        2
+    9             100          -1.642          -1.557        3
+   10             110          -1.642          -1.559        4
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6415 | Feats = 4 | Params = [1.00, 1.77, 0.56, 0.32]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.6548 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.6548 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.6548 | Feats:  5 | Q: 0.25
+Gen  4 | Best Fit:  1.6548 | Feats:  5 | Q: 0.15
+Gen  5 | Best Fit:  1.7062 | Feats:  4 | Q: 0.49
+Gen  6 | Best Fit:  1.7062 | Feats:  4 | Q: 0.29
+Gen  7 | Best Fit:  1.7062 | Feats:  4 | Q: 0.18
+Gen  8 | Best Fit:  1.7062 | Feats:  4 | Q: 0.11
+Gen  9 | DISPERSAL TRIGGERED (Q=0.06)
+Gen  9 | Best Fit:  1.7062 | Feats:  4 | Q: 0.06
+Gen 10 | Best Fit:  1.7062 | Feats:  4 | Q: 0.04
+
+Extracting Best Configuration...
+Best Fit = 1.7062 | Feats = 4 | Params = [0.95, 2.00, 0.75, 0.10]
+  RS   -> Acc: 0.7593, AUC: 0.8333, F1: 0.7547
+  PSO  -> Acc: 0.7222, AUC: 0.8097, F1: 0.6939
+  QSDO -> Acc: 0.7593, AUC: 0.7910, F1: 0.7451
+
+=== SEED 18 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.6154 | Feats:  4 | Radius: 0.92
+Gen  2 | Best Fit:  1.6265 | Feats:  4 | Radius: 0.88
+Gen  3 | Best Fit:  1.6265 | Feats:  4 | Radius: 0.88
+Gen  4 | Best Fit:  1.6265 | Feats:  4 | Radius: 0.88
+Gen  5 | Best Fit:  1.6265 | Feats:  4 | Radius: 0.88
+Gen  6 | Best Fit:  1.6488 | Feats:  5 | Radius: 0.88
+Gen  7 | Best Fit:  1.6488 | Feats:  5 | Radius: 0.88
+Gen  8 | Best Fit:  1.6488 | Feats:  5 | Radius: 0.88
+Gen  9 | Best Fit:  1.6488 | Feats:  5 | Radius: 0.88
+Gen 10 | Best Fit:  1.6488 | Feats:  5 | Radius: 0.88
+
+Extracting Best Configuration...
+Best Fit = 1.6488 | Feats = 5 | Params = [0.88, 1.65, 0.72, 0.36]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.565          -1.291        0
+    1              20          -1.565         -0.6804        0
+    2              30          -1.565          -1.361        1
+    3              40          -1.667           -1.52        0
+    4              50          -1.667            -1.4        1
+    5              60          -1.667          -1.389        2
+    6              70           -1.68          -1.513        0
+    7              80           -1.68          -1.303        1
+    8              90           -1.68          -1.598        2
+    9             100           -1.68          -1.431        3
+   10             110           -1.68          -1.548        4
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6804 | Feats = 5 | Params = [0.59, 1.68, 0.69, 0.50]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.8749 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.8749 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.8749 | Feats:  5 | Q: 0.25
+Gen  4 | Best Fit:  1.8749 | Feats:  5 | Q: 0.15
+Gen  5 | Best Fit:  1.8749 | Feats:  5 | Q: 0.09
+Gen  6 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  6 | Best Fit:  1.8749 | Feats:  5 | Q: 0.05
+Gen  7 | Best Fit:  1.8749 | Feats:  5 | Q: 0.03
+Gen  8 | Best Fit:  1.8749 | Feats:  5 | Q: 0.02
+Gen  9 | DISPERSAL TRIGGERED (Q=0.01)
+Gen  9 | Best Fit:  1.8749 | Feats:  5 | Q: 0.01
+Gen 10 | Best Fit:  1.8749 | Feats:  5 | Q: 0.01
+
+Extracting Best Configuration...
+Best Fit = 1.8749 | Feats = 5 | Params = [0.76, 1.68, 0.77, 0.45]
+  RS   -> Acc: 0.8148, AUC: 0.8278, F1: 0.7619
+  PSO  -> Acc: 0.6852, AUC: 0.7819, F1: 0.6667
+  QSDO -> Acc: 0.7407, AUC: 0.7958, F1: 0.7308
+
+=== SEED 19 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5498 | Feats:  4 | Radius: 0.92
+Gen  2 | Best Fit:  1.5825 | Feats:  4 | Radius: 0.88
+Gen  3 | Best Fit:  1.6337 | Feats:  6 | Radius: 0.56
+Gen  4 | Best Fit:  1.6337 | Feats:  6 | Radius: 0.56
+Gen  5 | Best Fit:  1.6337 | Feats:  6 | Radius: 0.56
+Gen  6 | Best Fit:  1.6337 | Feats:  6 | Radius: 0.56
+Gen  7 | Best Fit:  1.6337 | Feats:  6 | Radius: 0.56
+Gen  8 | Best Fit:  1.6337 | Feats:  6 | Radius: 0.56
+Gen  9 | Best Fit:  1.6337 | Feats:  6 | Radius: 0.56
+Gen 10 | Best Fit:  1.6337 | Feats:  6 | Radius: 0.56
+
+Extracting Best Configuration...
+Best Fit = 1.6337 | Feats = 6 | Params = [0.56, 1.64, 0.76, 0.26]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.523           -1.28        0
+    1              20          -1.523         -0.6892        0
+    2              30          -1.569          -1.234        0
+    3              40          -1.603          -1.378        0
+    4              50          -1.603          -1.411        1
+    5              60          -1.603          -1.345        2
+    6              70          -1.603          -1.511        3
+    7              80          -1.603          -1.486        4
+    8              90          -1.603          -1.506        5
+    9             100          -1.616          -1.511        0
+   10             110          -1.616          -1.425        1
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6161 | Feats = 5 | Params = [0.94, 1.69, 0.82, 0.15]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7314 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.7314 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.7314 | Feats:  5 | Q: 0.25
+Gen  4 | Best Fit:  1.7727 | Feats:  5 | Q: 0.55
+Gen  5 | Best Fit:  1.7785 | Feats:  6 | Q: 0.73
+Gen  6 | Best Fit:  1.7785 | Feats:  6 | Q: 0.44
+Gen  7 | Best Fit:  1.7967 | Feats:  6 | Q: 0.66
+Gen  8 | Best Fit:  1.7967 | Feats:  6 | Q: 0.40
+Gen  9 | Best Fit:  1.7967 | Feats:  6 | Q: 0.24
+Gen 10 | Best Fit:  1.7967 | Feats:  6 | Q: 0.14
+
+Extracting Best Configuration...
+Best Fit = 1.7967 | Feats = 6 | Params = [0.76, 1.56, 0.86, 0.46]
+  RS   -> Acc: 0.8148, AUC: 0.8736, F1: 0.7917
+  PSO  -> Acc: 0.8704, AUC: 0.9361, F1: 0.8571
+  QSDO -> Acc: 0.8519, AUC: 0.9250, F1: 0.8333
+
+=== SEED 20 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5357 | Feats:  7 | Radius: 0.63
+Gen  2 | Best Fit:  1.5981 | Feats:  4 | Radius: 0.88
+Gen  3 | Best Fit:  1.5981 | Feats:  4 | Radius: 0.88
+Gen  4 | Best Fit:  1.5981 | Feats:  4 | Radius: 0.88
+Gen  5 | Best Fit:  1.6455 | Feats:  4 | Radius: 0.70
+Gen  6 | Best Fit:  1.6455 | Feats:  4 | Radius: 0.70
+Gen  7 | Best Fit:  1.6455 | Feats:  4 | Radius: 0.70
+Gen  8 | Best Fit:  1.6455 | Feats:  4 | Radius: 0.70
+Gen  9 | Best Fit:  1.6455 | Feats:  4 | Radius: 0.70
+Gen 10 | Best Fit:  1.6455 | Feats:  4 | Radius: 0.70
+
+Extracting Best Configuration...
+Best Fit = 1.6455 | Feats = 4 | Params = [0.70, 1.07, 0.53, 0.28]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.565          -1.318        0
+    1              20          -1.566         -0.7697        0
+    2              30          -1.566          -1.435        1
+    3              40          -1.566          -1.325        2
+    4              50          -1.599          -1.444        0
+    5              60          -1.643          -1.483        0
+    6              70          -1.643          -1.508        1
+    7              80          -1.656          -1.456        0
+    8              90          -1.656          -1.398        1
+    9             100          -1.656          -1.604        2
+   10             110          -1.659          -1.615        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6591 | Feats = 5 | Params = [1.00, 2.00, 0.90, 0.50]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.6589 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.6589 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.6589 | Feats:  5 | Q: 0.25
+Gen  4 | Best Fit:  1.7409 | Feats:  5 | Q: 0.55
+Gen  5 | Best Fit:  1.7409 | Feats:  5 | Q: 0.33
+Gen  6 | Best Fit:  1.7409 | Feats:  5 | Q: 0.20
+Gen  7 | Best Fit:  1.7409 | Feats:  5 | Q: 0.12
+Gen  8 | DISPERSAL TRIGGERED (Q=0.07)
+Gen  8 | Best Fit:  1.7409 | Feats:  5 | Q: 0.07
+Gen  9 | Best Fit:  1.7409 | Feats:  5 | Q: 0.04
+Gen 10 | Best Fit:  1.7409 | Feats:  5 | Q: 0.03
+
+Extracting Best Configuration...
+Best Fit = 1.7409 | Feats = 5 | Params = [0.89, 0.90, 0.90, 0.38]
+  RS   -> Acc: 0.7407, AUC: 0.7792, F1: 0.6957
+  PSO  -> Acc: 0.8148, AUC: 0.8715, F1: 0.7727
+  QSDO -> Acc: 0.7593, AUC: 0.7847, F1: 0.7234
+
+=== SEED 21 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5963 | Feats:  4 | Radius: 0.92
+Gen  2 | Best Fit:  1.5963 | Feats:  4 | Radius: 0.92
+Gen  3 | Best Fit:  1.5963 | Feats:  4 | Radius: 0.92
+Gen  4 | Best Fit:  1.5963 | Feats:  4 | Radius: 0.92
+Gen  5 | Best Fit:  1.5963 | Feats:  4 | Radius: 0.92
+Gen  6 | Best Fit:  1.5963 | Feats:  4 | Radius: 0.92
+Gen  7 | Best Fit:  1.5963 | Feats:  4 | Radius: 0.92
+Gen  8 | Best Fit:  1.5963 | Feats:  4 | Radius: 0.92
+Gen  9 | Best Fit:  1.5963 | Feats:  4 | Radius: 0.92
+Gen 10 | Best Fit:  1.5963 | Feats:  4 | Radius: 0.92
+
+Extracting Best Configuration...
+Best Fit = 1.5963 | Feats = 4 | Params = [0.92, 1.09, 0.64, 0.34]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.558          -1.304        0
+    1              20          -1.558         -0.7093        0
+    2              30          -1.563          -1.158        0
+    3              40          -1.563          -1.334        1
+    4              50          -1.563          -1.402        2
+    5              60          -1.563          -1.144        3
+    6              70          -1.567          -1.273        0
+    7              80          -1.567           -1.28        1
+    8              90          -1.579          -1.392        0
+    9             100          -1.579          -1.477        1
+   10             110          -1.583          -1.351        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.5825 | Feats = 5 | Params = [0.75, 1.61, 0.86, 0.19]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7443 | Feats:  3 | Q: 0.70
+Gen  2 | Best Fit:  1.7774 | Feats:  3 | Q: 0.82
+Gen  3 | Best Fit:  1.7774 | Feats:  3 | Q: 0.49
+Gen  4 | Best Fit:  1.7774 | Feats:  3 | Q: 0.30
+Gen  5 | Best Fit:  1.7774 | Feats:  3 | Q: 0.18
+Gen  6 | Best Fit:  1.7991 | Feats:  5 | Q: 0.51
+Gen  7 | Best Fit:  1.7991 | Feats:  5 | Q: 0.30
+Gen  8 | Best Fit:  1.7991 | Feats:  5 | Q: 0.18
+Gen  9 | Best Fit:  1.7991 | Feats:  5 | Q: 0.11
+Gen 10 | DISPERSAL TRIGGERED (Q=0.07)
+Gen 10 | Best Fit:  1.7991 | Feats:  5 | Q: 0.07
+
+Extracting Best Configuration...
+Best Fit = 1.7991 | Feats = 5 | Params = [1.00, 2.00, 0.57, 0.30]
+  RS   -> Acc: 0.6852, AUC: 0.8347, F1: 0.6667
+  PSO  -> Acc: 0.6296, AUC: 0.6556, F1: 0.6154
+  QSDO -> Acc: 0.6667, AUC: 0.8056, F1: 0.6667
+
+=== SEED 22 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5647 | Feats:  7 | Radius: 0.63
+Gen  2 | Best Fit:  1.6166 | Feats:  4 | Radius: 0.88
+Gen  3 | Best Fit:  1.6166 | Feats:  4 | Radius: 0.88
+Gen  4 | Best Fit:  1.6166 | Feats:  4 | Radius: 0.88
+Gen  5 | Best Fit:  1.6873 | Feats:  7 | Radius: 0.66
+Gen  6 | Best Fit:  1.6873 | Feats:  7 | Radius: 0.66
+Gen  7 | Best Fit:  1.6873 | Feats:  7 | Radius: 0.66
+Gen  8 | Best Fit:  1.6873 | Feats:  7 | Radius: 0.66
+Gen  9 | Best Fit:  1.6873 | Feats:  7 | Radius: 0.66
+Gen 10 | Best Fit:  1.6873 | Feats:  7 | Radius: 0.66
+
+Extracting Best Configuration...
+Best Fit = 1.6873 | Feats = 7 | Params = [0.66, 1.07, 0.53, 0.49]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.567          -1.317        0
+    1              20          -1.567         -0.6206        0
+    2              30           -1.65          -1.349        0
+    3              40           -1.65           -1.43        1
+    4              50           -1.65          -1.517        2
+    5              60          -1.664          -1.407        0
+    6              70          -1.664          -1.499        1
+    7              80          -1.664          -1.393        2
+    8              90          -1.664          -1.516        3
+    9             100          -1.664          -1.548        4
+   10             110          -1.664          -1.347        5
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6642 | Feats = 4 | Params = [1.00, 2.00, 0.77, 0.10]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.8227 | Feats:  8 | Q: 0.70
+Gen  2 | Best Fit:  1.8227 | Feats:  8 | Q: 0.42
+Gen  3 | Best Fit:  1.8227 | Feats:  8 | Q: 0.25
+Gen  4 | Best Fit:  1.8227 | Feats:  8 | Q: 0.15
+Gen  5 | Best Fit:  1.8227 | Feats:  8 | Q: 0.09
+Gen  6 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  6 | Best Fit:  1.8227 | Feats:  8 | Q: 0.05
+Gen  7 | Best Fit:  1.8227 | Feats:  8 | Q: 0.03
+Gen  8 | Best Fit:  1.8227 | Feats:  8 | Q: 0.02
+Gen  9 | DISPERSAL TRIGGERED (Q=0.01)
+Gen  9 | Best Fit:  1.8227 | Feats:  8 | Q: 0.01
+Gen 10 | Best Fit:  1.8560 | Feats:  7 | Q: 0.41
+
+Extracting Best Configuration...
+Best Fit = 1.8560 | Feats = 7 | Params = [0.76, 1.87, 0.58, 0.41]
+  RS   -> Acc: 0.7778, AUC: 0.7833, F1: 0.7692
+  PSO  -> Acc: 0.7778, AUC: 0.8458, F1: 0.7692
+  QSDO -> Acc: 0.7593, AUC: 0.8153, F1: 0.7347
+
+=== SEED 23 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5974 | Feats:  4 | Radius: 0.92
+Gen  2 | Best Fit:  1.6396 | Feats:  4 | Radius: 0.88
+Gen  3 | Best Fit:  1.6396 | Feats:  4 | Radius: 0.88
+Gen  4 | Best Fit:  1.6396 | Feats:  4 | Radius: 0.88
+Gen  5 | Best Fit:  1.6396 | Feats:  4 | Radius: 0.88
+Gen  6 | Best Fit:  1.6396 | Feats:  4 | Radius: 0.88
+Gen  7 | Best Fit:  1.6396 | Feats:  4 | Radius: 0.88
+Gen  8 | Best Fit:  1.6396 | Feats:  4 | Radius: 0.88
+Gen  9 | Best Fit:  1.6396 | Feats:  4 | Radius: 0.88
+Gen 10 | Best Fit:  1.6396 | Feats:  4 | Radius: 0.88
+
+Extracting Best Configuration...
+Best Fit = 1.6396 | Feats = 4 | Params = [0.88, 1.50, 0.54, 0.22]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.551          -1.309        0
+    1              20          -1.553         -0.8523        0
+    2              30          -1.553          -1.342        1
+    3              40          -1.614          -1.483        0
+    4              50          -1.614          -1.417        1
+    5              60          -1.614          -1.443        2
+    6              70          -1.614            -1.5        3
+    7              80          -1.614          -1.517        4
+    8              90          -1.614          -1.454        5
+    9             100          -1.614          -1.486        6
+   10             110          -1.614          -1.572        7
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6144 | Feats = 5 | Params = [1.00, 1.27, 0.76, 0.39]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7328 | Feats:  8 | Q: 0.70
+Gen  2 | Best Fit:  1.7328 | Feats:  8 | Q: 0.42
+Gen  3 | Best Fit:  1.7328 | Feats:  8 | Q: 0.25
+Gen  4 | Best Fit:  1.7328 | Feats:  8 | Q: 0.15
+Gen  5 | Best Fit:  1.7328 | Feats:  8 | Q: 0.09
+Gen  6 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  6 | Best Fit:  1.7328 | Feats:  8 | Q: 0.05
+Gen  7 | Best Fit:  1.7505 | Feats:  6 | Q: 0.43
+Gen  8 | Best Fit:  1.7505 | Feats:  6 | Q: 0.26
+Gen  9 | Best Fit:  1.7505 | Feats:  6 | Q: 0.16
+Gen 10 | Best Fit:  1.7505 | Feats:  6 | Q: 0.09
+
+Extracting Best Configuration...
+Best Fit = 1.7505 | Feats = 6 | Params = [1.00, 1.78, 0.82, 0.46]
+  RS   -> Acc: 0.7407, AUC: 0.8403, F1: 0.7500
+  PSO  -> Acc: 0.8333, AUC: 0.8382, F1: 0.8163
+  QSDO -> Acc: 0.6852, AUC: 0.8361, F1: 0.6909
+
+=== SEED 24 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5718 | Feats:  4 | Radius: 0.92
+Gen  2 | Best Fit:  1.5912 | Feats:  4 | Radius: 0.97
+Gen  3 | Best Fit:  1.5912 | Feats:  4 | Radius: 0.97
+Gen  4 | Best Fit:  1.6092 | Feats:  3 | Radius: 0.40
+Gen  5 | Best Fit:  1.6092 | Feats:  3 | Radius: 0.40
+Gen  6 | Best Fit:  1.6092 | Feats:  3 | Radius: 0.40
+Gen  7 | Best Fit:  1.6092 | Feats:  3 | Radius: 0.40
+Gen  8 | Best Fit:  1.6092 | Feats:  3 | Radius: 0.40
+Gen  9 | Best Fit:  1.6092 | Feats:  3 | Radius: 0.40
+Gen 10 | Best Fit:  1.6092 | Feats:  3 | Radius: 0.40
+
+Extracting Best Configuration...
+Best Fit = 1.6092 | Feats = 3 | Params = [0.40, 1.41, 0.79, 0.25]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.586           -1.32        0
+    1              20          -1.586         -0.7362        0
+    2              30          -1.586          -1.286        1
+    3              40          -1.666          -1.334        0
+    4              50          -1.666          -1.359        1
+    5              60          -1.666          -1.557        2
+    6              70          -1.666          -1.577        3
+    7              80          -1.678          -1.596        0
+    8              90          -1.678          -1.601        1
+    9             100          -1.678          -1.522        2
+   10             110          -1.678          -1.603        3
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6778 | Feats = 5 | Params = [1.00, 1.28, 0.72, 0.14]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.6847 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.6847 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.6847 | Feats:  5 | Q: 0.25
+Gen  4 | Best Fit:  1.6891 | Feats:  5 | Q: 0.55
+Gen  5 | Best Fit:  1.7129 | Feats:  6 | Q: 0.73
+Gen  6 | Best Fit:  1.7129 | Feats:  6 | Q: 0.44
+Gen  7 | Best Fit:  1.7640 | Feats:  4 | Q: 0.66
+Gen  8 | Best Fit:  1.7640 | Feats:  4 | Q: 0.40
+Gen  9 | Best Fit:  1.7640 | Feats:  4 | Q: 0.24
+Gen 10 | Best Fit:  1.7640 | Feats:  4 | Q: 0.14
+
+Extracting Best Configuration...
+Best Fit = 1.7640 | Feats = 4 | Params = [0.38, 1.20, 0.82, 0.34]
+  RS   -> Acc: 0.6852, AUC: 0.7514, F1: 0.6531
+  PSO  -> Acc: 0.7222, AUC: 0.7569, F1: 0.6939
+  QSDO -> Acc: 0.7963, AUC: 0.8396, F1: 0.7660
+
+=== SEED 25 / 25 ===
+[RS Run]
+Random Search Optimization
+Gen  1 | Best Fit:  1.5639 | Feats:  4 | Radius: 0.92
+Gen  2 | Best Fit:  1.6327 | Feats:  4 | Radius: 0.97
+Gen  3 | Best Fit:  1.6327 | Feats:  4 | Radius: 0.97
+Gen  4 | Best Fit:  1.6327 | Feats:  4 | Radius: 0.97
+Gen  5 | Best Fit:  1.6327 | Feats:  4 | Radius: 0.97
+Gen  6 | Best Fit:  1.6327 | Feats:  4 | Radius: 0.97
+Gen  7 | Best Fit:  1.6327 | Feats:  4 | Radius: 0.97
+Gen  8 | Best Fit:  1.6327 | Feats:  4 | Radius: 0.97
+Gen  9 | Best Fit:  1.6327 | Feats:  4 | Radius: 0.97
+Gen 10 | Best Fit:  1.6327 | Feats:  4 | Radius: 0.97
+
+Extracting Best Configuration...
+Best Fit = 1.6327 | Feats = 4 | Params = [0.97, 1.35, 0.73, 0.25]
+[PSO Run]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.571           -1.35        0
+    1              20          -1.571         -0.8028        0
+    2              30          -1.579          -1.178        0
+    3              40          -1.621          -1.389        0
+    4              50          -1.643          -1.345        0
+    5              60          -1.643          -1.494        1
+    6              70          -1.645           -1.53        0
+    7              80          -1.645          -1.375        1
+    8              90          -1.645          -1.503        2
+    9             100          -1.645          -1.508        3
+   10             110          -1.645          -1.507        4
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6446 | Feats = 5 | Params = [0.74, 1.27, 0.50, 0.50]
+[QSDO Run]
+QSDO Optimization
+Gen  1 | Best Fit:  1.7751 | Feats:  5 | Q: 0.70
+Gen  2 | Best Fit:  1.7751 | Feats:  5 | Q: 0.42
+Gen  3 | Best Fit:  1.7805 | Feats:  6 | Q: 0.65
+Gen  4 | Best Fit:  1.8215 | Feats:  4 | Q: 0.79
+Gen  5 | Best Fit:  1.8215 | Feats:  4 | Q: 0.47
+Gen  6 | Best Fit:  1.8215 | Feats:  4 | Q: 0.28
+Gen  7 | Best Fit:  1.8246 | Feats:  7 | Q: 0.57
+Gen  8 | Best Fit:  1.8298 | Feats:  5 | Q: 0.74
+Gen  9 | Best Fit:  1.8298 | Feats:  5 | Q: 0.45
+Gen 10 | Best Fit:  1.8716 | Feats:  5 | Q: 0.67
+
+Extracting Best Configuration...
+Best Fit = 1.8716 | Feats = 5 | Params = [0.71, 1.28, 0.72, 0.49]
+  RS   -> Acc: 0.7407, AUC: 0.8083, F1: 0.6818
+  PSO  -> Acc: 0.5000, AUC: 0.5000, F1: 0.0000
+  QSDO -> Acc: 0.7037, AUC: 0.8264, F1: 0.5789
+
+=== FINAL RESULTS (Mean +/- SD) ===
+RS Accuracy   : 0.7430 +/- 0.0538
+PSO Accuracy  : 0.7444 +/- 0.0737
+QSDO Accuracy : 0.7585 +/- 0.0544
+
+RS AUC        : 0.8039 +/- 0.0549
+PSO AUC       : 0.8061 +/- 0.0854
+QSDO AUC      : 0.8218 +/- 0.0445
+
+RS F1         : 0.7108 +/- 0.0610
+PSO F1        : 0.6994 +/- 0.1550
+QSDO F1       : 0.7302 +/- 0.0607
+
+=== WILCOXON P-VALUES (QSDO vs PSO) ===
+Acc p-value: 0.2908
+AUC p-value: 0.6571
+F1  p-value: 0.1808
+>> 

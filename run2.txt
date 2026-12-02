@@ -1,0 +1,1590 @@
+>> cd('C:\Users\sssho\Downloads\Heart-CAD-main (1)\Heart-CAD-main\scripts')
+>> diary off; clear functions; evaluate_optimizers({'global_cad_cohort'}, 25)
+
+======================================================
+   STARTING 5-OPTIMIZER SUITE FOR: GLOBAL_CAD_COHORT (25 SEEDS)
+======================================================
+
+=== [GLOBAL_CAD_COHORT] SEED 1 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.6832 | Feats:  4 | Radius: 1.00
+Gen  2 | Best Fit:  1.6832 | Feats:  4 | Radius: 1.00
+Gen  3 | Best Fit:  1.6832 | Feats:  4 | Radius: 1.00
+Gen  4 | Best Fit:  1.6832 | Feats:  4 | Radius: 1.00
+Gen  5 | Best Fit:  1.6832 | Feats:  4 | Radius: 1.00
+Gen  6 | Best Fit:  1.7157 | Feats:  5 | Radius: 0.96
+Gen  7 | Best Fit:  1.7157 | Feats:  5 | Radius: 0.96
+Gen  8 | Best Fit:  1.7157 | Feats:  5 | Radius: 0.96
+Gen  9 | Best Fit:  1.7157 | Feats:  5 | Radius: 0.96
+Gen 10 | Best Fit:  1.7157 | Feats:  5 | Radius: 0.96
+
+Extracting Best Configuration...
+Best Fit = 1.7157 | Feats = 5 | Params = [0.96, 1.59, 0.81, 0.43]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.656         -0.3935        0
+    1              20          -1.677         -0.6685        0
+    2              30          -1.745          -1.413        0
+    3              40          -1.745          -1.599        1
+    4              50          -1.745          -1.566        2
+    5              60          -1.807          -1.559        0
+    6              70          -1.807           -1.35        1
+    7              80          -1.807           -1.37        2
+    8              90          -1.807          -1.681        3
+    9             100          -1.807          -1.669        4
+   10             110          -1.807          -1.483        5
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.8073 | Feats = 6 | Params = [1.00, 1.89, 0.65, 0.50]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.7428 | Feats = 4 | Params = [0.63, 0.96, 0.86, 0.46]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.5374 | Feats = 4 | Params = [0.15, 0.78, 0.59, 0.15]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7752 | Feats:  7 | Q: 0.30
+Gen  2 | Verified Incumbent Fit:  1.7752 | Feats:  7 | Q: 0.18
+Gen  3 | Verified Incumbent Fit:  1.7752 | Feats:  7 | Q: 0.11
+Gen  4 | Verified Incumbent Fit:  1.7773 | Feats:  7 | Q: 0.46
+Gen  5 | Verified Incumbent Fit:  1.7818 | Feats:  7 | Q: 0.68
+Gen  6 | Verified Incumbent Fit:  1.7875 | Feats:  7 | Q: 0.81
+Gen  7 | Verified Incumbent Fit:  1.7875 | Feats:  7 | Q: 0.48
+Gen  8 | Verified Incumbent Fit:  1.7875 | Feats:  7 | Q: 0.29
+Gen  9 | Verified Incumbent Fit:  1.7875 | Feats:  7 | Q: 0.17
+Gen 10 | Verified Incumbent Fit:  1.7875 | Feats:  7 | Q: 0.10
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7875 | Feats = 7 | Params = [0.71, 1.34, 0.75, 0.43]
+  RS   -> Acc: 0.7968, AUC: 0.8615, F1: 0.8249, Rules: 2
+  PSO  -> Acc: 0.8102, AUC: 0.8679, F1: 0.8238, Rules: 2
+  GA   -> Acc: 0.8262, AUC: 0.9117, F1: 0.8463, Rules: 4
+  SA   -> Acc: 0.8209, AUC: 0.9092, F1: 0.8321, Rules: 13
+  QSDO -> Acc: 0.8529, AUC: 0.9268, F1: 0.8687, Rules: 4
+
+=== [GLOBAL_CAD_COHORT] SEED 2 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.5430 | Feats:  4 | Radius: 0.45
+Gen  2 | Best Fit:  1.5756 | Feats:  6 | Radius: 0.89
+Gen  3 | Best Fit:  1.5880 | Feats:  4 | Radius: 0.36
+Gen  4 | Best Fit:  1.5880 | Feats:  4 | Radius: 0.36
+Gen  5 | Best Fit:  1.5880 | Feats:  4 | Radius: 0.36
+Gen  6 | Best Fit:  1.6380 | Feats:  5 | Radius: 0.96
+Gen  7 | Best Fit:  1.6380 | Feats:  5 | Radius: 0.96
+Gen  8 | Best Fit:  1.6380 | Feats:  5 | Radius: 0.96
+Gen  9 | Best Fit:  1.6380 | Feats:  5 | Radius: 0.96
+Gen 10 | Best Fit:  1.6380 | Feats:  5 | Radius: 0.96
+
+Extracting Best Configuration...
+Best Fit = 1.6380 | Feats = 5 | Params = [0.96, 1.16, 0.72, 0.32]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.511          -1.171        0
+    1              20          -1.511         -0.6723        0
+    2              30          -1.645          -0.906        0
+    3              40          -1.645         -0.8935        1
+    4              50          -1.645          -1.451        2
+    5              60          -1.645          -1.505        3
+    6              70          -1.645          -1.523        4
+    7              80          -1.645          -1.556        5
+    8              90          -1.645          -1.559        6
+    9             100          -1.645          -1.604        7
+   10             110          -1.645          -1.621        8
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6446 | Feats = 4 | Params = [0.84, 2.00, 0.90, 0.50]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.7908 | Feats = 3 | Params = [0.99, 1.36, 0.75, 0.42]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.7556 | Feats = 3 | Params = [0.58, 1.31, 0.74, 0.32]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7590 | Feats:  8 | Q: 0.30
+Gen  2 | Verified Incumbent Fit:  1.7730 | Feats:  7 | Q: 0.58
+Gen  3 | Verified Incumbent Fit:  1.7730 | Feats:  7 | Q: 0.35
+Gen  4 | Verified Incumbent Fit:  1.7878 | Feats:  8 | Q: 0.61
+Gen  5 | Verified Incumbent Fit:  1.7878 | Feats:  8 | Q: 0.37
+Gen  6 | Verified Incumbent Fit:  1.7878 | Feats:  8 | Q: 0.22
+Gen  7 | Verified Incumbent Fit:  1.7878 | Feats:  8 | Q: 0.13
+Gen  8 | Verified Incumbent Fit:  1.7898 | Feats:  7 | Q: 0.48
+Gen  9 | Verified Incumbent Fit:  1.7898 | Feats:  7 | Q: 0.29
+Gen 10 | Verified Incumbent Fit:  1.7898 | Feats:  7 | Q: 0.17
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7898 | Feats = 7 | Params = [0.67, 1.61, 0.55, 0.43]
+  RS   -> Acc: 0.8342, AUC: 0.9267, F1: 0.8488, Rules: 3
+  PSO  -> Acc: 0.8182, AUC: 0.9006, F1: 0.8308, Rules: 4
+  GA   -> Acc: 0.7807, AUC: 0.8740, F1: 0.7807, Rules: 2
+  SA   -> Acc: 0.7139, AUC: 0.8086, F1: 0.6986, Rules: 3
+  QSDO -> Acc: 0.8717, AUC: 0.9373, F1: 0.8873, Rules: 3
+
+=== [GLOBAL_CAD_COHORT] SEED 3 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.7397 | Feats:  4 | Radius: 0.25
+Gen  2 | Best Fit:  1.7458 | Feats:  6 | Radius: 0.68
+Gen  3 | Best Fit:  1.8144 | Feats:  3 | Radius: 0.97
+Gen  4 | Best Fit:  1.8144 | Feats:  3 | Radius: 0.97
+Gen  5 | Best Fit:  1.8144 | Feats:  3 | Radius: 0.97
+Gen  6 | Best Fit:  1.8144 | Feats:  3 | Radius: 0.97
+Gen  7 | Best Fit:  1.8144 | Feats:  3 | Radius: 0.97
+Gen  8 | Best Fit:  1.8144 | Feats:  3 | Radius: 0.97
+Gen  9 | Best Fit:  1.8144 | Feats:  3 | Radius: 0.97
+Gen 10 | Best Fit:  1.8144 | Feats:  3 | Radius: 0.97
+
+Extracting Best Configuration...
+Best Fit = 1.8144 | Feats = 3 | Params = [0.97, 1.29, 0.51, 0.34]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10            -1.8          -1.167        0
+    1              20            -1.8          -1.153        0
+    2              30            -1.8           -1.28        1
+    3              40          -1.801          -1.199        0
+    4              50          -1.852          -1.114        0
+    5              60          -1.852          -1.244        1
+    6              70          -1.863          -1.568        0
+    7              80          -1.863          -1.332        1
+    8              90          -1.863          -1.183        2
+    9             100          -1.868          -1.199        0
+   10             110          -1.868          -1.424        1
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.8680 | Feats = 2 | Params = [0.51, 1.78, 0.76, 0.31]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.7039 | Feats = 6 | Params = [0.77, 1.89, 0.79, 0.40]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.7620 | Feats = 6 | Params = [0.91, 1.07, 0.67, 0.49]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7776 | Feats:  7 | Q: 0.70
+Gen  2 | Verified Incumbent Fit:  1.7776 | Feats:  7 | Q: 0.42
+Gen  3 | Verified Incumbent Fit:  1.7776 | Feats:  7 | Q: 0.25
+Gen  4 | Verified Incumbent Fit:  1.7776 | Feats:  7 | Q: 0.15
+Gen  5 | Verified Incumbent Fit:  1.7776 | Feats:  7 | Q: 0.09
+Gen  6 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  6 | Verified Incumbent Fit:  1.7776 | Feats:  7 | Q: 0.05
+Gen  7 | Verified Incumbent Fit:  1.7776 | Feats:  7 | Q: 0.03
+Gen  8 | Verified Incumbent Fit:  1.7776 | Feats:  7 | Q: 0.02
+Gen  9 | DISPERSAL TRIGGERED (Q=0.01)
+Gen  9 | Verified Incumbent Fit:  1.7776 | Feats:  7 | Q: 0.01
+Gen 10 | Verified Incumbent Fit:  1.7776 | Feats:  7 | Q: 0.01
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7776 | Feats = 7 | Params = [0.74, 1.85, 0.58, 0.30]
+  RS   -> Acc: 0.8048, AUC: 0.9027, F1: 0.8298, Rules: 2
+  PSO  -> Acc: 0.7861, AUC: 0.8679, F1: 0.8010, Rules: 2
+  GA   -> Acc: 0.8048, AUC: 0.9021, F1: 0.8133, Rules: 2
+  SA   -> Acc: 0.8422, AUC: 0.9160, F1: 0.8625, Rules: 3
+  QSDO -> Acc: 0.8449, AUC: 0.9326, F1: 0.8520, Rules: 5
+
+=== [GLOBAL_CAD_COHORT] SEED 4 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.6997 | Feats:  7 | Radius: 0.99
+Gen  2 | Best Fit:  1.6997 | Feats:  7 | Radius: 0.99
+Gen  3 | Best Fit:  1.6997 | Feats:  7 | Radius: 0.99
+Gen  4 | Best Fit:  1.7054 | Feats:  5 | Radius: 0.84
+Gen  5 | Best Fit:  1.7054 | Feats:  5 | Radius: 0.84
+Gen  6 | Best Fit:  1.7257 | Feats:  4 | Radius: 0.70
+Gen  7 | Best Fit:  1.7257 | Feats:  4 | Radius: 0.70
+Gen  8 | Best Fit:  1.7257 | Feats:  4 | Radius: 0.70
+Gen  9 | Best Fit:  1.7513 | Feats:  6 | Radius: 0.78
+Gen 10 | Best Fit:  1.7513 | Feats:  6 | Radius: 0.78
+
+Extracting Best Configuration...
+Best Fit = 1.7513 | Feats = 6 | Params = [0.78, 1.75, 0.87, 0.24]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.575         -0.6044        0
+    1              20          -1.575         -0.5894        0
+    2              30          -1.634          -1.067        0
+    3              40          -1.742           -1.53        0
+    4              50          -1.742           -1.44        1
+    5              60          -1.848          -1.628        0
+    6              70          -1.848          -1.513        1
+    7              80          -1.848          -1.204        2
+    8              90          -1.848          -1.635        3
+    9             100          -1.848          -1.766        4
+   10             110          -1.848          -1.723        5
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.8476 | Feats = 4 | Params = [1.00, 1.42, 0.50, 0.23]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.7567 | Feats = 4 | Params = [0.56, 1.50, 0.79, 0.41]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.7788 | Feats = 3 | Params = [0.84, 0.97, 0.86, 0.42]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7648 | Feats:  9 | Q: 0.70
+Gen  2 | Verified Incumbent Fit:  1.7798 | Feats: 10 | Q: 0.82
+Gen  3 | Verified Incumbent Fit:  1.7798 | Feats: 10 | Q: 0.49
+Gen  4 | Verified Incumbent Fit:  1.7798 | Feats: 10 | Q: 0.30
+Gen  5 | Verified Incumbent Fit:  1.7798 | Feats: 10 | Q: 0.18
+Gen  6 | Verified Incumbent Fit:  1.7798 | Feats: 10 | Q: 0.11
+Gen  7 | DISPERSAL TRIGGERED (Q=0.06)
+Gen  7 | Verified Incumbent Fit:  1.7798 | Feats: 10 | Q: 0.06
+Gen  8 | Verified Incumbent Fit:  1.7798 | Feats: 10 | Q: 0.04
+Gen  9 | Verified Incumbent Fit:  1.7798 | Feats: 10 | Q: 0.02
+Gen 10 | DISPERSAL TRIGGERED (Q=0.01)
+Gen 10 | Verified Incumbent Fit:  1.7798 | Feats: 10 | Q: 0.01
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7798 | Feats = 10 | Params = [0.75, 1.85, 0.55, 0.43]
+  RS   -> Acc: 0.8235, AUC: 0.9080, F1: 0.8390, Rules: 5
+  PSO  -> Acc: 0.8209, AUC: 0.9032, F1: 0.8378, Rules: 2
+  GA   -> Acc: 0.8503, AUC: 0.9198, F1: 0.8621, Rules: 5
+  SA   -> Acc: 0.8476, AUC: 0.9193, F1: 0.8535, Rules: 3
+  QSDO -> Acc: 0.8743, AUC: 0.9540, F1: 0.8894, Rules: 4
+
+=== [GLOBAL_CAD_COHORT] SEED 5 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.5305 | Feats:  5 | Radius: 0.67
+Gen  2 | Best Fit:  1.5305 | Feats:  5 | Radius: 0.67
+Gen  3 | Best Fit:  1.6250 | Feats:  5 | Radius: 0.92
+Gen  4 | Best Fit:  1.6250 | Feats:  5 | Radius: 0.92
+Gen  5 | Best Fit:  1.6250 | Feats:  5 | Radius: 0.92
+Gen  6 | Best Fit:  1.6250 | Feats:  5 | Radius: 0.92
+Gen  7 | Best Fit:  1.6770 | Feats:  6 | Radius: 0.48
+Gen  8 | Best Fit:  1.6770 | Feats:  6 | Radius: 0.48
+Gen  9 | Best Fit:  1.6770 | Feats:  6 | Radius: 0.48
+Gen 10 | Best Fit:  1.6770 | Feats:  6 | Radius: 0.48
+
+Extracting Best Configuration...
+Best Fit = 1.6770 | Feats = 6 | Params = [0.48, 0.60, 0.79, 0.39]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.582          -1.182        0
+    1              20          -1.582         -0.1698        0
+    2              30          -1.628         -0.8449        0
+    3              40          -1.628         -0.7485        1
+    4              50          -1.628          -1.482        2
+    5              60          -1.664           -1.24        0
+    6              70          -1.664          -1.356        1
+    7              80          -1.664          -1.494        2
+    8              90          -1.664           -1.39        3
+    9             100          -1.664          -1.148        4
+   10             110          -1.664          -1.408        5
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6638 | Feats = 4 | Params = [1.00, 1.81, 0.50, 0.40]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.7021 | Feats = 4 | Params = [0.76, 1.60, 0.56, 0.40]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.7263 | Feats = 5 | Params = [0.73, 1.82, 0.82, 0.26]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7922 | Feats:  8 | Q: 0.30
+Gen  2 | Verified Incumbent Fit:  1.7922 | Feats:  8 | Q: 0.18
+Gen  3 | Verified Incumbent Fit:  1.7922 | Feats:  8 | Q: 0.11
+Gen  4 | DISPERSAL TRIGGERED (Q=0.06)
+Gen  4 | Verified Incumbent Fit:  1.7922 | Feats:  8 | Q: 0.06
+Gen  5 | Verified Incumbent Fit:  1.7939 | Feats:  8 | Q: 0.44
+Gen  6 | Verified Incumbent Fit:  1.7969 | Feats:  8 | Q: 0.66
+Gen  7 | Verified Incumbent Fit:  1.7969 | Feats:  8 | Q: 0.40
+Gen  8 | Verified Incumbent Fit:  1.7969 | Feats:  8 | Q: 0.24
+Gen  9 | Verified Incumbent Fit:  1.7969 | Feats:  8 | Q: 0.14
+Gen 10 | Verified Incumbent Fit:  1.7969 | Feats:  8 | Q: 0.09
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7969 | Feats = 8 | Params = [0.83, 1.29, 0.68, 0.45]
+  RS   -> Acc: 0.8262, AUC: 0.9124, F1: 0.8418, Rules: 4
+  PSO  -> Acc: 0.8422, AUC: 0.8951, F1: 0.8605, Rules: 2
+  GA   -> Acc: 0.8342, AUC: 0.8924, F1: 0.8495, Rules: 2
+  SA   -> Acc: 0.7941, AUC: 0.8934, F1: 0.8060, Rules: 4
+  QSDO -> Acc: 0.8690, AUC: 0.9442, F1: 0.8778, Rules: 4
+
+=== [GLOBAL_CAD_COHORT] SEED 6 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.7601 | Feats:  4 | Radius: 0.96
+Gen  2 | Best Fit:  1.7601 | Feats:  4 | Radius: 0.96
+Gen  3 | Best Fit:  1.7601 | Feats:  4 | Radius: 0.96
+Gen  4 | Best Fit:  1.7601 | Feats:  4 | Radius: 0.96
+Gen  5 | Best Fit:  1.7677 | Feats:  5 | Radius: 0.85
+Gen  6 | Best Fit:  1.7677 | Feats:  5 | Radius: 0.85
+Gen  7 | Best Fit:  1.7677 | Feats:  5 | Radius: 0.85
+Gen  8 | Best Fit:  1.7677 | Feats:  5 | Radius: 0.85
+Gen  9 | Best Fit:  1.7677 | Feats:  5 | Radius: 0.85
+Gen 10 | Best Fit:  1.7677 | Feats:  5 | Radius: 0.85
+
+Extracting Best Configuration...
+Best Fit = 1.7677 | Feats = 5 | Params = [0.85, 1.86, 0.65, 0.24]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.684          -1.434        0
+    1              20          -1.749         -0.6688        0
+    2              30          -1.749           -1.21        1
+    3              40          -1.756          -1.472        0
+    4              50          -1.758          -1.585        0
+    5              60          -1.758          -1.673        1
+    6              70          -1.771          -1.521        0
+    7              80          -1.771          -1.387        1
+    8              90          -1.771          -1.328        2
+    9             100          -1.799          -1.484        0
+   10             110          -1.799          -1.385        1
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.7986 | Feats = 3 | Params = [0.94, 2.00, 0.52, 0.50]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.7401 | Feats = 4 | Params = [0.22, 1.82, 0.87, 0.45]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.7330 | Feats = 7 | Params = [0.81, 0.93, 0.57, 0.50]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7638 | Feats:  7 | Q: 0.70
+Gen  2 | Verified Incumbent Fit:  1.7936 | Feats:  7 | Q: 0.82
+Gen  3 | Verified Incumbent Fit:  1.7936 | Feats:  7 | Q: 0.49
+Gen  4 | Verified Incumbent Fit:  1.7936 | Feats:  7 | Q: 0.30
+Gen  5 | Verified Incumbent Fit:  1.7936 | Feats:  7 | Q: 0.18
+Gen  6 | Verified Incumbent Fit:  1.7936 | Feats:  7 | Q: 0.11
+Gen  7 | DISPERSAL TRIGGERED (Q=0.06)
+Gen  7 | Verified Incumbent Fit:  1.7936 | Feats:  7 | Q: 0.06
+Gen  8 | Verified Incumbent Fit:  1.7936 | Feats:  7 | Q: 0.04
+Gen  9 | Verified Incumbent Fit:  1.7936 | Feats:  7 | Q: 0.02
+Gen 10 | Verified Incumbent Fit:  1.7947 | Feats:  7 | Q: 0.41
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7947 | Feats = 7 | Params = [0.73, 1.85, 0.68, 0.35]
+  RS   -> Acc: 0.7861, AUC: 0.8802, F1: 0.7980, Rules: 2
+  PSO  -> Acc: 0.7567, AUC: 0.8367, F1: 0.7731, Rules: 2
+  GA   -> Acc: 0.7968, AUC: 0.8818, F1: 0.8173, Rules: 3
+  SA   -> Acc: 0.8690, AUC: 0.9266, F1: 0.8819, Rules: 4
+  QSDO -> Acc: 0.8663, AUC: 0.9385, F1: 0.8798, Rules: 4
+
+=== [GLOBAL_CAD_COHORT] SEED 7 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.6722 | Feats:  4 | Radius: 0.22
+Gen  2 | Best Fit:  1.6722 | Feats:  4 | Radius: 0.22
+Gen  3 | Best Fit:  1.7504 | Feats:  6 | Radius: 0.65
+Gen  4 | Best Fit:  1.7504 | Feats:  6 | Radius: 0.65
+Gen  5 | Best Fit:  1.7609 | Feats:  5 | Radius: 0.92
+Gen  6 | Best Fit:  1.7609 | Feats:  5 | Radius: 0.92
+Gen  7 | Best Fit:  1.7609 | Feats:  5 | Radius: 0.92
+Gen  8 | Best Fit:  1.7609 | Feats:  5 | Radius: 0.92
+Gen  9 | Best Fit:  1.7609 | Feats:  5 | Radius: 0.92
+Gen 10 | Best Fit:  1.7609 | Feats:  5 | Radius: 0.92
+
+Extracting Best Configuration...
+Best Fit = 1.7609 | Feats = 5 | Params = [0.92, 1.81, 0.65, 0.25]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.724         -0.4711        0
+    1              20          -1.724          -0.064        0
+    2              30          -1.728          -1.326        0
+    3              40          -1.808          -1.524        0
+    4              50          -1.808          -1.375        1
+    5              60          -1.808           -1.45        2
+    6              70          -1.808          -1.489        3
+    7              80          -1.808          -1.734        4
+    8              90          -1.808          -1.742        5
+    9             100          -1.838          -1.464        0
+   10             110          -1.838          -1.743        1
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.8378 | Feats = 2 | Params = [0.36, 0.96, 0.90, 0.50]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.6462 | Feats = 5 | Params = [0.54, 1.92, 0.62, 0.43]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.6750 | Feats = 4 | Params = [0.81, 1.46, 0.60, 0.43]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7409 | Feats:  9 | Q: 0.30
+Gen  2 | Verified Incumbent Fit:  1.7409 | Feats:  9 | Q: 0.18
+Gen  3 | Verified Incumbent Fit:  1.7511 | Feats:  7 | Q: 0.51
+Gen  4 | Verified Incumbent Fit:  1.7653 | Feats: 10 | Q: 0.70
+Gen  5 | Verified Incumbent Fit:  1.7653 | Feats: 10 | Q: 0.42
+Gen  6 | Verified Incumbent Fit:  1.7666 | Feats: 10 | Q: 0.65
+Gen  7 | Verified Incumbent Fit:  1.7807 | Feats: 10 | Q: 0.79
+Gen  8 | Verified Incumbent Fit:  1.7807 | Feats: 10 | Q: 0.48
+Gen  9 | Verified Incumbent Fit:  1.7807 | Feats: 10 | Q: 0.29
+Gen 10 | Verified Incumbent Fit:  1.7807 | Feats: 10 | Q: 0.17
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7807 | Feats = 10 | Params = [0.73, 1.15, 0.85, 0.45]
+  RS   -> Acc: 0.7941, AUC: 0.8943, F1: 0.8136, Rules: 3
+  PSO  -> Acc: 0.7834, AUC: 0.8552, F1: 0.7928, Rules: 2
+  GA   -> Acc: 0.8075, AUC: 0.8956, F1: 0.8191, Rules: 4
+  SA   -> Acc: 0.7273, AUC: 0.8150, F1: 0.7302, Rules: 2
+  QSDO -> Acc: 0.8743, AUC: 0.9418, F1: 0.8851, Rules: 4
+
+=== [GLOBAL_CAD_COHORT] SEED 8 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.6099 | Feats:  3 | Radius: 0.59
+Gen  2 | Best Fit:  1.6099 | Feats:  3 | Radius: 0.59
+Gen  3 | Best Fit:  1.6099 | Feats:  3 | Radius: 0.59
+Gen  4 | Best Fit:  1.6099 | Feats:  3 | Radius: 0.59
+Gen  5 | Best Fit:  1.6156 | Feats:  2 | Radius: 0.62
+Gen  6 | Best Fit:  1.6156 | Feats:  2 | Radius: 0.62
+Gen  7 | Best Fit:  1.6159 | Feats:  6 | Radius: 0.73
+Gen  8 | Best Fit:  1.6159 | Feats:  6 | Radius: 0.73
+Gen  9 | Best Fit:  1.6159 | Feats:  6 | Radius: 0.73
+Gen 10 | Best Fit:  1.6649 | Feats:  4 | Radius: 0.81
+
+Extracting Best Configuration...
+Best Fit = 1.6649 | Feats = 4 | Params = [0.81, 1.80, 0.56, 0.28]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.757          -1.116        0
+    1              20          -1.757          -0.873        0
+    2              30          -1.757          -1.165        1
+    3              40          -1.757          -1.005        2
+    4              50          -1.757           -1.04        3
+    5              60          -1.757         -0.8574        4
+    6              70          -1.757           -1.35        5
+    7              80          -1.757          -1.511        6
+    8              90          -1.757           -1.46        7
+    9             100          -1.757          -1.504        8
+   10             110          -1.757          -1.413        9
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.7569 | Feats = 3 | Params = [0.88, 1.37, 0.89, 0.14]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.8756 | Feats = 2 | Params = [0.87, 1.12, 0.79, 0.44]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.8453 | Feats = 4 | Params = [1.00, 1.30, 0.54, 0.24]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7399 | Feats:  8 | Q: 0.30
+Gen  2 | Verified Incumbent Fit:  1.7399 | Feats:  8 | Q: 0.18
+Gen  3 | Verified Incumbent Fit:  1.7663 | Feats:  9 | Q: 0.51
+Gen  4 | Verified Incumbent Fit:  1.7708 | Feats:  7 | Q: 0.70
+Gen  5 | Verified Incumbent Fit:  1.7771 | Feats:  8 | Q: 0.82
+Gen  6 | Verified Incumbent Fit:  1.7771 | Feats:  8 | Q: 0.49
+Gen  7 | Verified Incumbent Fit:  1.7771 | Feats:  8 | Q: 0.30
+Gen  8 | Verified Incumbent Fit:  1.7771 | Feats:  8 | Q: 0.18
+Gen  9 | Verified Incumbent Fit:  1.7797 | Feats:  7 | Q: 0.51
+Gen 10 | Verified Incumbent Fit:  1.7797 | Feats:  7 | Q: 0.30
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7797 | Feats = 7 | Params = [0.73, 1.43, 0.70, 0.44]
+  RS   -> Acc: 0.8209, AUC: 0.8896, F1: 0.8354, Rules: 4
+  PSO  -> Acc: 0.6283, AUC: 0.6569, F1: 0.6760, Rules: 2
+  GA   -> Acc: 0.8262, AUC: 0.8716, F1: 0.8238, Rules: 2
+  SA   -> Acc: 0.8128, AUC: 0.8860, F1: 0.8387, Rules: 4
+  QSDO -> Acc: 0.8824, AUC: 0.9539, F1: 0.8977, Rules: 4
+
+=== [GLOBAL_CAD_COHORT] SEED 9 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.6745 | Feats:  4 | Radius: 0.85
+Gen  2 | Best Fit:  1.6939 | Feats:  5 | Radius: 0.81
+Gen  3 | Best Fit:  1.6939 | Feats:  5 | Radius: 0.81
+Gen  4 | Best Fit:  1.7090 | Feats:  6 | Radius: 0.95
+Gen  5 | Best Fit:  1.7090 | Feats:  6 | Radius: 0.95
+Gen  6 | Best Fit:  1.7090 | Feats:  6 | Radius: 0.95
+Gen  7 | Best Fit:  1.7090 | Feats:  6 | Radius: 0.95
+Gen  8 | Best Fit:  1.7090 | Feats:  6 | Radius: 0.95
+Gen  9 | Best Fit:  1.7090 | Feats:  6 | Radius: 0.95
+Gen 10 | Best Fit:  1.7090 | Feats:  6 | Radius: 0.95
+
+Extracting Best Configuration...
+Best Fit = 1.7090 | Feats = 6 | Params = [0.95, 1.70, 0.82, 0.25]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10            -1.6         -0.8172        0
+    1              20          -1.705         -0.9874        0
+    2              30          -1.705          -1.219        1
+    3              40          -1.705          -1.496        2
+    4              50          -1.705          -1.278        3
+    5              60          -1.705         -0.8879        4
+    6              70          -1.705          -1.069        5
+    7              80          -1.705          -1.419        6
+    8              90          -1.705          -1.561        7
+    9             100          -1.705          -1.423        8
+   10             110          -1.705          -1.576        9
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.7046 | Feats = 3 | Params = [0.15, 1.79, 0.57, 0.50]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.7970 | Feats = 5 | Params = [0.88, 1.53, 0.55, 0.26]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.7991 | Feats = 6 | Params = [0.94, 1.29, 0.75, 0.26]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7780 | Feats: 10 | Q: 0.70
+Gen  2 | Verified Incumbent Fit:  1.7780 | Feats: 10 | Q: 0.42
+Gen  3 | Verified Incumbent Fit:  1.7780 | Feats: 10 | Q: 0.25
+Gen  4 | Verified Incumbent Fit:  1.7844 | Feats:  9 | Q: 0.55
+Gen  5 | Verified Incumbent Fit:  1.7844 | Feats:  9 | Q: 0.33
+Gen  6 | Verified Incumbent Fit:  1.7844 | Feats:  9 | Q: 0.20
+Gen  7 | Verified Incumbent Fit:  1.7844 | Feats:  9 | Q: 0.12
+Gen  8 | Verified Incumbent Fit:  1.7954 | Feats:  9 | Q: 0.47
+Gen  9 | Verified Incumbent Fit:  1.7954 | Feats:  9 | Q: 0.28
+Gen 10 | Verified Incumbent Fit:  1.7954 | Feats:  9 | Q: 0.17
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7954 | Feats = 9 | Params = [0.74, 1.77, 0.63, 0.33]
+  RS   -> Acc: 0.8342, AUC: 0.9128, F1: 0.8597, Rules: 2
+  PSO  -> Acc: 0.8155, AUC: 0.8475, F1: 0.8198, Rules: 2
+  GA   -> Acc: 0.8155, AUC: 0.8949, F1: 0.8414, Rules: 3
+  SA   -> Acc: 0.8529, AUC: 0.9292, F1: 0.8706, Rules: 5
+  QSDO -> Acc: 0.8583, AUC: 0.9356, F1: 0.8765, Rules: 5
+
+=== [GLOBAL_CAD_COHORT] SEED 10 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.6250 | Feats:  5 | Radius: 0.70
+Gen  2 | Best Fit:  1.6250 | Feats:  5 | Radius: 0.70
+Gen  3 | Best Fit:  1.6250 | Feats:  5 | Radius: 0.70
+Gen  4 | Best Fit:  1.7209 | Feats:  4 | Radius: 0.45
+Gen  5 | Best Fit:  1.7209 | Feats:  4 | Radius: 0.45
+Gen  6 | Best Fit:  1.7280 | Feats:  1 | Radius: 0.75
+Gen  7 | Best Fit:  1.7280 | Feats:  1 | Radius: 0.75
+Gen  8 | Best Fit:  1.7280 | Feats:  1 | Radius: 0.75
+Gen  9 | Best Fit:  1.7280 | Feats:  1 | Radius: 0.75
+Gen 10 | Best Fit:  1.7280 | Feats:  1 | Radius: 0.75
+
+Extracting Best Configuration...
+Best Fit = 1.7280 | Feats = 1 | Params = [0.75, 0.74, 0.57, 0.17]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.526         -0.6344        0
+    1              20          -1.748          -1.018        0
+    2              30          -1.748          -1.038        1
+    3              40          -1.748           -1.34        2
+    4              50          -1.772          -1.291        0
+    5              60          -1.772          -1.341        1
+    6              70          -1.772          -1.218        2
+    7              80          -1.772          -1.499        3
+    8              90          -1.774          -1.446        0
+    9             100          -1.776          -1.555        0
+   10             110          -1.776           -1.57        1
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.7759 | Feats = 3 | Params = [1.00, 1.26, 0.90, 0.10]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.8146 | Feats = 5 | Params = [0.74, 1.44, 0.87, 0.43]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.8249 | Feats = 3 | Params = [0.71, 1.87, 0.83, 0.46]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7604 | Feats:  8 | Q: 0.30
+Gen  2 | Verified Incumbent Fit:  1.7604 | Feats:  8 | Q: 0.18
+Gen  3 | Verified Incumbent Fit:  1.7668 | Feats:  7 | Q: 0.51
+Gen  4 | Verified Incumbent Fit:  1.7703 | Feats:  9 | Q: 0.70
+Gen  5 | Verified Incumbent Fit:  1.7780 | Feats:  7 | Q: 0.82
+Gen  6 | Verified Incumbent Fit:  1.7780 | Feats:  7 | Q: 0.49
+Gen  7 | Verified Incumbent Fit:  1.7830 | Feats:  7 | Q: 0.70
+Gen  8 | Verified Incumbent Fit:  1.7830 | Feats:  7 | Q: 0.42
+Gen  9 | Verified Incumbent Fit:  1.7830 | Feats:  7 | Q: 0.25
+Gen 10 | Verified Incumbent Fit:  1.7830 | Feats:  7 | Q: 0.15
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7830 | Feats = 7 | Params = [0.77, 1.36, 0.55, 0.45]
+  RS   -> Acc: 0.8021, AUC: 0.8157, F1: 0.8122, Rules: 4
+  PSO  -> Acc: 0.8021, AUC: 0.8785, F1: 0.8042, Rules: 2
+  GA   -> Acc: 0.8369, AUC: 0.9104, F1: 0.8479, Rules: 4
+  SA   -> Acc: 0.8102, AUC: 0.8976, F1: 0.8329, Rules: 2
+  QSDO -> Acc: 0.8556, AUC: 0.9315, F1: 0.8726, Rules: 4
+
+=== [GLOBAL_CAD_COHORT] SEED 11 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.5438 | Feats:  7 | Radius: 0.66
+Gen  2 | Best Fit:  1.5438 | Feats:  7 | Radius: 0.66
+Gen  3 | Best Fit:  1.5631 | Feats:  4 | Radius: 0.78
+Gen  4 | Best Fit:  1.5830 | Feats:  4 | Radius: 0.75
+Gen  5 | Best Fit:  1.5830 | Feats:  4 | Radius: 0.75
+Gen  6 | Best Fit:  1.5830 | Feats:  4 | Radius: 0.75
+Gen  7 | Best Fit:  1.5875 | Feats:  4 | Radius: 0.87
+Gen  8 | Best Fit:  1.6440 | Feats:  3 | Radius: 0.77
+Gen  9 | Best Fit:  1.6440 | Feats:  3 | Radius: 0.77
+Gen 10 | Best Fit:  1.6440 | Feats:  3 | Radius: 0.77
+
+Extracting Best Configuration...
+Best Fit = 1.6440 | Feats = 3 | Params = [0.77, 1.45, 0.56, 0.27]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10           -1.56          -0.449        0
+    1              20           -1.56         -0.3871        0
+    2              30           -1.56         -0.9623        1
+    3              40          -1.619           -1.12        0
+    4              50          -1.666          -1.446        0
+    5              60          -1.697          -1.429        0
+    6              70          -1.697          -1.598        1
+    7              80          -1.697          -1.643        2
+    8              90          -1.697          -1.614        3
+    9             100          -1.697          -1.581        4
+   10             110          -1.697          -1.616        5
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6971 | Feats = 4 | Params = [0.80, 2.00, 0.89, 0.50]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.6502 | Feats = 2 | Params = [0.67, 1.73, 0.70, 0.35]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.6453 | Feats = 3 | Params = [0.63, 1.90, 0.75, 0.17]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7465 | Feats:  8 | Q: 0.30
+Gen  2 | Verified Incumbent Fit:  1.7593 | Feats: 10 | Q: 0.58
+Gen  3 | Verified Incumbent Fit:  1.7593 | Feats: 10 | Q: 0.35
+Gen  4 | Verified Incumbent Fit:  1.7610 | Feats:  9 | Q: 0.61
+Gen  5 | Verified Incumbent Fit:  1.7610 | Feats:  9 | Q: 0.37
+Gen  6 | Verified Incumbent Fit:  1.7911 | Feats:  8 | Q: 0.62
+Gen  7 | Verified Incumbent Fit:  1.7911 | Feats:  8 | Q: 0.37
+Gen  8 | Verified Incumbent Fit:  1.7911 | Feats:  8 | Q: 0.22
+Gen  9 | Verified Incumbent Fit:  1.7911 | Feats:  8 | Q: 0.13
+Gen 10 | Verified Incumbent Fit:  1.7911 | Feats:  8 | Q: 0.08
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7911 | Feats = 8 | Params = [0.85, 1.65, 0.85, 0.36]
+  RS   -> Acc: 0.8235, AUC: 0.8628, F1: 0.8429, Rules: 2
+  PSO  -> Acc: 0.8396, AUC: 0.9234, F1: 0.8462, Rules: 2
+  GA   -> Acc: 0.8021, AUC: 0.8520, F1: 0.8177, Rules: 2
+  SA   -> Acc: 0.7995, AUC: 0.8660, F1: 0.8130, Rules: 3
+  QSDO -> Acc: 0.8529, AUC: 0.9260, F1: 0.8655, Rules: 4
+
+=== [GLOBAL_CAD_COHORT] SEED 12 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.5447 | Feats:  3 | Radius: 0.85
+Gen  2 | Best Fit:  1.6573 | Feats:  5 | Radius: 0.84
+Gen  3 | Best Fit:  1.6573 | Feats:  5 | Radius: 0.84
+Gen  4 | Best Fit:  1.6573 | Feats:  5 | Radius: 0.84
+Gen  5 | Best Fit:  1.6573 | Feats:  5 | Radius: 0.84
+Gen  6 | Best Fit:  1.6573 | Feats:  5 | Radius: 0.84
+Gen  7 | Best Fit:  1.6573 | Feats:  5 | Radius: 0.84
+Gen  8 | Best Fit:  1.6573 | Feats:  5 | Radius: 0.84
+Gen  9 | Best Fit:  1.6573 | Feats:  5 | Radius: 0.84
+Gen 10 | Best Fit:  1.6573 | Feats:  5 | Radius: 0.84
+
+Extracting Best Configuration...
+Best Fit = 1.6573 | Feats = 5 | Params = [0.84, 1.40, 0.88, 0.35]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.474         -0.7344        0
+    1              20          -1.553         -0.6189        0
+    2              30          -1.677         -0.7854        0
+    3              40          -1.677          -1.128        1
+    4              50          -1.677          -1.251        2
+    5              60          -1.677           -1.44        3
+    6              70          -1.677          -1.527        4
+    7              80          -1.677          -1.407        5
+    8              90          -1.681          -1.544        0
+    9             100          -1.697          -1.546        0
+   10             110          -1.697          -1.586        1
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6971 | Feats = 3 | Params = [1.00, 2.00, 0.50, 0.10]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.6575 | Feats = 2 | Params = [0.63, 1.28, 0.67, 0.28]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.6780 | Feats = 4 | Params = [0.67, 1.56, 0.89, 0.34]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7607 | Feats:  8 | Q: 0.30
+Gen  2 | Verified Incumbent Fit:  1.7643 | Feats:  7 | Q: 0.58
+Gen  3 | Verified Incumbent Fit:  1.7841 | Feats:  9 | Q: 0.75
+Gen  4 | Verified Incumbent Fit:  1.7841 | Feats:  9 | Q: 0.45
+Gen  5 | Verified Incumbent Fit:  1.7841 | Feats:  9 | Q: 0.27
+Gen  6 | Verified Incumbent Fit:  1.7841 | Feats:  9 | Q: 0.16
+Gen  7 | Verified Incumbent Fit:  1.7841 | Feats:  9 | Q: 0.10
+Gen  8 | DISPERSAL TRIGGERED (Q=0.06)
+Gen  8 | Verified Incumbent Fit:  1.7841 | Feats:  9 | Q: 0.06
+Gen  9 | Verified Incumbent Fit:  1.7841 | Feats:  9 | Q: 0.03
+Gen 10 | Verified Incumbent Fit:  1.7901 | Feats:  7 | Q: 0.42
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7901 | Feats = 7 | Params = [0.71, 1.18, 0.60, 0.42]
+  RS   -> Acc: 0.7193, AUC: 0.7947, F1: 0.7287, Rules: 2
+  PSO  -> Acc: 0.7567, AUC: 0.7964, F1: 0.7849, Rules: 2
+  GA   -> Acc: 0.7674, AUC: 0.8227, F1: 0.8096, Rules: 5
+  SA   -> Acc: 0.8021, AUC: 0.8716, F1: 0.8159, Rules: 4
+  QSDO -> Acc: 0.8930, AUC: 0.9467, F1: 0.9043, Rules: 6
+
+=== [GLOBAL_CAD_COHORT] SEED 13 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.6856 | Feats:  4 | Radius: 0.60
+Gen  2 | Best Fit:  1.6856 | Feats:  4 | Radius: 0.60
+Gen  3 | Best Fit:  1.6856 | Feats:  4 | Radius: 0.60
+Gen  4 | Best Fit:  1.6856 | Feats:  4 | Radius: 0.60
+Gen  5 | Best Fit:  1.7177 | Feats:  6 | Radius: 0.81
+Gen  6 | Best Fit:  1.7177 | Feats:  6 | Radius: 0.81
+Gen  7 | Best Fit:  1.7177 | Feats:  6 | Radius: 0.81
+Gen  8 | Best Fit:  1.7177 | Feats:  6 | Radius: 0.81
+Gen  9 | Best Fit:  1.7177 | Feats:  6 | Radius: 0.81
+Gen 10 | Best Fit:  1.7177 | Feats:  6 | Radius: 0.81
+
+Extracting Best Configuration...
+Best Fit = 1.7177 | Feats = 6 | Params = [0.81, 1.80, 0.79, 0.32]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.744          -1.125        0
+    1              20          -1.744         -0.9659        0
+    2              30          -1.744          -1.061        1
+    3              40          -1.744           -1.15        2
+    4              50          -1.744         -0.9975        3
+    5              60          -1.744         -0.8708        4
+    6              70          -1.744          -1.155        5
+    7              80          -1.744          -1.379        6
+    8              90          -1.744          -1.465        7
+    9             100          -1.744          -1.491        8
+   10             110          -1.744          -1.522        9
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.7444 | Feats = 5 | Params = [0.37, 1.29, 0.83, 0.49]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.6363 | Feats = 3 | Params = [0.59, 1.81, 0.81, 0.35]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.7202 | Feats = 4 | Params = [0.72, 1.72, 0.85, 0.45]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7793 | Feats: 10 | Q: 0.70
+Gen  2 | Verified Incumbent Fit:  1.7793 | Feats: 10 | Q: 0.42
+Gen  3 | Verified Incumbent Fit:  1.7888 | Feats: 10 | Q: 0.65
+Gen  4 | Verified Incumbent Fit:  1.7888 | Feats: 10 | Q: 0.39
+Gen  5 | Verified Incumbent Fit:  1.7888 | Feats: 10 | Q: 0.23
+Gen  6 | Verified Incumbent Fit:  1.7888 | Feats: 10 | Q: 0.14
+Gen  7 | Verified Incumbent Fit:  1.7888 | Feats: 10 | Q: 0.08
+Gen  8 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  8 | Verified Incumbent Fit:  1.7888 | Feats: 10 | Q: 0.05
+Gen  9 | Verified Incumbent Fit:  1.7888 | Feats: 10 | Q: 0.03
+Gen 10 | Verified Incumbent Fit:  1.7888 | Feats: 10 | Q: 0.02
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7888 | Feats = 10 | Params = [0.85, 1.22, 0.85, 0.45]
+  RS   -> Acc: 0.8342, AUC: 0.9171, F1: 0.8473, Rules: 5
+  PSO  -> Acc: 0.8422, AUC: 0.9236, F1: 0.8543, Rules: 4
+  GA   -> Acc: 0.8075, AUC: 0.8722, F1: 0.8200, Rules: 4
+  SA   -> Acc: 0.8583, AUC: 0.9213, F1: 0.8698, Rules: 2
+  QSDO -> Acc: 0.8717, AUC: 0.9359, F1: 0.8857, Rules: 4
+
+=== [GLOBAL_CAD_COHORT] SEED 14 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.5609 | Feats:  3 | Radius: 0.40
+Gen  2 | Best Fit:  1.5609 | Feats:  3 | Radius: 0.40
+Gen  3 | Best Fit:  1.6639 | Feats:  4 | Radius: 0.60
+Gen  4 | Best Fit:  1.6639 | Feats:  4 | Radius: 0.60
+Gen  5 | Best Fit:  1.6639 | Feats:  4 | Radius: 0.60
+Gen  6 | Best Fit:  1.6639 | Feats:  4 | Radius: 0.60
+Gen  7 | Best Fit:  1.6639 | Feats:  4 | Radius: 0.60
+Gen  8 | Best Fit:  1.6639 | Feats:  4 | Radius: 0.60
+Gen  9 | Best Fit:  1.6639 | Feats:  4 | Radius: 0.60
+Gen 10 | Best Fit:  1.6639 | Feats:  4 | Radius: 0.60
+
+Extracting Best Configuration...
+Best Fit = 1.6639 | Feats = 4 | Params = [0.60, 1.75, 0.55, 0.50]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.609          -1.035        0
+    1              20          -1.654         -0.8494        0
+    2              30          -1.654           -1.49        1
+    3              40          -1.695          -1.444        0
+    4              50          -1.695         -0.9661        1
+    5              60          -1.695          -1.376        2
+    6              70          -1.695          -1.447        3
+    7              80          -1.712          -1.055        0
+    8              90          -1.712          -1.239        1
+    9             100          -1.712          -1.282        2
+   10             110          -1.712          -1.407        3
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.7124 | Feats = 3 | Params = [0.30, 1.81, 0.70, 0.25]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.7349 | Feats = 3 | Params = [0.46, 1.61, 0.57, 0.48]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.7286 | Feats = 4 | Params = [0.99, 2.00, 0.75, 0.13]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7680 | Feats:  9 | Q: 0.30
+Gen  2 | Verified Incumbent Fit:  1.7680 | Feats:  9 | Q: 0.18
+Gen  3 | Verified Incumbent Fit:  1.7680 | Feats:  9 | Q: 0.11
+Gen  4 | DISPERSAL TRIGGERED (Q=0.06)
+Gen  4 | Verified Incumbent Fit:  1.7680 | Feats:  9 | Q: 0.06
+Gen  5 | Verified Incumbent Fit:  1.7680 | Feats:  9 | Q: 0.04
+Gen  6 | Verified Incumbent Fit:  1.7731 | Feats:  9 | Q: 0.42
+Gen  7 | Verified Incumbent Fit:  1.7731 | Feats:  9 | Q: 0.25
+Gen  8 | Verified Incumbent Fit:  1.7731 | Feats:  9 | Q: 0.15
+Gen  9 | Verified Incumbent Fit:  1.7828 | Feats:  8 | Q: 0.49
+Gen 10 | Verified Incumbent Fit:  1.8006 | Feats:  9 | Q: 0.69
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.8006 | Feats = 9 | Params = [0.64, 1.38, 0.68, 0.45]
+  RS   -> Acc: 0.7701, AUC: 0.8720, F1: 0.7772, Rules: 2
+  PSO  -> Acc: 0.7674, AUC: 0.8586, F1: 0.7692, Rules: 2
+  GA   -> Acc: 0.7246, AUC: 0.7872, F1: 0.7352, Rules: 2
+  SA   -> Acc: 0.7406, AUC: 0.7921, F1: 0.7617, Rules: 3
+  QSDO -> Acc: 0.8583, AUC: 0.9402, F1: 0.8717, Rules: 6
+
+=== [GLOBAL_CAD_COHORT] SEED 15 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.6095 | Feats:  4 | Radius: 0.77
+Gen  2 | Best Fit:  1.6432 | Feats:  5 | Radius: 0.77
+Gen  3 | Best Fit:  1.6432 | Feats:  5 | Radius: 0.77
+Gen  4 | Best Fit:  1.6432 | Feats:  5 | Radius: 0.77
+Gen  5 | Best Fit:  1.6432 | Feats:  5 | Radius: 0.77
+Gen  6 | Best Fit:  1.6432 | Feats:  5 | Radius: 0.77
+Gen  7 | Best Fit:  1.6432 | Feats:  5 | Radius: 0.77
+Gen  8 | Best Fit:  1.6432 | Feats:  5 | Radius: 0.77
+Gen  9 | Best Fit:  1.6432 | Feats:  5 | Radius: 0.77
+Gen 10 | Best Fit:  1.6432 | Feats:  5 | Radius: 0.77
+
+Extracting Best Configuration...
+Best Fit = 1.6432 | Feats = 5 | Params = [0.77, 1.50, 0.90, 0.47]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.469         -0.4953        0
+    1              20          -1.557         -0.7893        0
+    2              30          -1.559           -1.36        0
+    3              40          -1.559          -1.387        1
+    4              50          -1.608         -0.7736        0
+    5              60           -1.61          -1.268        0
+    6              70          -1.623          -1.481        0
+    7              80          -1.623          -1.342        1
+    8              90          -1.632          -1.416        0
+    9             100          -1.632          -1.553        1
+   10             110          -1.655           -1.56        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6555 | Feats = 4 | Params = [0.66, 1.91, 0.50, 0.40]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.6948 | Feats = 4 | Params = [0.99, 1.79, 0.83, 0.25]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.7488 | Feats = 4 | Params = [0.56, 0.66, 0.60, 0.50]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7571 | Feats:  7 | Q: 0.70
+Gen  2 | Verified Incumbent Fit:  1.7571 | Feats:  7 | Q: 0.42
+Gen  3 | Verified Incumbent Fit:  1.7739 | Feats:  9 | Q: 0.65
+Gen  4 | Verified Incumbent Fit:  1.7739 | Feats:  9 | Q: 0.39
+Gen  5 | Verified Incumbent Fit:  1.7739 | Feats:  9 | Q: 0.23
+Gen  6 | Verified Incumbent Fit:  1.7739 | Feats:  9 | Q: 0.14
+Gen  7 | Verified Incumbent Fit:  1.7739 | Feats:  9 | Q: 0.08
+Gen  8 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  8 | Verified Incumbent Fit:  1.7739 | Feats:  9 | Q: 0.05
+Gen  9 | Verified Incumbent Fit:  1.7739 | Feats:  9 | Q: 0.03
+Gen 10 | Verified Incumbent Fit:  1.7837 | Feats:  7 | Q: 0.42
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7837 | Feats = 7 | Params = [0.65, 1.63, 0.82, 0.45]
+  RS   -> Acc: 0.8235, AUC: 0.8644, F1: 0.8342, Rules: 2
+  PSO  -> Acc: 0.8021, AUC: 0.8866, F1: 0.8073, Rules: 2
+  GA   -> Acc: 0.8128, AUC: 0.9035, F1: 0.8148, Rules: 2
+  SA   -> Acc: 0.7781, AUC: 0.8899, F1: 0.7726, Rules: 5
+  QSDO -> Acc: 0.8690, AUC: 0.9201, F1: 0.8831, Rules: 3
+
+=== [GLOBAL_CAD_COHORT] SEED 16 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.6492 | Feats:  3 | Radius: 0.92
+Gen  2 | Best Fit:  1.6492 | Feats:  3 | Radius: 0.92
+Gen  3 | Best Fit:  1.6492 | Feats:  3 | Radius: 0.92
+Gen  4 | Best Fit:  1.6492 | Feats:  3 | Radius: 0.92
+Gen  5 | Best Fit:  1.6492 | Feats:  3 | Radius: 0.92
+Gen  6 | Best Fit:  1.6492 | Feats:  3 | Radius: 0.92
+Gen  7 | Best Fit:  1.6492 | Feats:  3 | Radius: 0.92
+Gen  8 | Best Fit:  1.6492 | Feats:  3 | Radius: 0.92
+Gen  9 | Best Fit:  1.6492 | Feats:  3 | Radius: 0.92
+Gen 10 | Best Fit:  1.6492 | Feats:  3 | Radius: 0.92
+
+Extracting Best Configuration...
+Best Fit = 1.6492 | Feats = 3 | Params = [0.92, 0.68, 0.60, 0.11]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.436         -0.7515        0
+    1              20           -1.58         -0.7542        0
+    2              30           -1.58           -1.24        1
+    3              40           -1.58          -1.499        2
+    4              50           -1.58          -1.443        3
+    5              60           -1.58          -1.528        4
+    6              70          -1.666          -1.544        0
+    7              80          -1.666           -1.27        1
+    8              90          -1.666          -1.545        2
+    9             100          -1.666          -1.584        3
+   10             110          -1.666          -1.619        4
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6657 | Feats = 4 | Params = [1.00, 1.74, 0.50, 0.40]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.6857 | Feats = 6 | Params = [0.81, 1.99, 0.65, 0.48]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.7343 | Feats = 5 | Params = [0.40, 1.42, 0.76, 0.50]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7722 | Feats:  9 | Q: 0.70
+Gen  2 | Verified Incumbent Fit:  1.7788 | Feats:  8 | Q: 0.82
+Gen  3 | Verified Incumbent Fit:  1.7873 | Feats:  8 | Q: 0.89
+Gen  4 | Verified Incumbent Fit:  1.7873 | Feats:  8 | Q: 0.54
+Gen  5 | Verified Incumbent Fit:  1.7873 | Feats:  8 | Q: 0.32
+Gen  6 | Verified Incumbent Fit:  1.7873 | Feats:  8 | Q: 0.19
+Gen  7 | Verified Incumbent Fit:  1.7892 | Feats: 10 | Q: 0.52
+Gen  8 | Verified Incumbent Fit:  1.7892 | Feats: 10 | Q: 0.31
+Gen  9 | Verified Incumbent Fit:  1.7892 | Feats: 10 | Q: 0.19
+Gen 10 | Verified Incumbent Fit:  1.7922 | Feats:  7 | Q: 0.51
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7922 | Feats = 7 | Params = [0.85, 1.22, 0.57, 0.45]
+  RS   -> Acc: 0.7834, AUC: 0.8680, F1: 0.7949, Rules: 9
+  PSO  -> Acc: 0.7914, AUC: 0.8570, F1: 0.8098, Rules: 2
+  GA   -> Acc: 0.7674, AUC: 0.8242, F1: 0.7786, Rules: 2
+  SA   -> Acc: 0.7086, AUC: 0.7853, F1: 0.7386, Rules: 2
+  QSDO -> Acc: 0.8556, AUC: 0.9145, F1: 0.8683, Rules: 3
+
+=== [GLOBAL_CAD_COHORT] SEED 17 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.7708 | Feats:  4 | Radius: 0.66
+Gen  2 | Best Fit:  1.7852 | Feats:  4 | Radius: 0.80
+Gen  3 | Best Fit:  1.7852 | Feats:  4 | Radius: 0.80
+Gen  4 | Best Fit:  1.7852 | Feats:  4 | Radius: 0.80
+Gen  5 | Best Fit:  1.7852 | Feats:  4 | Radius: 0.80
+Gen  6 | Best Fit:  1.7852 | Feats:  4 | Radius: 0.80
+Gen  7 | Best Fit:  1.7852 | Feats:  4 | Radius: 0.80
+Gen  8 | Best Fit:  1.7852 | Feats:  4 | Radius: 0.80
+Gen  9 | Best Fit:  1.7852 | Feats:  4 | Radius: 0.80
+Gen 10 | Best Fit:  1.8232 | Feats:  4 | Radius: 0.75
+
+Extracting Best Configuration...
+Best Fit = 1.8232 | Feats = 4 | Params = [0.75, 1.99, 0.61, 0.41]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.808          -1.184        0
+    1              20          -1.808         -0.7624        0
+    2              30          -1.812          -1.533        0
+    3              40          -1.812          -1.529        1
+    4              50          -1.819           -1.65        0
+    5              60          -1.819          -1.402        1
+    6              70          -1.819          -1.295        2
+    7              80          -1.819          -1.447        3
+    8              90          -1.819          -1.571        4
+    9             100          -1.822          -1.276        0
+   10             110          -1.822          -1.623        1
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.8215 | Feats = 3 | Params = [1.00, 1.86, 0.80, 0.50]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.8557 | Feats = 3 | Params = [0.76, 1.54, 0.79, 0.19]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.8041 | Feats = 4 | Params = [0.87, 1.13, 0.60, 0.50]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7512 | Feats:  9 | Q: 0.70
+Gen  2 | Verified Incumbent Fit:  1.7708 | Feats:  8 | Q: 0.82
+Gen  3 | Verified Incumbent Fit:  1.7708 | Feats:  8 | Q: 0.49
+Gen  4 | Verified Incumbent Fit:  1.7708 | Feats:  8 | Q: 0.30
+Gen  5 | Verified Incumbent Fit:  1.7708 | Feats:  8 | Q: 0.18
+Gen  6 | Verified Incumbent Fit:  1.7708 | Feats:  8 | Q: 0.11
+Gen  7 | Verified Incumbent Fit:  1.7724 | Feats:  7 | Q: 0.46
+Gen  8 | Verified Incumbent Fit:  1.7724 | Feats:  7 | Q: 0.28
+Gen  9 | Verified Incumbent Fit:  1.7724 | Feats:  7 | Q: 0.17
+Gen 10 | Verified Incumbent Fit:  1.7758 | Feats:  7 | Q: 0.50
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7758 | Feats = 7 | Params = [0.85, 1.35, 0.61, 0.36]
+  RS   -> Acc: 0.8235, AUC: 0.8800, F1: 0.8429, Rules: 2
+  PSO  -> Acc: 0.7754, AUC: 0.8578, F1: 0.7717, Rules: 2
+  GA   -> Acc: 0.7807, AUC: 0.8457, F1: 0.8066, Rules: 3
+  SA   -> Acc: 0.7995, AUC: 0.9017, F1: 0.8139, Rules: 2
+  QSDO -> Acc: 0.8717, AUC: 0.9452, F1: 0.8829, Rules: 5
+
+=== [GLOBAL_CAD_COHORT] SEED 18 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.5418 | Feats:  2 | Radius: 0.58
+Gen  2 | Best Fit:  1.5418 | Feats:  2 | Radius: 0.58
+Gen  3 | Best Fit:  1.5418 | Feats:  2 | Radius: 0.58
+Gen  4 | Best Fit:  1.5418 | Feats:  2 | Radius: 0.58
+Gen  5 | Best Fit:  1.5418 | Feats:  2 | Radius: 0.58
+Gen  6 | Best Fit:  1.5418 | Feats:  2 | Radius: 0.58
+Gen  7 | Best Fit:  1.5570 | Feats:  4 | Radius: 0.83
+Gen  8 | Best Fit:  1.5570 | Feats:  4 | Radius: 0.83
+Gen  9 | Best Fit:  1.6590 | Feats:  5 | Radius: 0.63
+Gen 10 | Best Fit:  1.6590 | Feats:  5 | Radius: 0.63
+
+Extracting Best Configuration...
+Best Fit = 1.6590 | Feats = 5 | Params = [0.63, 1.64, 0.74, 0.20]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.521         -0.8442        0
+    1              20          -1.521         -0.6184        0
+    2              30          -1.555          -1.423        0
+    3              40          -1.555          -1.451        1
+    4              50          -1.555          -1.371        2
+    5              60          -1.611           -1.31        0
+    6              70          -1.611           -1.35        1
+    7              80          -1.611          -1.531        2
+    8              90          -1.612          -1.532        0
+    9             100          -1.612          -1.514        1
+   10             110          -1.621          -1.447        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6208 | Feats = 4 | Params = [0.50, 1.86, 0.61, 0.39]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.7407 | Feats = 4 | Params = [0.72, 1.23, 0.72, 0.37]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.7504 | Feats = 4 | Params = [0.40, 0.88, 0.80, 0.33]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7818 | Feats:  7 | Q: 0.70
+Gen  2 | Verified Incumbent Fit:  1.7855 | Feats:  7 | Q: 0.82
+Gen  3 | Verified Incumbent Fit:  1.7855 | Feats:  7 | Q: 0.49
+Gen  4 | Verified Incumbent Fit:  1.7855 | Feats:  7 | Q: 0.30
+Gen  5 | Verified Incumbent Fit:  1.7855 | Feats:  7 | Q: 0.18
+Gen  6 | Verified Incumbent Fit:  1.7855 | Feats:  7 | Q: 0.11
+Gen  7 | DISPERSAL TRIGGERED (Q=0.06)
+Gen  7 | Verified Incumbent Fit:  1.7855 | Feats:  7 | Q: 0.06
+Gen  8 | Verified Incumbent Fit:  1.7889 | Feats:  7 | Q: 0.44
+Gen  9 | Verified Incumbent Fit:  1.7889 | Feats:  7 | Q: 0.26
+Gen 10 | Verified Incumbent Fit:  1.7905 | Feats:  7 | Q: 0.56
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7905 | Feats = 7 | Params = [0.78, 1.31, 0.82, 0.33]
+  RS   -> Acc: 0.8396, AUC: 0.9206, F1: 0.8537, Rules: 5
+  PSO  -> Acc: 0.8316, AUC: 0.9153, F1: 0.8460, Rules: 4
+  GA   -> Acc: 0.8422, AUC: 0.8891, F1: 0.8514, Rules: 5
+  SA   -> Acc: 0.8369, AUC: 0.9019, F1: 0.8399, Rules: 5
+  QSDO -> Acc: 0.8824, AUC: 0.9325, F1: 0.8947, Rules: 7
+
+=== [GLOBAL_CAD_COHORT] SEED 19 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.6052 | Feats:  5 | Radius: 0.72
+Gen  2 | Best Fit:  1.6954 | Feats:  6 | Radius: 0.81
+Gen  3 | Best Fit:  1.6954 | Feats:  6 | Radius: 0.81
+Gen  4 | Best Fit:  1.6954 | Feats:  6 | Radius: 0.81
+Gen  5 | Best Fit:  1.6954 | Feats:  6 | Radius: 0.81
+Gen  6 | Best Fit:  1.6954 | Feats:  6 | Radius: 0.81
+Gen  7 | Best Fit:  1.6954 | Feats:  6 | Radius: 0.81
+Gen  8 | Best Fit:  1.7327 | Feats:  4 | Radius: 0.25
+Gen  9 | Best Fit:  1.7327 | Feats:  4 | Radius: 0.25
+Gen 10 | Best Fit:  1.7327 | Feats:  4 | Radius: 0.25
+
+Extracting Best Configuration...
+Best Fit = 1.7327 | Feats = 4 | Params = [0.25, 1.25, 0.82, 0.48]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.667         -0.9525        0
+    1              20          -1.667          -1.259        0
+    2              30          -1.746          -1.193        0
+    3              40          -1.746          -1.358        1
+    4              50          -1.766          -1.616        0
+    5              60          -1.766          -1.632        1
+    6              70          -1.769          -1.639        0
+    7              80          -1.769          -1.637        1
+    8              90          -1.769          -1.616        2
+    9             100          -1.769          -1.507        3
+   10             110          -1.769          -1.663        4
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.7692 | Feats = 3 | Params = [0.90, 1.03, 0.72, 0.50]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.6260 | Feats = 4 | Params = [0.16, 1.87, 0.54, 0.35]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.7561 | Feats = 6 | Params = [0.77, 1.10, 0.88, 0.50]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7722 | Feats:  7 | Q: 0.30
+Gen  2 | Verified Incumbent Fit:  1.7722 | Feats:  7 | Q: 0.18
+Gen  3 | Verified Incumbent Fit:  1.7722 | Feats:  7 | Q: 0.11
+Gen  4 | Verified Incumbent Fit:  1.7758 | Feats:  8 | Q: 0.46
+Gen  5 | Verified Incumbent Fit:  1.7797 | Feats:  8 | Q: 0.68
+Gen  6 | Verified Incumbent Fit:  1.7797 | Feats:  8 | Q: 0.41
+Gen  7 | Verified Incumbent Fit:  1.7917 | Feats:  7 | Q: 0.64
+Gen  8 | Verified Incumbent Fit:  1.7917 | Feats:  7 | Q: 0.39
+Gen  9 | Verified Incumbent Fit:  1.7917 | Feats:  7 | Q: 0.23
+Gen 10 | Verified Incumbent Fit:  1.7917 | Feats:  7 | Q: 0.14
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7917 | Feats = 7 | Params = [0.82, 1.73, 0.55, 0.25]
+  RS   -> Acc: 0.8128, AUC: 0.8915, F1: 0.8325, Rules: 4
+  PSO  -> Acc: 0.8235, AUC: 0.9046, F1: 0.8366, Rules: 2
+  GA   -> Acc: 0.8209, AUC: 0.8717, F1: 0.8260, Rules: 3
+  SA   -> Acc: 0.8155, AUC: 0.8870, F1: 0.8376, Rules: 4
+  QSDO -> Acc: 0.8449, AUC: 0.9316, F1: 0.8592, Rules: 4
+
+=== [GLOBAL_CAD_COHORT] SEED 20 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.6649 | Feats:  4 | Radius: 0.54
+Gen  2 | Best Fit:  1.6649 | Feats:  4 | Radius: 0.54
+Gen  3 | Best Fit:  1.7231 | Feats:  4 | Radius: 0.88
+Gen  4 | Best Fit:  1.7231 | Feats:  4 | Radius: 0.88
+Gen  5 | Best Fit:  1.7967 | Feats:  4 | Radius: 0.73
+Gen  6 | Best Fit:  1.7967 | Feats:  4 | Radius: 0.73
+Gen  7 | Best Fit:  1.7967 | Feats:  4 | Radius: 0.73
+Gen  8 | Best Fit:  1.7967 | Feats:  4 | Radius: 0.73
+Gen  9 | Best Fit:  1.7967 | Feats:  4 | Radius: 0.73
+Gen 10 | Best Fit:  1.7967 | Feats:  4 | Radius: 0.73
+
+Extracting Best Configuration...
+Best Fit = 1.7967 | Feats = 4 | Params = [0.73, 1.92, 0.83, 0.33]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.737         -0.7357        0
+    1              20           -1.79         -0.8952        0
+    2              30           -1.79          -1.276        1
+    3              40           -1.79          -1.523        2
+    4              50           -1.79           -1.01        3
+    5              60           -1.79          -1.397        4
+    6              70          -1.817          -1.662        0
+    7              80          -1.817          -1.618        1
+    8              90          -1.817          -1.569        2
+    9             100          -1.817          -1.633        3
+   10             110          -1.817          -1.666        4
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.8170 | Feats = 4 | Params = [1.00, 2.00, 0.58, 0.23]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.6707 | Feats = 6 | Params = [0.69, 1.40, 0.55, 0.43]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.6192 | Feats = 6 | Params = [0.90, 1.61, 0.69, 0.35]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7614 | Feats:  7 | Q: 0.70
+Gen  2 | Verified Incumbent Fit:  1.7648 | Feats:  8 | Q: 0.82
+Gen  3 | Verified Incumbent Fit:  1.7648 | Feats:  8 | Q: 0.49
+Gen  4 | Verified Incumbent Fit:  1.7736 | Feats:  7 | Q: 0.70
+Gen  5 | Verified Incumbent Fit:  1.7792 | Feats:  7 | Q: 0.82
+Gen  6 | Verified Incumbent Fit:  1.7792 | Feats:  7 | Q: 0.49
+Gen  7 | Verified Incumbent Fit:  1.7854 | Feats:  8 | Q: 0.69
+Gen  8 | Verified Incumbent Fit:  1.7854 | Feats:  8 | Q: 0.42
+Gen  9 | Verified Incumbent Fit:  1.7854 | Feats:  8 | Q: 0.25
+Gen 10 | Verified Incumbent Fit:  1.7854 | Feats:  8 | Q: 0.15
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7854 | Feats = 8 | Params = [0.81, 1.38, 0.67, 0.38]
+  RS   -> Acc: 0.8155, AUC: 0.8747, F1: 0.8170, Rules: 2
+  PSO  -> Acc: 0.7834, AUC: 0.8877, F1: 0.7828, Rules: 2
+  GA   -> Acc: 0.7995, AUC: 0.8915, F1: 0.8120, Rules: 4
+  SA   -> Acc: 0.8449, AUC: 0.9324, F1: 0.8626, Rules: 2
+  QSDO -> Acc: 0.8690, AUC: 0.9366, F1: 0.8796, Rules: 5
+
+=== [GLOBAL_CAD_COHORT] SEED 21 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.6026 | Feats:  5 | Radius: 0.98
+Gen  2 | Best Fit:  1.6026 | Feats:  5 | Radius: 0.98
+Gen  3 | Best Fit:  1.6557 | Feats:  5 | Radius: 0.76
+Gen  4 | Best Fit:  1.6557 | Feats:  5 | Radius: 0.76
+Gen  5 | Best Fit:  1.6822 | Feats:  4 | Radius: 0.49
+Gen  6 | Best Fit:  1.6822 | Feats:  4 | Radius: 0.49
+Gen  7 | Best Fit:  1.6822 | Feats:  4 | Radius: 0.49
+Gen  8 | Best Fit:  1.6822 | Feats:  4 | Radius: 0.49
+Gen  9 | Best Fit:  1.6822 | Feats:  4 | Radius: 0.49
+Gen 10 | Best Fit:  1.6822 | Feats:  4 | Radius: 0.49
+
+Extracting Best Configuration...
+Best Fit = 1.6822 | Feats = 4 | Params = [0.49, 1.95, 0.62, 0.25]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.679         -0.5444        0
+    1              20          -1.679         -0.2615        0
+    2              30          -1.752          -1.103        0
+    3              40          -1.752          -1.549        1
+    4              50          -1.752          -1.468        2
+    5              60          -1.752          -1.262        3
+    6              70          -1.752          -1.071        4
+    7              80          -1.811            -1.5        0
+    8              90          -1.811          -1.594        1
+    9             100          -1.811          -1.095        2
+   10             110          -1.811           -1.51        3
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.8105 | Feats = 4 | Params = [0.55, 2.00, 0.69, 0.48]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.6815 | Feats = 4 | Params = [0.89, 1.10, 0.71, 0.36]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.6839 | Feats = 2 | Params = [0.99, 1.30, 0.59, 0.13]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7804 | Feats:  8 | Q: 0.70
+Gen  2 | Verified Incumbent Fit:  1.7804 | Feats:  8 | Q: 0.42
+Gen  3 | Verified Incumbent Fit:  1.7804 | Feats:  8 | Q: 0.25
+Gen  4 | Verified Incumbent Fit:  1.7804 | Feats:  8 | Q: 0.15
+Gen  5 | Verified Incumbent Fit:  1.7873 | Feats:  8 | Q: 0.49
+Gen  6 | Verified Incumbent Fit:  1.7984 | Feats:  8 | Q: 0.69
+Gen  7 | Verified Incumbent Fit:  1.7984 | Feats:  8 | Q: 0.42
+Gen  8 | Verified Incumbent Fit:  1.7984 | Feats:  8 | Q: 0.25
+Gen  9 | Verified Incumbent Fit:  1.7984 | Feats:  8 | Q: 0.15
+Gen 10 | Verified Incumbent Fit:  1.7984 | Feats:  8 | Q: 0.09
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7984 | Feats = 8 | Params = [0.73, 1.67, 0.85, 0.37]
+  RS   -> Acc: 0.8262, AUC: 0.9135, F1: 0.8463, Rules: 3
+  PSO  -> Acc: 0.8128, AUC: 0.8974, F1: 0.8250, Rules: 2
+  GA   -> Acc: 0.7914, AUC: 0.8862, F1: 0.7845, Rules: 2
+  SA   -> Acc: 0.7861, AUC: 0.8522, F1: 0.7884, Rules: 3
+  QSDO -> Acc: 0.8797, AUC: 0.9478, F1: 0.8900, Rules: 3
+
+=== [GLOBAL_CAD_COHORT] SEED 22 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.4941 | Feats:  4 | Radius: 0.86
+Gen  2 | Best Fit:  1.5488 | Feats:  3 | Radius: 0.64
+Gen  3 | Best Fit:  1.5705 | Feats:  4 | Radius: 1.00
+Gen  4 | Best Fit:  1.5705 | Feats:  4 | Radius: 1.00
+Gen  5 | Best Fit:  1.5705 | Feats:  4 | Radius: 1.00
+Gen  6 | Best Fit:  1.5705 | Feats:  4 | Radius: 1.00
+Gen  7 | Best Fit:  1.5705 | Feats:  4 | Radius: 1.00
+Gen  8 | Best Fit:  1.5705 | Feats:  4 | Radius: 1.00
+Gen  9 | Best Fit:  1.5705 | Feats:  4 | Radius: 1.00
+Gen 10 | Best Fit:  1.5705 | Feats:  4 | Radius: 1.00
+
+Extracting Best Configuration...
+Best Fit = 1.5705 | Feats = 4 | Params = [1.00, 1.73, 0.87, 0.39]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.541          -1.091        0
+    1              20          -1.614         -0.8853        0
+    2              30          -1.614          -1.222        1
+    3              40          -1.614          -1.017        2
+    4              50          -1.614          -1.221        3
+    5              60          -1.634          -1.508        0
+    6              70          -1.634           -1.45        1
+    7              80          -1.634           -1.42        2
+    8              90          -1.651          -1.371        0
+    9             100          -1.652          -1.502        0
+   10             110          -1.652          -1.344        1
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6516 | Feats = 4 | Params = [0.85, 1.47, 0.79, 0.50]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.7535 | Feats = 3 | Params = [0.79, 1.76, 0.60, 0.34]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.8396 | Feats = 4 | Params = [0.45, 1.97, 0.87, 0.45]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7372 | Feats:  8 | Q: 0.30
+Gen  2 | Verified Incumbent Fit:  1.7372 | Feats:  8 | Q: 0.18
+Gen  3 | Verified Incumbent Fit:  1.7555 | Feats:  8 | Q: 0.51
+Gen  4 | Verified Incumbent Fit:  1.7555 | Feats:  8 | Q: 0.30
+Gen  5 | Verified Incumbent Fit:  1.7555 | Feats:  8 | Q: 0.18
+Gen  6 | Verified Incumbent Fit:  1.7682 | Feats:  9 | Q: 0.51
+Gen  7 | Verified Incumbent Fit:  1.7682 | Feats:  9 | Q: 0.31
+Gen  8 | Verified Incumbent Fit:  1.7682 | Feats:  9 | Q: 0.18
+Gen  9 | Verified Incumbent Fit:  1.7682 | Feats:  9 | Q: 0.11
+Gen 10 | DISPERSAL TRIGGERED (Q=0.07)
+Gen 10 | Verified Incumbent Fit:  1.7682 | Feats:  9 | Q: 0.07
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7682 | Feats = 9 | Params = [0.82, 1.55, 0.62, 0.42]
+  RS   -> Acc: 0.8182, AUC: 0.8929, F1: 0.8211, Rules: 2
+  PSO  -> Acc: 0.8075, AUC: 0.8966, F1: 0.8209, Rules: 3
+  GA   -> Acc: 0.8128, AUC: 0.8931, F1: 0.8380, Rules: 2
+  SA   -> Acc: 0.8262, AUC: 0.9035, F1: 0.8329, Rules: 2
+  QSDO -> Acc: 0.8663, AUC: 0.9367, F1: 0.8798, Rules: 5
+
+=== [GLOBAL_CAD_COHORT] SEED 23 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.5646 | Feats:  7 | Radius: 0.82
+Gen  2 | Best Fit:  1.5646 | Feats:  7 | Radius: 0.82
+Gen  3 | Best Fit:  1.5792 | Feats:  4 | Radius: 0.68
+Gen  4 | Best Fit:  1.6324 | Feats:  4 | Radius: 0.87
+Gen  5 | Best Fit:  1.6568 | Feats:  2 | Radius: 0.99
+Gen  6 | Best Fit:  1.6568 | Feats:  2 | Radius: 0.99
+Gen  7 | Best Fit:  1.7122 | Feats:  5 | Radius: 0.66
+Gen  8 | Best Fit:  1.7357 | Feats:  3 | Radius: 0.64
+Gen  9 | Best Fit:  1.7357 | Feats:  3 | Radius: 0.64
+Gen 10 | Best Fit:  1.7357 | Feats:  3 | Radius: 0.64
+
+Extracting Best Configuration...
+Best Fit = 1.7357 | Feats = 3 | Params = [0.64, 1.09, 0.64, 0.38]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.533         -0.6655        0
+    1              20          -1.687          -1.356        0
+    2              30          -1.687          -1.533        1
+    3              40           -1.69           -1.36        0
+    4              50           -1.69          -1.319        1
+    5              60          -1.778          -1.558        0
+    6              70          -1.778          -1.389        1
+    7              80          -1.778           -1.29        2
+    8              90          -1.778         -0.8716        3
+    9             100          -1.778          -1.392        4
+   10             110          -1.778          -1.354        5
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.7777 | Feats = 4 | Params = [0.15, 2.00, 0.90, 0.42]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.8033 | Feats = 3 | Params = [0.54, 1.16, 0.83, 0.22]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.8622 | Feats = 2 | Params = [0.81, 1.53, 0.59, 0.18]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7705 | Feats:  8 | Q: 0.70
+Gen  2 | Verified Incumbent Fit:  1.7705 | Feats:  8 | Q: 0.42
+Gen  3 | Verified Incumbent Fit:  1.7705 | Feats:  8 | Q: 0.25
+Gen  4 | Verified Incumbent Fit:  1.7705 | Feats:  8 | Q: 0.15
+Gen  5 | Verified Incumbent Fit:  1.7705 | Feats:  8 | Q: 0.09
+Gen  6 | DISPERSAL TRIGGERED (Q=0.05)
+Gen  6 | Verified Incumbent Fit:  1.7705 | Feats:  8 | Q: 0.05
+Gen  7 | Verified Incumbent Fit:  1.7705 | Feats:  8 | Q: 0.03
+Gen  8 | Verified Incumbent Fit:  1.7705 | Feats:  8 | Q: 0.02
+Gen  9 | DISPERSAL TRIGGERED (Q=0.01)
+Gen  9 | Verified Incumbent Fit:  1.7705 | Feats:  8 | Q: 0.01
+Gen 10 | Verified Incumbent Fit:  1.7705 | Feats:  8 | Q: 0.01
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7705 | Feats = 8 | Params = [0.75, 1.85, 0.55, 0.19]
+  RS   -> Acc: 0.8048, AUC: 0.8741, F1: 0.8064, Rules: 2
+  PSO  -> Acc: 0.7995, AUC: 0.8706, F1: 0.8052, Rules: 2
+  GA   -> Acc: 0.8021, AUC: 0.8718, F1: 0.8032, Rules: 4
+  SA   -> Acc: 0.7834, AUC: 0.8491, F1: 0.7907, Rules: 3
+  QSDO -> Acc: 0.8850, AUC: 0.9415, F1: 0.8969, Rules: 5
+
+=== [GLOBAL_CAD_COHORT] SEED 24 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.5912 | Feats:  2 | Radius: 0.59
+Gen  2 | Best Fit:  1.7559 | Feats:  5 | Radius: 0.77
+Gen  3 | Best Fit:  1.8081 | Feats:  4 | Radius: 0.95
+Gen  4 | Best Fit:  1.8081 | Feats:  4 | Radius: 0.95
+Gen  5 | Best Fit:  1.8081 | Feats:  4 | Radius: 0.95
+Gen  6 | Best Fit:  1.8081 | Feats:  4 | Radius: 0.95
+Gen  7 | Best Fit:  1.8081 | Feats:  4 | Radius: 0.95
+Gen  8 | Best Fit:  1.8081 | Feats:  4 | Radius: 0.95
+Gen  9 | Best Fit:  1.8081 | Feats:  4 | Radius: 0.95
+Gen 10 | Best Fit:  1.8081 | Feats:  4 | Radius: 0.95
+
+Extracting Best Configuration...
+Best Fit = 1.8081 | Feats = 4 | Params = [0.95, 0.71, 0.59, 0.49]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.529         -0.3849        0
+    1              20           -1.68         -0.1081        0
+    2              30          -1.725         -0.7318        0
+    3              40          -1.786          -1.179        0
+    4              50          -1.786          -1.296        1
+    5              60          -1.831          -1.345        0
+    6              70          -1.831          -1.564        1
+    7              80          -1.839           -1.72        0
+    8              90          -1.839          -1.464        1
+    9             100          -1.849          -1.783        0
+   10             110          -1.849           -1.78        1
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.8486 | Feats = 5 | Params = [1.00, 1.91, 0.80, 0.30]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.6398 | Feats = 5 | Params = [0.60, 1.53, 0.64, 0.31]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.7774 | Feats = 4 | Params = [0.66, 1.35, 0.50, 0.25]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7762 | Feats:  7 | Q: 0.30
+Gen  2 | Verified Incumbent Fit:  1.7762 | Feats:  7 | Q: 0.18
+Gen  3 | Verified Incumbent Fit:  1.7762 | Feats:  7 | Q: 0.11
+Gen  4 | DISPERSAL TRIGGERED (Q=0.06)
+Gen  4 | Verified Incumbent Fit:  1.7762 | Feats:  7 | Q: 0.06
+Gen  5 | Verified Incumbent Fit:  1.7762 | Feats:  7 | Q: 0.04
+Gen  6 | Verified Incumbent Fit:  1.7762 | Feats:  7 | Q: 0.02
+Gen  7 | DISPERSAL TRIGGERED (Q=0.01)
+Gen  7 | Verified Incumbent Fit:  1.7762 | Feats:  7 | Q: 0.01
+Gen  8 | Verified Incumbent Fit:  1.7762 | Feats:  7 | Q: 0.01
+Gen  9 | Verified Incumbent Fit:  1.7762 | Feats:  7 | Q: 0.01
+Gen 10 | DISPERSAL TRIGGERED (Q=0.00)
+Gen 10 | Verified Incumbent Fit:  1.7762 | Feats:  7 | Q: 0.00
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7762 | Feats = 7 | Params = [0.79, 1.70, 0.75, 0.41]
+  RS   -> Acc: 0.8396, AUC: 0.9149, F1: 0.8585, Rules: 5
+  PSO  -> Acc: 0.8449, AUC: 0.9125, F1: 0.8578, Rules: 2
+  GA   -> Acc: 0.8075, AUC: 0.9012, F1: 0.8310, Rules: 4
+  SA   -> Acc: 0.8128, AUC: 0.8805, F1: 0.8309, Rules: 4
+  QSDO -> Acc: 0.8850, AUC: 0.9345, F1: 0.8979, Rules: 5
+
+=== [GLOBAL_CAD_COHORT] SEED 25 / 25 ===
+Random Search Optimization
+Gen  1 | Best Fit:  1.5265 | Feats:  6 | Radius: 0.54
+Gen  2 | Best Fit:  1.5382 | Feats:  4 | Radius: 0.92
+Gen  3 | Best Fit:  1.6170 | Feats:  5 | Radius: 0.85
+Gen  4 | Best Fit:  1.6170 | Feats:  5 | Radius: 0.85
+Gen  5 | Best Fit:  1.6170 | Feats:  5 | Radius: 0.85
+Gen  6 | Best Fit:  1.6170 | Feats:  5 | Radius: 0.85
+Gen  7 | Best Fit:  1.6170 | Feats:  5 | Radius: 0.85
+Gen  8 | Best Fit:  1.6170 | Feats:  5 | Radius: 0.85
+Gen  9 | Best Fit:  1.6170 | Feats:  5 | Radius: 0.85
+Gen 10 | Best Fit:  1.6170 | Feats:  5 | Radius: 0.85
+
+Extracting Best Configuration...
+Best Fit = 1.6170 | Feats = 5 | Params = [0.85, 1.80, 0.64, 0.11]
+Particle Swarm Optimization
+
+                                 Best            Mean     Stall
+Iteration     f-count            f(x)            f(x)    Iterations
+    0              10          -1.568         -0.4842        0
+    1              20          -1.568         -0.8881        0
+    2              30          -1.568         -0.8553        1
+    3              40          -1.568          -1.457        2
+    4              50          -1.616          -1.303        0
+    5              60          -1.616         -0.7121        1
+    6              70          -1.619          -1.477        0
+    7              80          -1.619          -1.117        0
+    8              90          -1.619           -1.24        1
+    9             100          -1.619          -1.502        2
+   10             110          -1.627          -1.497        0
+Optimization ended: number of iterations exceeded OPTIONS.MaxIterations.
+
+Extracting Best Configuration...
+Best Fit = 1.6268 | Feats = 4 | Params = [1.00, 1.65, 0.90, 0.29]
+Genetic Algorithm (GA) Optimization
+
+Extracting Best GA Configuration...
+Best Fit = 1.6413 | Feats = 3 | Params = [0.44, 1.72, 0.52, 0.38]
+Simulated Annealing (SA) Optimization
+
+Extracting Best SA Configuration...
+Best Fit = 1.7042 | Feats = 6 | Params = [0.60, 1.49, 0.59, 0.43]
+QSDO Optimization (Noise-Aware EDA)
+Gen  1 | Verified Incumbent Fit:  1.7682 | Feats:  7 | Q: 0.30
+Gen  2 | Verified Incumbent Fit:  1.7682 | Feats:  7 | Q: 0.18
+Gen  3 | Verified Incumbent Fit:  1.7682 | Feats:  7 | Q: 0.11
+Gen  4 | DISPERSAL TRIGGERED (Q=0.06)
+Gen  4 | Verified Incumbent Fit:  1.7682 | Feats:  7 | Q: 0.06
+Gen  5 | Verified Incumbent Fit:  1.7682 | Feats:  7 | Q: 0.04
+Gen  6 | Verified Incumbent Fit:  1.7694 | Feats:  7 | Q: 0.42
+Gen  7 | Verified Incumbent Fit:  1.7782 | Feats:  7 | Q: 0.65
+Gen  8 | Verified Incumbent Fit:  1.7782 | Feats:  7 | Q: 0.39
+Gen  9 | Verified Incumbent Fit:  1.7782 | Feats:  7 | Q: 0.24
+Gen 10 | Verified Incumbent Fit:  1.7832 | Feats:  7 | Q: 0.54
+
+Extracting Noise-Verified Incumbent Configuration...
+Best Verified Fit = 1.7832 | Feats = 7 | Params = [0.82, 1.61, 0.85, 0.28]
+  RS   -> Acc: 0.8556, AUC: 0.9148, F1: 0.8683, Rules: 2
+  PSO  -> Acc: 0.8155, AUC: 0.8904, F1: 0.8376, Rules: 2
+  GA   -> Acc: 0.8369, AUC: 0.8863, F1: 0.8516, Rules: 5
+  SA   -> Acc: 0.8182, AUC: 0.8893, F1: 0.8291, Rules: 1
+  QSDO -> Acc: 0.8556, AUC: 0.9368, F1: 0.8615, Rules: 5
+
+=== FINAL RESULTS FOR GLOBAL_CAD_COHORT (Mean +/- SD) ===
+Optimizer | Accuracy          | ROC-AUC           | F1-Score          | Rules
+----------|-------------------|-------------------|-------------------|-------------
+RS        | 0.8125 +/- 0.0278 | 0.8864 +/- 0.0318 | 0.8270 +/- 0.0301 | 3.2 +/- 1.7
+PSO       | 0.7983 +/- 0.0437 | 0.8715 +/- 0.0536 | 0.8110 +/- 0.0392 | 2.3 +/- 0.7
+GA        | 0.8062 +/- 0.0277 | 0.8781 +/- 0.0311 | 0.8193 +/- 0.0285 | 3.2 +/- 1.2
+SA        | 0.8041 +/- 0.0436 | 0.8810 +/- 0.0423 | 0.8162 +/- 0.0466 | 3.5 +/- 2.3
+QSDO      | 0.8676 +/- 0.0130 | 0.9369 +/- 0.0093 | 0.8803 +/- 0.0132 | 4.4 +/- 1.0
+
+=== WILCOXON SIGNED-RANK P-VALUES (QSDO vs Baselines) ===
+QSDO vs PSO -> Acc p=0.0000 | AUC p=0.0000 | F1 p=0.0000
+QSDO vs GA  -> Acc p=0.0000 | AUC p=0.0000 | F1 p=0.0000
+QSDO vs SA  -> Acc p=0.0000 | AUC p=0.0000 | F1 p=0.0000
+QSDO vs RS  -> Acc p=0.0000 | AUC p=0.0000 | F1 p=0.0000
+>> 

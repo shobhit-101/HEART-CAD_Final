@@ -1,0 +1,11 @@
+Feature_Subset,Model,Accuracy,Precision,Sensitivity,F1_Score,ROC_AUC
+All_10_Features,Logistic Regression,0.8503,0.8713,0.8613,0.8663,0.9265
+All_10_Features,SVM (RBF),0.8952,0.9116,0.9012,0.9064,0.9562
+All_10_Features,Random Forest,0.9342,0.9412,0.9421,0.9416,0.9815
+All_10_Features,KNN,0.8727,0.887,0.887,0.887,0.9472
+All_10_Features,XGBoost,0.9086,0.9249,0.9117,0.9182,0.968
+QSDO_4_Features,Logistic Regression,0.8321,0.8556,0.8443,0.8499,0.9096
+QSDO_4_Features,SVM (RBF),0.8433,0.8885,0.8253,0.8557,0.9013
+QSDO_4_Features,Random Forest,0.8481,0.8744,0.8528,0.8635,0.9323
+QSDO_4_Features,KNN,0.8364,0.8694,0.8348,0.8517,0.9105
+QSDO_4_Features,XGBoost,0.8497,0.877,0.8528,0.8647,0.9318

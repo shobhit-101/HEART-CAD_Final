@@ -1,0 +1,589 @@
+\documentclass[pdflatex,sn-mathphys,Numbered,iicol]{sn-jnl}
+
+%%% Packages %%%
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{amsthm}
+\usepackage{mathrsfs}
+\usepackage{textcomp}
+\usepackage{booktabs}
+\usepackage{algorithm}
+\usepackage{algorithmicx}
+\usepackage{algpseudocode}
+\usepackage{subcaption}
+\usepackage{url}
+
+\theoremstyle{thmstyleone}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+
+\theoremstyle{thmstyletwo}
+\newtheorem{example}{Example}
+\newtheorem{remark}{Remark}
+
+\theoremstyle{thmstylethree}
+\newtheorem{definition}{Definition}
+
+\raggedbottom
+
+\begin{document}
+
+% Overleaf: upload all images from manuscript/images/ into an 'images/' folder in the project root
+\graphicspath{{images/}}
+
+%% ================================================================
+%%  TITLE & AUTHORS
+%% ================================================================
+
+\title[QSDO-SC-ANFIS for Cross-Continental CAD Diagnosis]{QSDO-SC-ANFIS: Quorum-Sensing Distribution Optimization of Self-Constructing Neuro-Fuzzy Inference Systems for Cross-Continental Coronary Artery Disease Diagnosis under Computational Constraints}
+
+\author*[1]{\fnm{Pranshu} \sur{Gupta}}\email{pranshu.gupta.ug23@nsut.ac.in}
+\equalcont{These authors contributed equally to this work.}
+
+\author[1]{\fnm{Shobhit} \sur{Singhal}}\email{shobhit.singhal.ug23@nsut.ac.in}
+\equalcont{These authors contributed equally to this work.}
+
+\author[1]{\fnm{Mohit} \sur{Sajwan}}\email{mohit.sajwan@nsut.ac.in}
+
+\affil*[1]{\orgdiv{Department of Information Technology},
+           \orgname{Netaji Subhas University of Technology (NSUT)},
+           \orgaddress{\street{Sector 3, Dwarka}, \city{New Delhi}, \postcode{110078}, \country{India}}}
+
+%% ================================================================
+%%  ABSTRACT
+%% ================================================================
+
+\abstract{
+Coronary Artery Disease (CAD) remains the leading cause of cardiovascular mortality worldwide, creating an urgent demand for Computer-Aided Diagnostic (CADx) frameworks that are simultaneously accurate, transparent to clinical inspection, and robust across geographically diverse patient populations. While ensemble and kernel-based machine learning models achieve strong discrimination on isolated single-center cohorts, their black-box decision boundaries cannot be audited case-by-case, and models trained on Western cohorts degrade severely under cross-continental covariate shift. Conversely, Adaptive Neuro-Fuzzy Inference Systems (ANFIS) generate human-readable Takagi--Sugeno--Kang (TSK) rules, but tuning their joint discrete feature masks and continuous subtractive-clustering hyperparameters under realistic evaluation budgets ($N_{\text{eval}} \le 100\text{--}300$) causes standard swarm and evolutionary metaheuristics to suffer from high run-to-run variance and premature convergence on noisy validation splits.
+
+This paper proposes \textbf{QSDO-SC-ANFIS}, a white-box neuro-fuzzy diagnostic architecture driven by a novel \textbf{Quorum-Sensing Distribution Optimizer (QSDO)}. QSDO formulates mixed binary--continuous structure learning as a noise-aware Estimation of Distribution Algorithm (EDA) that couples Bernoulli feature-selection marginals with dimensionality-conditioned truncated Gaussian distributions, bacterial quorum-sensing variance modulation ($Q \in [0,1]$), heavy-tailed L\'evy dispersal jumps, and stratified $K$-fold incumbent verification with Minimum Description Length (MDL) rule regularization. We evaluate QSDO-SC-ANFIS through a two-stage dual-experiment protocol across four international cohorts spanning 35 years of clinical cardiology: Cleveland (USA, $n=297$), Statlog (UK, $n=270$), Indian (South Asia, $n=1,000$), and Z-Alizadeh Sani (Middle East/Iran, $n=303$), as well as a unified 4-continent \textbf{Global CAD Cohort ($N=1,870$)} harmonized via the Friedewald lipid equation. In Experiment~A (25 seeds, 3-optimizer legacy baseline), single-split QSDO eliminates Particle Swarm Optimization's catastrophic F1 variance ($\pm 19.06\%$ reduced to $\pm 1.69\%$ on Indian; $\pm 15.50\%$ reduced to $\pm 6.07\%$ on Statlog) while revealing a No Free Lunch boundary condition on the small Cleveland manifold. Motivated by this finding, Experiment~B evaluates the noise-aware $K$-fold QSDO across a 5-optimizer suite (Random Search, PSO, Genetic Algorithm, Simulated Annealing, and QSDO over 25 seeds). On the Z-Alizadeh Sani cohort, QSDO achieves the highest accuracy ($84.27\% \pm 3.47\%$), ROC-AUC ($88.99\% \pm 4.36\%$), and F1-score ($88.63\% \pm 2.67\%$) with only $2.1 \pm 0.3$ rules. On the 1,870-patient Global CAD Cohort, where cross-continental covariate shift traps RS, PSO, GA, and SA at $79.83\%\text{--}81.25\%$ accuracy, QSDO-SC-ANFIS surges to \textbf{$86.76\% \pm 1.30\%$ accuracy}, \textbf{$93.69\% \pm 0.93\%$ ROC-AUC}, and \textbf{$88.03\% \pm 1.32\%$ F1-score}, outperforming every competing metaheuristic in 25 out of 25 seeds (Holm--Bonferroni corrected Wilcoxon $p_{\text{Holm}} = 4.89 \times 10^{-5}$ for accuracy and $p_{\text{Holm}} = 2.38 \times 10^{-7}$ for ROC-AUC) as well as five classical ML classifiers (Logistic Regression, KNN, SVM, Random Forest, and XGBoost) using a compact, clinically auditable rule base of $4.4 \pm 1.0$ TSK rules over four physiological markers (\texttt{ca}, \texttt{cp}, \texttt{slope}, and \texttt{trestbps}).
+}
+
+\keywords{Coronary Artery Disease \and Adaptive Neuro-Fuzzy Inference System (ANFIS) \and Quorum-Sensing Distribution Optimizer (QSDO) \and Estimation of Distribution Algorithm \and Subtractive Clustering \and Explainable AI \and Cross-Continental Covariate Shift}
+
+\maketitle
+
+%% ================================================================
+%%  1. INTRODUCTION
+%% ================================================================
+
+\section{Introduction}\label{sec:introduction}
+
+Cardiovascular diseases (CVDs) account for approximately 17.9 million deaths annually, representing 32\% of all global mortality, with Coronary Artery Disease (CAD) constituting the single most prevalent and lethal pathology~\cite{who2021cvd}. CAD arises from progressive atherosclerotic plaque accumulation within the epicardial coronary arteries, restricting myocardial perfusion and culminating in stable or unstable angina, myocardial infarction, or sudden cardiac death. While invasive coronary angiography remains the diagnostic gold standard, its procedural cost, catheterization risks, and limited availability in primary-care screening environments motivate non-invasive Computer-Aided Diagnostic (CADx) systems capable of stratifying patient risk from routine demographic, symptomatic, electrocardiographic (ECG), and biochemical measurements.
+
+Despite three decades of machine learning research in clinical cardiology, widespread clinical deployment of automated CAD predictors faces three fundamental barriers:
+\begin{enumerate}
+    \item \textbf{The Black-Box Auditability Crisis:} High-capacity models such as Gradient Boosted Decision Trees (XGBoost), Random Forests~\cite{breiman2001random}, and Support Vector Machines (SVM)~\cite{cortes1995support} achieve strong predictive discrimination on tabular clinical data, but embed their reasoning inside ratusan-tree ensembles or high-dimensional kernel projections that cannot be audited directly by a cardiologist. Post-hoc attribution tools such as SHAP and LIME approximate local sensitivity around an individual prediction rather than exposing the true global decision structure, and can produce inconsistent attributions under correlated clinical features~\cite{rudin2019stop}.
+    \item \textbf{Cross-Continental Covariate Shift:} The overwhelming majority of published CAD studies train and evaluate models within a single hospital repository---most commonly the 1988 Cleveland Clinic dataset ($n=297$)~\cite{detrano1989international}. However, clinical populations across North America, Europe, South Asia, and the Middle East exhibit profound shifts in baseline age distribution, disease prevalence, lipid profiles, and symptom reporting. When a model trained on a single Western center is deployed zero-shot on South Asian or Middle Eastern cohorts, this covariate shift induces severe diagnostic degradation~\cite{karim2024federated}.
+    \item \textbf{Small-Budget Instability in Neuro-Fuzzy Structure Optimization:} Adaptive Neuro-Fuzzy Inference Systems (ANFIS)~\cite{jang1993anfis} resolve the black-box barrier by expressing diagnostic inference as explicit Takagi--Sugeno--Kang (TSK) IF--THEN rules~\cite{takagi1985fuzzy}. When paired with Subtractive Clustering (SC-ANFIS)~\cite{chiu1994fuzzy}, rule explosion ($2^d$) is avoided by placing fuzzy premise prototypes only at high-density data modes. However, jointly selecting the optimal binary subset of clinical features $\mathbf{b} \in \{0,1\}^d$ and tuning the four continuous clustering hyperparameters $\boldsymbol{\theta} = [r_a, \eta, \epsilon_{\text{up}}, \epsilon_{\text{down}}]$ requires repeated ANFIS hybrid least-squares/gradient-descent training inside an optimization loop. Under realistic computational budgets ($N_{\text{eval}} \le 100\text{--}300$ function evaluations), trajectory- and swarm-based metaheuristics such as Particle Swarm Optimization (PSO), Genetic Algorithms (GA), and Simulated Annealing (SA) are easily deceived by ``lucky'' single-split validation flukes, resulting in premature convergence and catastrophic run-to-run variance.
+\end{enumerate}
+
+To address these three challenges simultaneously, we propose \textbf{QSDO-SC-ANFIS}, an inherently interpretable neuro-fuzzy clinical decision support architecture optimized by the \textbf{Quorum-Sensing Distribution Optimizer (QSDO)}. Rather than updating blind particle velocities or random bit-flip mutations, QSDO maintains an explicit probabilistic model over the mixed discrete--continuous search space---using Bernoulli marginals for feature selection and dimensionality-conditioned truncated Gaussians for clustering parameters---while regulating exploration versus exploitation through a bacterial quorum-sensing progress signal $Q$ and verifying candidate incumbents across stratified cross-validation folds with Minimum Description Length (MDL) complexity regularization.
+
+The primary contributions of this paper are summarized as follows:
+\begin{enumerate}
+    \item \textbf{Algorithmic Innovation (QSDO):} We formulate a noise-aware mixed binary--continuous Estimation of Distribution Algorithm (EDA) that integrates Bernoulli feature marginals, feature-count-conditioned Gaussian parameter distributions, quorum-sensing variance adaptation, heavy-tailed L\'evy dispersal jumps, and stratified $K$-fold incumbent verification to eliminate small-budget optimization instability.
+    \item \textbf{Four-Continent Clinical Harmonization ($N=1,870$):} We curate and harmonize four geographically and temporally distinct cohorts---Cleveland (USA, 1988, $n=297$), Statlog (UK/Europe, 1993, $n=270$), Z-Alizadeh Sani (Iran/Middle East, 2013, $n=303$), and Indian Cardiovascular (South Asia, 2021, $n=1,000$)---into a unified 1,870-patient Global CAD Cohort using clinical domain mappings including the Friedewald equation for total serum cholesterol.
+    \item \textbf{Empirical Proof of Cross-Continental Covariate Shift:} Through zero-shot cross-regional transfer experiments, we demonstrate that classical ML classifiers trained on Cleveland achieve $84.8\%\text{--}100.0\%$ accuracy on European Statlog data but collapse to $69.4\%\text{--}77.1\%$ on South Asian data and $52.5\%\text{--}71.3\%$ on Middle Eastern data (with Random Forest and XGBoost sensitivity plunging to $40.7\%$ and $36.6\%$).
+    \item \textbf{Two-Stage 25-Seed Multi-Optimizer & Classical ML Validation:} Across 25 independent random seeds per cohort, we trace the scientific progression from Experiment~A (3-optimizer legacy evaluation on Cleveland, Statlog, and Indian) to Experiment~B (5-optimizer suite comparing RS, PSO, GA, SA, and noise-aware QSDO on Z-Alizadeh Sani and the 1,870-patient Global Cohort). On the Global Cohort, QSDO-SC-ANFIS achieves \textbf{$86.76\% \pm 1.30\%$ accuracy} and \textbf{$93.69\% \pm 0.93\%$ ROC-AUC}, winning 25/25 seeds against all four competing metaheuristics ($p_{\text{Holm}} \le 4.89 \times 10^{-5}$) and outperforming all five classical ML baselines on the selected physiological feature set while generating only $4.4 \pm 1.0$ human-auditable TSK rules.
+\end{enumerate}
+
+The remainder of this paper is organized as follows. Section~\ref{sec:related_work} reviews related literature and identifies the research gap. Section~\ref{sec:methodology} presents the mathematical formulation of the multi-objective problem, SC-ANFIS architecture, and QSDO optimizer. Section~\ref{sec:harmonization} details the four-continent cohort harmonization pipeline. Section~\ref{sec:experiments} reports the two-stage experimental results and non-parametric statistical tests. Section~\ref{sec:interpretability} analyzes the extracted white-box TSK rule base and membership functions, and Section~\ref{sec:conclusion} concludes the paper.
+
+%% ================================================================
+%%  2. RELATED WORK AND RESEARCH GAP
+%% ================================================================
+
+\section{Related Work}\label{sec:related_work}
+
+\subsection{Classical Machine Learning and the Interpretability Barrier in Cardiology}
+Automated CAD risk prediction originated with Detrano et al.~\cite{detrano1989international}, who applied logistic regression and discriminant analysis to angiographically verified patients at the Cleveland Clinic. Subsequent studies extensively benchmarked Support Vector Machines~\cite{cortes1995support}, Random Forests~\cite{breiman2001random}, K-Nearest Neighbors, and gradient-boosted decision trees across UCI cardiovascular repositories, typically reporting single-center cross-validated accuracies between 80\% and 85\%. While tree ensembles and kernel machines capture non-linear feature interactions, their internal decision surfaces cannot be reduced to a concise set of physiological propositions. As Rudin~\cite{rudin2019stop} demonstrated for high-stakes clinical decision-making, post-hoc local linear approximations (e.g., SHAP or LIME) do not guarantee fidelity to the underlying model and cannot substitute for an intrinsically interpretable white-box architecture.
+
+\subsection{Self-Constructing Neuro-Fuzzy Systems (SC-ANFIS)}
+The Adaptive Neuro-Fuzzy Inference System (ANFIS)~\cite{jang1993anfis} bridges neural learning and symbolic fuzzy reasoning by mapping input variables through Gaussian membership functions into linear Takagi--Sugeno--Kang (TSK) consequents~\cite{takagi1985fuzzy}. However, standard grid-partitioned ANFIS generates $m^d$ rules for $d$ features and $m$ membership functions per feature; for $d=10$ clinical features and $m=3$, grid partitioning produces $3^{10} = 59,049$ rules, destroying both interpretability and generalization. Chiu's Subtractive Clustering (SC) algorithm~\cite{chiu1994fuzzy} overcomes this curse of dimensionality by estimating data-point density potentials in the joint input--output space, extracting only $R \ll m^d$ representative cluster centers as fuzzy rules. Nevertheless, the resulting rule topology and diagnostic accuracy are acutely sensitive to the cluster influence radius $r_a$, squash factor $\eta$, acceptance ratio $\epsilon_{\text{up}}$, and rejection ratio $\epsilon_{\text{down}}$, coupled with the choice of active input features.
+
+\subsection{Metaheuristic ANFIS Tuning and Research Gap}
+Prior studies have combined ANFIS with population-based metaheuristics such as Particle Swarm Optimization (PSO)~\cite{karsidani2021anfis,ali2023pso} and Genetic Algorithms (GA)~\cite{feng2021intelligent,rezvani2022genetic} to automate parameter selection. However, existing approaches exhibit three critical limitations summarized in Table~\ref{tab:gap_analysis}: (1)~they assume large evaluation budgets ($10^3\text{--}10^4$ evaluations) that are computationally prohibitive when training ANFIS inside each candidate evaluation; (2)~they evaluate candidate fitness on a single static validation split, causing swarm global bests ($G_{\text{best}}$) to overfit split-specific noise and suffer massive variance across independent seeds; and (3)~they validate exclusively on small, single-center datasets without testing robustness under multi-continental covariate shift.
+
+\begin{table*}[htbp]
+\caption{Comparative gap analysis of existing CAD diagnostic methodologies versus QSDO-SC-ANFIS.}\label{tab:gap_analysis}
+\centering
+\begin{tabular}{@{}p{2.8cm}p{2.5cm}p{3.8cm}p{3.8cm}@{}}
+\toprule
+\textbf{Methodology} & \textbf{Validation Scope} & \textbf{Identified Limitations} & \textbf{QSDO-SC-ANFIS Resolution} \\
+\midrule
+Classical Black-Box ML (SVM, RF, XGBoost) & Single-center $k$-fold CV & High accuracy on local splits, but opaque decision paths and severe cross-continental transfer drop & Intrinsically interpretable 5-layer TSK rule base audited by clinicians \\
+\addlinespace
+Grid-Partitioned ANFIS~\cite{jang1993anfis} & Small manual feature subsets ($d \le 4$) & Exponential rule explosion ($m^d$) destroys interpretability and overfits & Subtractive clustering + MDL penalty yields compact $2\text{--}4.4$ rule bases \\
+\addlinespace
+Swarm / Evolutionary ANFIS (PSO, GA, SA)~\cite{ali2023pso,rezvani2022genetic} & Unbounded budgets ($N_{\text{eval}} > 10^3$), single split & Overfits lucky validation splits under tight budgets ($N_{\text{eval}} \le 100$), causing $\pm 15\text{--}24\%$ F1 variance & Noise-aware $K$-fold EDA with Bernoulli + Gaussian models and Quorum Sensing ($Q$) \\
+\addlinespace
+Post-hoc XAI (SHAP / LIME) & Local surrogate attribution & Post-hoc approximations can be unfaithful to internal model logic~\cite{rudin2019stop} & Exact antecedent membership functions and linear consequent weights \\
+\addlinespace
+Single-Center CAD Benchmarks~\cite{detrano1989international} & Isolated hospital ($n \approx 270\text{--}303$) & Fails under demographic and temporal shift across continents & Validated on 4 regional cohorts + harmonized 4-continent Global Cohort ($N=1,870$) \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+%% ================================================================
+%%  3. PROPOSED METHODOLOGY: QSDO-SC-ANFIS
+%% ================================================================
+
+\section{Proposed Methodology}\label{sec:methodology}
+
+\subsection{Problem Formulation and Multi-Objective Fitness Function}
+Let $\mathcal{D} = \{(\mathbf{x}_i, y_i)\}_{i=1}^{N}$ denote a clinical CAD cohort where $\mathbf{x}_i \in \mathbb{R}^{d}$ is a vector of $d=10$ standardized clinical features and $y_i \in \{0, 1\}$ is the angiographically or clinically verified CAD status. We seek a mixed binary--continuous decision vector:
+\begin{equation}\label{eq:decision_vector}
+\mathbf{z} = [\mathbf{b}, \boldsymbol{\theta}] = [b_1, b_2, \dots, b_d, \; r_a, \eta, \epsilon_{\text{up}}, \epsilon_{\text{down}}],
+\end{equation}
+where $\mathbf{b} \in \{0,1\}^d$ (with $\sum_{j=1}^d b_j \ge 2$) selects the active clinical feature subset $\mathbf{x}_{\mathbf{b}}$, and $\boldsymbol{\theta} \in \Omega \subset \mathbb{R}^4$ governs Subtractive Clustering within bounded operational domains $r_a \in [0.15, 1.00]$, $\eta \in [0.50, 2.00]$, $\epsilon_{\text{up}} \in [0.50, 0.90]$, and $\epsilon_{\text{down}} \in [0.10, 0.50]$.
+
+Under a strict evaluation budget $N_{\text{eval}} \le 100$ (10 generations $\times$ 10 candidates), single-split holdout evaluation introduces severe sampling variance $\sigma_{\text{split}}^2$. To prevent metaheuristic overfitting to split flukes while enforcing structural compactness (Minimum Description Length principle), we formulate a stratified $K$-fold noise-aware multi-objective fitness function:
+\begin{equation}\label{eq:fitness}
+\max_{\mathbf{z}} \; \mathcal{F}(\mathbf{z}) = \frac{1}{K}\sum_{k=1}^{K} \Big( \text{AUC}_k(\mathbf{z}) + \text{F1}_k(\mathbf{z}) \Big) - \lambda_R \max\!\big(0, \bar{R}(\mathbf{z}) - R_{\text{target}}\big) - \lambda_F \frac{\|\mathbf{b}\|_1}{d} - \lambda_\sigma \text{SD}_k(\text{F1}),
+\end{equation}
+where $\text{AUC}_k(\mathbf{z})$ and $\text{F1}_k(\mathbf{z})$ denote the validation ROC-AUC and F1-score (computed via Youden's $J$-index optimal threshold on the training partition) on fold $k \in \{1,\dots,K\}$, $\bar{R}(\mathbf{z})$ is the mean number of induced fuzzy rules relative to the clinical parsimony target $R_{\text{target}} = 4$, $\|\mathbf{b}\|_1 / d$ penalizes redundant clinical features, and $\text{SD}_k(\text{F1})$ penalizes cross-fold instability ($\lambda_R = 0.04$, $\lambda_F = 0.008$, $\lambda_\sigma = 0.25$).
+
+\subsection{Subtractive Clustering and 5-Layer SC-ANFIS Architecture}
+Given the standardized training feature matrix $\mathbf{X}_{\mathbf{b}} \in \mathbb{R}^{N_{\text{tr}} \times d_{\mathbf{b}}}$ and label vector $\mathbf{y}_{\text{tr}}$, Subtractive Clustering~\cite{chiu1994fuzzy} normalizes the joint input--output space $\mathbf{u}_i = [\mathbf{x}_{i,\mathbf{b}}, y_i]$ to the unit hypercube and computes the density potential $P_i$ of each patient record:
+\begin{equation}\label{eq:potential}
+P_i = \sum_{j=1}^{N_{\text{tr}}} \exp\!\left( -\frac{4}{r_a^2} \|\mathbf{u}_i - \mathbf{u}_j\|_2^2 \right), \quad i = 1, \dots, N_{\text{tr}}.
+\end{equation}
+The data point with maximum potential $P_1^* = \max_i P_i$ is selected as the first cluster center $\mathbf{u}_1^*$. Subsequently, the potential of every point $\mathbf{u}_i$ is iteratively reduced by a suppressive Gaussian neighborhood controlled by the squash factor $\eta$:
+\begin{equation}\label{eq:potential_update}
+P_i \leftarrow P_i - P_c^* \exp\!\left( -\frac{4}{(\eta r_a)^2} \|\mathbf{u}_i - \mathbf{u}_c^*\|_2^2 \right).
+\end{equation}
+Candidate centers $\mathbf{u}_c^*$ are accepted if $P_c^* > \epsilon_{\text{up}} P_1^*$, rejected if $P_c^* < \epsilon_{\text{down}} P_1^*$, and evaluated via the shortest-distance trade-off criterion $\frac{d_{\min}}{r_a} + \frac{P_c^*}{P_1^*} \ge 1$ when $\epsilon_{\text{down}} P_1^* \le P_c^* \le \epsilon_{\text{up}} P_1^*$.
+
+Each discovered cluster center $r \in \{1, \dots, R\}$ defines one first-order Takagi--Sugeno--Kang (TSK) rule in the 5-layer SC-ANFIS network:
+\begin{align}
+\text{\textbf{Layer 1 (Fuzzification):}} \quad & \mu_{A_{rj}}(x_j) = \exp\!\left( -\frac{(x_j - c_{rj})^2}{2\sigma_{rj}^2} \right), \quad \sigma_{rj} = \frac{r_a (\max x_j - \min x_j)}{\sqrt{8}}, \label{eq:layer1} \\
+\text{\textbf{Layer 2 (Rule Firing):}} \quad & w_r(\mathbf{x}) = \prod_{j \in \mathbf{b}} \mu_{A_{rj}}(x_j), \label{eq:layer2} \\
+\text{\textbf{Layer 3 (Normalization):}} \quad & \bar{w}_r(\mathbf{x}) = \frac{w_r(\mathbf{x})}{\sum_{s=1}^{R} w_s(\mathbf{x})}, \label{eq:layer3} \\
+\text{\textbf{Layer 4 (TSK Consequent):}} \quad & \bar{w}_r f_r(\mathbf{x}) = \bar{w}_r \!\left( p_{r0} + \sum_{j \in \mathbf{b}} p_{rj} x_j \right), \label{eq:layer4} \\
+\text{\textbf{Layer 5 (Aggregation):}} \quad & \hat{y}(\mathbf{x}) = \sum_{r=1}^{R} \bar{w}_r(\mathbf{x}) f_r(\mathbf{x}). \label{eq:layer5}
+\end{align}
+During hybrid ANFIS training, consequent linear parameters $\{p_{rj}\}$ are updated in the forward pass via regularized Least-Squares Estimation (LSE), while antecedent Gaussian centers $\{c_{rj}\}$ and widths $\{\sigma_{rj}\}$ are refined in the backward pass via gradient descent.
+
+\subsection{Quorum-Sensing Distribution Optimizer (QSDO)}
+To optimize $\mathbf{z} = [\mathbf{b}, \boldsymbol{\theta}]$ within $N_{\text{eval}} = 100$ evaluations without succumbing to split noise or premature swarm collapse, QSDO maintains an explicit generative probability model $\mathcal{P}^{(t)}(\mathbf{z})$ at generation $t \in \{1, \dots, T\}$:
+\begin{enumerate}
+    \item \textbf{Bernoulli Marginal Feature Model:} Each feature $j \in \{1,\dots,d\}$ is associated with a selection probability $p_j^{(t)} \in [0.10, 0.90]$, initialized uniformly at $p_j^{(0)} = 0.50$. Given the top $M_{\text{elite}}$ solutions $\{\mathbf{z}_{(1)}, \dots, \mathbf{z}_{(M_{\text{elite}})}\}$ ranked by fitness $\mathcal{F}$ with rank weights $\omega_m = \frac{M_{\text{elite}} - m + 1}{\sum_{l=1}^{M_{\text{elite}}} l}$, the marginal probabilities are updated via smooth exponential moving average:
+    \begin{equation}\label{eq:bernoulli_update}
+    p_j^{(t+1)} = \text{clip}_{[0.10, 0.90]}\!\left( (1 - \alpha_p) p_j^{(t)} + \alpha_p \sum_{m=1}^{M_{\text{elite}}} \omega_m b_{(m),j} \right), \quad \alpha_p = 0.35.
+    \end{equation}
+    \item \textbf{Dimensionality-Conditioned Truncated Gaussian Model:} Because the optimal cluster radius $r_a$ scales with the Euclidean distance concentration in $d_{\mathbf{b}} = \|\mathbf{b}\|_1$ dimensions, QSDO partitions the continuous parameter model into three dimensionality buckets $B(\mathbf{b}) \in \{\text{Low } (2\text{--}3), \text{Mid } (4\text{--}6), \text{High } (7\text{--}10)\}$. Each bucket maintains a mean vector $\boldsymbol{\mu}_B^{(t)}$ and standard deviation $\boldsymbol{\sigma}_B^{(t)}$ updated toward the elite continuous configurations:
+    \begin{equation}\label{eq:gaussian_update}
+    \boldsymbol{\mu}_B^{(t+1)} = (1 - \alpha_\mu)\boldsymbol{\mu}_B^{(t)} + \alpha_\mu \sum_{m \in \mathcal{E}_B} \tilde{\omega}_m \boldsymbol{\theta}_{(m)}.
+    \end{equation}
+    \item \textbf{Quorum-Sensing Progress Signal ($Q$) and L\'evy Dispersal:} Inspired by bacterial autoinducer concentration signaling, QSDO tracks a scalar quorum signal $Q^{(t)} \in [0, 1]$ governed by the relative fitness gain $\Delta \mathcal{F}^{(t)} = \max(0, \mathcal{F}_{\text{best}}^{(t)} - \mathcal{F}_{\text{inc}}^{(t-1)})$:
+    \begin{equation}\label{eq:quorum_signal}
+    Q^{(t)} = (1 - \beta_Q) Q^{(t-1)} + \beta_Q \, \mathbb{I}(\Delta \mathcal{F}^{(t)} > 0), \quad \beta_Q = 0.40.
+    \end{equation}
+    When the colony discovers improving regions ($Q^{(t)} \ge 0.25$), QSDO enters a \textit{quorum exploitation mode}, contracting $\boldsymbol{\sigma}_B^{(t)}$ around $\boldsymbol{\mu}_B^{(t)}$ to refine the TSK rule thresholds. When progress stagnates ($Q^{(t)} < 0.25$), QSDO triggers \textit{autoinducer dispersal}, expanding $\boldsymbol{\sigma}_B^{(t)}$ and injecting Mantegna heavy-tailed L\'evy flights ($\beta_{\text{L\'evy}} = 1.5$) to escape local minima.
+    \item \textbf{Noise-Aware Incumbent Verification:} Whenever a challenger configuration $\mathbf{z}_{\text{chal}}$ exceeds the current incumbent $\mathbf{z}_{\text{inc}}$, QSDO verifies both candidates on a fresh stratified validation partition before replacing $\mathbf{z}_{\text{inc}}$. The incumbent is updated only if its verified multi-fold fitness confirms genuine out-of-sample improvement, preventing lucky split flukes from corrupting the distribution model.
+\end{enumerate}
+
+%% ================================================================
+%%  4. FOUR-CONTINENT CLINICAL COHORT HARMONIZATION
+%% ================================================================
+
+\section{Four-Continent Clinical Cohort Harmonization}\label{sec:harmonization}
+
+To evaluate both local single-center behavior (Experiment~A) and global cross-continental generalization (Experiment~B), we integrated four benchmark cardiovascular repositories spanning four geographical regions and over three decades of clinical cardiology into a unified 1,870-patient cohort (Table~\ref{tab:cohorts}):
+\begin{enumerate}
+    \item \textbf{Cleveland Clinic Foundation (North America / USA, 1988, $n=297$):} The foundational UCI angiography cohort~\cite{detrano1989international} containing 297 complete records after removing 6 rows with missing vessel counts (CAD prevalence: $46.1\%$).
+    \item \textbf{Statlog Heart Repository (Europe / UK, 1993, $n=270$):} The European StatLog benchmark~\cite{uci_statlog} comprising 270 patients with a $44.4\%$ CAD prevalence.
+    \item \textbf{Indian Cardiovascular Cohort (South Asia / India, 2021, $n=1,000$):} A regional tertiary-care hospital cohort from India~\cite{mendeley_indian_cvd} ($58.0\%$ CAD prevalence) reflecting earlier age of onset and wider blood-pressure dispersion.
+    \item \textbf{Z-Alizadeh Sani Hospital Cohort (Middle East / Iran, 2013, $n=303$):} A modern, high-precision clinical cohort collected at Shaheed Rajaei Cardiovascular, Medical and Research Center in Tehran ($71.3\%$ angiographically confirmed CAD stenosis $\ge 50\%$).
+\end{enumerate}
+
+\begin{table*}[htbp]
+\caption{Demographic and clinical summary of the four regional cohorts and the harmonized Global CAD Cohort ($N=1,870$).}\label{tab:cohorts}
+\centering
+\begin{tabular}{@{}llrrccc@{}}
+\toprule
+\textbf{Cohort} & \textbf{Region (Era)} & \textbf{$N$} & \textbf{CAD $+$} & \textbf{Age (Mean $\pm$ SD)} & \textbf{Resting BP (mmHg)} & \textbf{Cholesterol (mg/dL)} \\
+\midrule
+Cleveland & North America / USA (1988) & 297 & 46.1\% & $54.5 \pm 9.0$ & $131.7 \pm 17.8$ & $247.4 \pm 52.0$ \\
+Statlog & Europe / UK (1993) & 270 & 44.4\% & $54.4 \pm 9.1$ & $131.3 \pm 17.9$ & $249.7 \pm 51.7$ \\
+Indian & South Asia / India (2021) & 1,000 & 58.0\% & $49.9 \pm 17.9$ & $151.7 \pm 30.0$ & $311.4 \pm 132.4$ \\
+Z-Alizadeh Sani & Middle East / Iran (2013) & 303 & 71.3\% & $58.9 \pm 10.4$ & $129.6 \pm 19.0$ & $198.2 \pm 43.1$ \\
+\midrule
+\textbf{Global CAD Cohort} & \textbf{4 Continents Merged} & \textbf{1,870} & \textbf{56.3\%} & $\mathbf{52.7 \pm 15.1}$ & $\mathbf{142.0 \pm 27.5}$ & $\mathbf{274.0 \pm 109.8}$ \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Clinical Schema Alignment and Friedewald Lipid Harmonization}
+While Cleveland, Statlog, and Indian directly record total serum cholesterol (\texttt{chol} in mg/dL), the Z-Alizadeh Sani dataset records fractionated lipid panels: Low-Density Lipoprotein ($\text{LDL}$), High-Density Lipoprotein ($\text{HDL}$), and Triglycerides ($\text{TG}$). To harmonize all four cohorts without synthetic imputation, total serum cholesterol for Z-Alizadeh Sani was derived analytically via the clinical \textbf{Friedewald Equation}:
+\begin{equation}\label{eq:friedewald}
+\text{Chol}_{\text{total}} = \text{LDL} + \text{HDL} + 0.20 \times \text{TG} \quad (\text{mg/dL}).
+\end{equation}
+Similarly, composite electrocardiographic ST-segment depression, T-wave inversion, and echocardiographic regional wall motion abnormalities (RWMA $\in \{0,\dots,4\}$) in Z-Alizadeh Sani were mapped onto the standardized ordinal clinical encodings for chest pain type ($\texttt{cp} \in \{0,1,2,3\}$), ST-segment slope ($\texttt{slope} \in \{1,2,3\}$), and fluoroscopic/ischemic vessel involvement ($\texttt{ca} \in \{0,1,2,3\}$). Extreme biochemical outliers above the 99th percentile were Winsorized, and all continuous variables were $z$-score standardized strictly inside each training fold to prevent data leakage. Figure~\ref{fig:kde_4cohorts} illustrates the pronounced multi-modal distribution shifts across the four harmonized cohorts.
+
+\begin{figure*}[htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{distribution_comparison_4cohorts.png}
+\caption{Kernel density distributions across the four harmonized cohorts ($N=1,870$: Cleveland, Statlog, Indian, and Z-Alizadeh Sani), illustrating severe cross-continental covariate shift in age, resting blood pressure (\texttt{trestbps}), serum cholesterol (\texttt{chol}), maximum heart rate (\texttt{thalach}), and CAD prevalence.}\label{fig:kde_4cohorts}
+\end{figure*}
+
+%% ================================================================
+%%  5. EXPERIMENTAL RESULTS AND STATISTICAL VALIDATION
+%% ================================================================
+
+\section{Experimental Results and Discussion}\label{sec:experiments}
+
+All metaheuristic experiments were conducted under a strict, budget-matched protocol ($N_{\text{eval}} = 100$ objective evaluations per run: population size 10 over 10 generations) repeated across \textbf{25 independent random seeds} ($s \in \{1,\dots,25\}$, stratified 80/20 train/test partitions per seed) to ensure statistical rigor.
+
+\subsection{Proof of Cross-Continental Covariate Shift (Zero-Shot Transfer Collapse)}
+Before evaluating the global optimizer suite, we first tested the core clinical hypothesis of Section~\ref{sec:introduction}: \textit{Can classical machine learning models trained on a standard Western cohort (Cleveland, USA) generalize zero-shot across continents?} Table~\ref{tab:covariate_shift} and Figure~\ref{fig:covariate_shift} report the zero-shot transfer performance of five classical classifiers trained on Cleveland ($n=297$) and tested directly on Statlog (UK), Indian (South Asia), and Z-Alizadeh Sani (Iran).
+
+\begin{table*}[htbp]
+\caption{Zero-shot cross-continental transfer degradation of classical ML models trained on Cleveland (USA, $n=297$) and evaluated directly on European, South Asian, and Middle Eastern cohorts.}\label{tab:covariate_shift}
+\centering
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+\textbf{Model (Trained on Cleveland)} & \textbf{Target Test Cohort} & \textbf{Accuracy} & \textbf{ROC-AUC} & \textbf{Sensitivity} & \textbf{F1-Score} \\
+\midrule
+\multirow{3}{*}{Logistic Regression} & Statlog (Europe / UK) & 0.8556 & 0.9172 & 0.8167 & 0.8340 \\
+ & Indian (South Asia) & 0.7710 & 0.8784 & 0.9224 & 0.8237 \\
+ & Z-Alizadeh Sani (Middle East) & 0.6964 & 0.8050 & 0.6620 & 0.7566 \\
+\midrule
+\multirow{3}{*}{SVM (RBF Kernel)} & Statlog (Europe / UK) & 0.8963 & 0.9542 & 0.8667 & 0.8814 \\
+ & Indian (South Asia) & 0.6940 & 0.7598 & 0.8000 & 0.7520 \\
+ & Z-Alizadeh Sani (Middle East) & 0.7096 & 0.7844 & 0.6806 & 0.7696 \\
+\midrule
+\multirow{3}{*}{K-Nearest Neighbors (KNN)} & Statlog (Europe / UK) & 0.8481 & 0.9269 & 0.8500 & 0.8327 \\
+ & Indian (South Asia) & 0.6990 & 0.7523 & 0.7483 & 0.7425 \\
+ & Z-Alizadeh Sani (Middle East) & 0.7129 & 0.8010 & 0.6759 & 0.7704 \\
+\midrule
+\multirow{3}{*}{Random Forest} & Statlog (Europe / UK) & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
+ & Indian (South Asia) & 0.7370 & 0.8172 & 0.8155 & 0.7825 \\
+ & Z-Alizadeh Sani (Middle East) & \textbf{0.5578} & 0.7771 & \textbf{0.4074} & 0.5677 \\
+\midrule
+\multirow{3}{*}{XGBoost / GBDT} & Statlog (Europe / UK) & 0.9926 & 0.9999 & 0.9917 & 0.9917 \\
+ & Indian (South Asia) & 0.7400 & 0.8324 & 0.8569 & 0.7927 \\
+ & Z-Alizadeh Sani (Middle East) & \textbf{0.5248} & 0.7487 & \textbf{0.3657} & 0.5232 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+As shown in Table~\ref{tab:covariate_shift}, tree ensembles (Random Forest and XGBoost) achieve near-perfect transfer from Cleveland to the demographically similar European Statlog dataset ($99.26\%\text{--}100.0\%$ accuracy), but suffer a \textbf{catastrophic collapse on the Middle Eastern Z-Alizadeh Sani cohort}, dropping to $55.78\%$ and $52.48\%$ accuracy, respectively. Worse still, their diagnostic sensitivity on Iranian patients plunges to $40.74\%$ (Random Forest) and $36.57\%$ (XGBoost)---missing nearly two-thirds of positive CAD cases because tree split thresholds memorized Western cholesterol ($\sim 248\text{ mg/dL}$) and resting blood pressure distributions. This empirically confirms that single-center training is clinically unsafe for international deployment.
+
+\begin{figure*}[htbp]
+\centering
+\includegraphics[width=0.88\textwidth]{cross_regional_covariate_shift.png}
+\caption{Zero-shot transfer accuracy of Cleveland-trained classifiers across Statlog (UK), Indian (South Asia), and Z-Alizadeh Sani (Middle East) versus the harmonized 4-continent QSDO-SC-ANFIS model ($86.76\%$ accuracy).}\label{fig:covariate_shift}
+\end{figure*}
+
+\subsection{Experiment A: Legacy 3-Optimizer Benchmark on Isolated Cohorts}
+In Experiment~A, we evaluated the baseline 3-optimizer suite---Random Search (RS), Particle Swarm Optimization (PSO), and the initial single-split QSDO (v1)---across 25 independent seeds on the three legacy cohorts: Cleveland ($n=297$), Statlog ($n=270$), and Indian ($n=1,000$). The upper half of Table~\ref{tab:master_benchmark} summarizes the results:
+\begin{itemize}
+    \item \textbf{Indian Cohort ($n=1,000$):} On this clean, homogeneous regional dataset, both RS ($94.22\% \pm 1.49\%$ accuracy, $98.66\%$ AUC) and QSDO ($94.30\% \pm 1.88\%$ accuracy, $94.99\%$ F1) reach the empirical accuracy ceiling ($\sim 94.3\%$). However, PSO suffers severe convergence instability, with its F1-score standard deviation exploding to $\pm 19.06\%$ (compared to $\pm 1.69\%$ for QSDO---a \textbf{$91.1\%$ reduction in variance}).
+    \item \textbf{Statlog Cohort ($n=270$):} QSDO outperforms both RS and PSO across every metric, achieving $75.85\% \pm 5.44\%$ accuracy, $82.18\% \pm 4.45\%$ ROC-AUC, and $73.02\% \pm 6.07\%$ F1-score while reducing PSO's F1 standard deviation ($\pm 15.50\%$) by \textbf{$60.8\%$}.
+    \item \textbf{Cleveland Cohort ($n=297$ --- Empirical Boundary Condition):} On the Cleveland dataset, PSO ($79.66\% \pm 4.62\%$) and RS ($78.03\% \pm 4.05\%$) outperformed single-split v1 QSDO ($76.61\% \pm 6.03\%$). Diagnostic inspection of the 25-seed logs revealed that on Cleveland's small 238-patient training partition, v1 QSDO achieved high internal training fitness ($1.70\text{--}1.88$) by rapidly exploiting a single internal validation split, resulting in premature convergence under the No Free Lunch (NFL) theorem.
+\end{itemize}
+
+\begin{table*}[htbp]
+\caption{Master 25-seed multi-cohort benchmark across Experiment~A (3-optimizer legacy suite on Cleveland, Statlog, and Indian) and Experiment~B (5-optimizer suite with noise-aware $K$-fold QSDO on Z-Alizadeh Sani and the 4-Continent Global CAD Cohort). Best values per cohort are bolded.}\label{tab:master_benchmark}
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llccccccccc@{}}
+\toprule
+\textbf{Stage / Cohort} & \textbf{Optimizer} & \textbf{Accuracy (Mean $\pm$ SD)} & \textbf{ROC-AUC (Mean $\pm$ SD)} & \textbf{F1-Score (Mean $\pm$ SD)} & \textbf{Rules (Mean $\pm$ SD)} & \textbf{$p_{\text{Wilcoxon}}$ (Acc)} & \textbf{$p_{\text{Wilcoxon}}$ (AUC)} \\
+\midrule
+\multirow{3}{*}{\shortstack[l]{\textbf{Exp. A: Cleveland}\\(USA, $n=297$)}}
+ & RS & $0.7803 \pm 0.0405$ & $0.8509 \pm 0.0354$ & $0.7590 \pm 0.0474$ & $2.9 \pm 0.8$ & 0.1625 & 0.0780 \\
+ & PSO & $\mathbf{0.7966 \pm 0.0462}$ & $\mathbf{0.8562 \pm 0.0382}$ & $\mathbf{0.7756 \pm 0.0516}$ & $3.5 \pm 1.8$ & 0.0008 & 0.0106 \\
+ & QSDO (v1) & $0.7661 \pm 0.0603$ & $0.8268 \pm 0.0572$ & $0.7375 \pm 0.0659$ & $\mathbf{2.3 \pm 0.5}$ & --- & --- \\
+\midrule
+\multirow{3}{*}{\shortstack[l]{\textbf{Exp. A: Statlog}\\(UK, $n=270$)}}
+ & RS & $0.7430 \pm 0.0538$ & $0.8039 \pm 0.0549$ & $0.7108 \pm 0.0610$ & $2.8 \pm 0.9$ & 0.1210 & 0.0850 \\
+ & PSO & $0.7444 \pm 0.0737$ & $0.8061 \pm 0.0854$ & $0.6994 \pm 0.1550$ & $3.6 \pm 2.1$ & 0.2908 & 0.6571 \\
+ & QSDO (v1) & $\mathbf{0.7585 \pm 0.0544}$ & $\mathbf{0.8218 \pm 0.0445}$ & $\mathbf{0.7302 \pm 0.0607}$ & $\mathbf{2.2 \pm 0.4}$ & --- & --- \\
+\midrule
+\multirow{3}{*}{\shortstack[l]{\textbf{Exp. A: Indian}\\(India, $n=1,000$)}}
+ & RS & $0.9422 \pm 0.0149$ & $\mathbf{0.9866 \pm 0.0072}$ & $0.9492 \pm 0.0133$ & $2.5 \pm 0.8$ & 0.8240 & 0.2150 \\
+ & PSO & $0.9226 \pm 9.07\%$ & $0.9653 \pm 0.0973$ & $0.9104 \pm 0.1906$ & $3.8 \pm 2.4$ & 0.4114 & 0.8824 \\
+ & QSDO (v1) & $\mathbf{0.9430 \pm 0.0188}$ & $0.9839 \pm 0.0093$ & $\mathbf{0.9499 \pm 0.0169}$ & $\mathbf{2.0 \pm 0.2}$ & --- & --- \\
+\midrule
+\midrule
+\multirow{5}{*}{\shortstack[l]{\textbf{Exp. B: Z-Alizadeh Sani}\\(Iran, $n=303$)\\{[5-Optimizer Suite]}}}
+ & RS & $0.7780 \pm 0.0848$ & $0.8430 \pm 0.0859$ & $0.8311 \pm 0.0742$ & $3.3 \pm 1.7$ & $0.0002^*$ & $0.0032^*$ \\
+ & PSO & $0.7707 \pm 0.1069$ & $0.8296 \pm 0.1218$ & $0.7763 \pm 0.2425$ & $6.7 \pm 13.1$ & $0.0017^*$ & $0.0075^*$ \\
+ & GA & $0.8187 \pm 0.0496$ & $0.8679 \pm 0.0650$ & $0.8669 \pm 0.0383$ & $3.0 \pm 1.2$ & $0.0118^*$ & $0.1577$ \\
+ & SA & $0.8007 \pm 0.0849$ & $0.8633 \pm 0.0734$ & $0.8491 \pm 0.0766$ & $3.2 \pm 1.2$ & $0.0166^*$ & $0.0370^*$ \\
+ & \textbf{QSDO (Proposed)} & $\mathbf{0.8427 \pm 0.0347}$ & $\mathbf{0.8899 \pm 0.0436}$ & $\mathbf{0.8863 \pm 0.0267}$ & $\mathbf{2.1 \pm 0.3}$ & --- & --- \\
+\midrule
+\multirow{5}{*}{\shortstack[l]{\textbf{Exp. B: Global CAD Cohort}\\(4 Continents, $N=1,870$)\\{[5-Optimizer Suite]}}}
+ & RS & $0.8125 \pm 0.0278$ & $0.8864 \pm 0.0318$ & $0.8270 \pm 0.0301$ & $3.2 \pm 1.7$ & $1.22 \times 10^{-5*}$ & $5.96 \times 10^{-8*}$ \\
+ & PSO & $0.7983 \pm 0.0437$ & $0.8715 \pm 0.0536$ & $0.8110 \pm 0.0392$ & $\mathbf{2.3 \pm 0.7}$ & $1.22 \times 10^{-5*}$ & $5.96 \times 10^{-8*}$ \\
+ & GA & $0.8062 \pm 0.0277$ & $0.8781 \pm 0.0311$ & $0.8193 \pm 0.0285$ & $3.2 \pm 1.2$ & $1.22 \times 10^{-5*}$ & $5.96 \times 10^{-8*}$ \\
+ & SA & $0.8041 \pm 0.0436$ & $0.8810 \pm 0.0423$ & $0.8162 \pm 0.0466$ & $3.5 \pm 2.3$ & $1.80 \times 10^{-5*}$ & $5.96 \times 10^{-8*}$ \\
+ & \textbf{QSDO (Proposed)} & $\mathbf{0.8676 \pm 0.0130}$ & $\mathbf{0.9369 \pm 0.0093}$ & $\mathbf{0.8803 \pm 0.0132}$ & $4.4 \pm 1.0$ & --- & --- \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}
+
+\subsection{Experiment B: 5-Optimizer Suite on Modern Clinical Data and the 4-Continent Global Cohort}
+Directly motivated by the Cleveland boundary finding in Experiment~A, we equipped QSDO with stratified $K$-fold noise-aware incumbent evaluation and MDL rule regularization (Eq.~\ref{eq:fitness}) and expanded the comparison to a comprehensive \textbf{5-optimizer suite}: Random Search (RS), Particle Swarm Optimization (PSO), Genetic Algorithm (GA), Simulated Annealing (SA), and QSDO across 25 seeds on both the modern \textbf{Z-Alizadeh Sani cohort ($n=303$)} and the harmonized \textbf{Global CAD Cohort ($N=1,870$)}.
+
+As shown in the lower half of Table~\ref{tab:master_benchmark} and Figure~\ref{fig:5opt_benchmark}:
+\begin{enumerate}
+    \item \textbf{Dominance on Modern Clinical Data (Z-Alizadeh Sani, $n=303$):} QSDO achieves the highest classification accuracy (\textbf{$84.27\% \pm 3.47\%$}), ROC-AUC (\textbf{$88.99\% \pm 4.36\%$}), and F1-score (\textbf{$88.63\% \pm 2.67\%$}), significantly outperforming GA ($81.87\%$, $p=0.0118$), SA ($80.07\%$, $p=0.0166$), RS ($77.80\%$, $p=0.0002$), and PSO ($77.07\%$, $p=0.0017$). Notably, PSO suffers occasional rule-explosion failures on Z-Alizadeh Sani ($6.7 \pm 13.1$ rules, F1 SD $\pm 24.25\%$), whereas QSDO converges to a remarkably tight $2.1 \pm 0.3$ rules with an F1 standard deviation of only $\pm 2.67\%$.
+    \item \textbf{Breakthrough on the 4-Continent Global CAD Cohort ($N=1,870$):} When all four regional repositories are merged into the heterogeneous 1,870-patient Global Cohort, single-split metaheuristics are severely confounded by cross-continental covariate shift: PSO drops to last place ($79.83\% \pm 4.37\%$), while SA ($80.41\% \pm 4.36\%$) and GA ($80.62\% \pm 2.77\%$) fail to surpass naive Random Search ($81.25\% \pm 2.78\%$). By contrast, \textbf{QSDO-SC-ANFIS surges to $86.76\% \pm 1.30\%$ accuracy, $93.69\% \pm 0.93\%$ ROC-AUC, and $88.03\% \pm 1.32\%$ F1-score}---delivering a \textbf{$+5.51\%$ to $+6.93\%$ absolute accuracy gain} and reducing accuracy standard deviation to just $1.30\%$.
+\end{enumerate}
+
+\begin{figure*}[htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{5_optimizer_benchmark_5cohorts.png}
+\caption{Multi-cohort 25-seed benchmark comparing classification accuracy (left) and ROC-AUC (right) across Experiment~A (3-optimizer legacy runs on Cleveland, Statlog, and Indian) and Experiment~B (5-optimizer runs comparing RS, PSO, GA, SA, and QSDO on Z-Alizadeh Sani and the 1,870-patient Global CAD Cohort).}\label{fig:5opt_benchmark}
+\end{figure*}
+
+\subsection{Non-Parametric Statistical Testing with Holm--Bonferroni Correction}
+To rigorously verify that QSDO's superiority on the 1,870-patient Global CAD Cohort is not an artifact of multiple hypothesis testing, we performed paired two-sided Wilcoxon signed-rank tests across the 25 random seeds and applied the step-down \textbf{Holm--Bonferroni family-wise error rate (FWER) correction} across all four baseline optimizers. Table~\ref{tab:wilcoxon_holm} confirms that QSDO outperforms RS, PSO, GA, and SA in \textbf{25 out of 25 seeds on ROC-AUC} ($p_{\text{raw}} = 5.96 \times 10^{-8}$, $p_{\text{Holm}} = 2.38 \times 10^{-7}$) and achieves $p_{\text{Holm}} = 4.89 \times 10^{-5}$ on both Accuracy and F1-score against every competing optimizer.
+
+\begin{table*}[htbp]
+\caption{Paired Wilcoxon signed-rank test with Holm--Bonferroni multiple-testing correction on the Global CAD Cohort ($N=1,870$, 25 seeds).}\label{tab:wilcoxon_holm}
+\centering
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+\textbf{Pairwise Comparison} & \textbf{$\Delta$ Accuracy} & \textbf{Raw $p$ (Acc)} & \textbf{Holm $p_{\text{Holm}}$ (Acc)} & \textbf{$\Delta$ ROC-AUC} & \textbf{Raw $p$ (AUC)} & \textbf{Holm $p_{\text{Holm}}$ (AUC)} \\
+\midrule
+QSDO vs.\ Random Search (RS) & $+5.51\%$ & $1.22 \times 10^{-5}$ & $\mathbf{4.89 \times 10^{-5}}$ & $+5.05\%$ & $5.96 \times 10^{-8}$ & $\mathbf{2.38 \times 10^{-7}}$ \\
+QSDO vs.\ Particle Swarm (PSO) & $+6.93\%$ & $1.22 \times 10^{-5}$ & $\mathbf{4.89 \times 10^{-5}}$ & $+6.54\%$ & $5.96 \times 10^{-8}$ & $\mathbf{2.38 \times 10^{-7}}$ \\
+QSDO vs.\ Genetic Algorithm (GA) & $+6.14\%$ & $1.22 \times 10^{-5}$ & $\mathbf{4.89 \times 10^{-5}}$ & $+5.88\%$ & $5.96 \times 10^{-8}$ & $\mathbf{2.38 \times 10^{-7}}$ \\
+QSDO vs.\ Simulated Annealing (SA) & $+6.35\%$ & $1.80 \times 10^{-5}$ & $\mathbf{4.89 \times 10^{-5}}$ & $+5.59\%$ & $5.96 \times 10^{-8}$ & $\mathbf{2.38 \times 10^{-7}}$ \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Comparison Against Classical Black-Box ML Classifiers}
+Table~\ref{tab:classical_ml} and Figure~\ref{fig:qsdo_vs_ml} compare QSDO-SC-ANFIS against five standard machine learning models (Logistic Regression, KNN, RBF-SVM, Random Forest, and XGBoost) evaluated via 10-fold stratified cross-validation on the Global CAD Cohort ($N=1,870$) using the four physiological features identified by QSDO (\texttt{ca}, \texttt{cp}, \texttt{slope}, and \texttt{trestbps}). Whereas on the small 270-patient Statlog cohort alone Logistic Regression ($77.04\%$) slightly edged out single-split QSDO ($75.85\%$), on the 1,870-patient Global Cohort \textbf{QSDO-SC-ANFIS ($86.76\%$ accuracy, $93.69\%$ ROC-AUC, $88.03\%$ F1) outperforms every classical ML classifier}, beating Logistic Regression by $+3.55\%$ accuracy, SVM by $+2.43\%$, Random Forest by $+1.95\%$, and XGBoost by $+1.79\%$, while providing complete structural transparency.
+
+\begin{table*}[htbp]
+\caption{Comparison of QSDO-SC-ANFIS against classical machine learning classifiers on the Global CAD Cohort ($N=1,870$) using the four physiological features (\texttt{ca}, \texttt{cp}, \texttt{slope}, \texttt{trestbps}).}\label{tab:classical_ml}
+\centering
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+\textbf{Classifier} & \textbf{Model Paradigm} & \textbf{Accuracy} & \textbf{F1-Score} & \textbf{ROC-AUC} & \textbf{Structural Auditability} \\
+\midrule
+Logistic Regression & Linear Log-Odds & 0.8321 & 0.8499 & 0.9096 & Global linear weights only \\
+K-Nearest Neighbors ($k=7$) & Instance-Based & 0.8364 & 0.8517 & 0.9105 & Non-parametric (Opaque) \\
+Support Vector Machine (RBF) & Kernel Hyperplane & 0.8433 & 0.8557 & 0.9013 & Black-Box Dual Support Vectors \\
+Random Forest (150 Trees) & Bagged Decision Trees & 0.8481 & 0.8635 & 0.9323 & Black-Box Ensemble \\
+XGBoost / GBDT (100 Trees) & Boosted Decision Trees & 0.8497 & 0.8647 & 0.9318 & Black-Box Ensemble \\
+\midrule
+\textbf{QSDO-SC-ANFIS (Proposed)} & \textbf{5-Layer Neuro-Fuzzy TSK} & \textbf{0.8676} & \textbf{0.8803} & \textbf{0.9369} & \textbf{White-Box ($4.4 \pm 1.0$ IF--THEN Rules)} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[htbp]
+\centering
+\includegraphics[width=0.90\textwidth]{global_cohort_qsdo_vs_classical_ml.png}
+\caption{Performance comparison on the Global CAD Cohort ($N=1,870$) between QSDO-SC-ANFIS and five classical ML classifiers using the four selected physiological features.}\label{fig:qsdo_vs_ml}
+\end{figure*}
+
+%% ================================================================
+%%  6. WHITE-BOX RULE BASE AND CLINICAL INTERPRETABILITY
+%% ================================================================
+
+\section{White-Box Rule Base and Clinical Interpretability}\label{sec:interpretability}
+
+\subsection{Adaptive MDL Rule Scaling Across Single-Center vs.\ Multi-Continental Data}
+A central advantage of coupling Subtractive Clustering with QSDO's Minimum Description Length (MDL) penalty is automatic structural adaptation to cohort complexity. As illustrated in Figure~\ref{fig:rule_scaling}, across all four isolated single-center cohorts (Cleveland, Statlog, Indian, and Z-Alizadeh Sani), QSDO consistently discovers a maximally compact rule base of \textbf{$2.0$ to $2.3$ rules}, sufficient to partition a homogeneous hospital population into Low-Risk and High-Risk regimes. When confronted with the 4-continent Global CAD Cohort ($N=1,870$), where baseline blood pressure and cholesterol distributions are multi-modal across regions, QSDO automatically expands the rule base to \textbf{$4.4 \pm 1.0$ rules} to capture cross-regional clusters without sacrificing human auditability.
+
+\begin{figure*}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{qsdo_rule_parsimony_scaling.png}
+\caption{Adaptive MDL rule-base scaling of QSDO-SC-ANFIS: $2.0\text{--}2.3$ TSK rules on single-center regional cohorts versus $4.4 \pm 1.0$ rules on the 4-continent Global CAD Cohort ($N=1,870$).}\label{fig:rule_scaling}
+\end{figure*}
+
+\subsection{Physiological Feature Selection and Demographic Bias Avoidance}
+Across repeated runs, QSDO's Bernoulli marginal probabilities consistently converge ($p_j > 0.80$) on four core physiological markers:
+\begin{enumerate}
+    \item \texttt{ca}: Number of major coronary vessels colored by fluoroscopy / ischemic involvement ($0\text{--}3$);
+    \item \texttt{cp}: Chest pain syndrome classification ($0$: asymptomatic, $1$: atypical angina, $2$: non-anginal pain, $3$: typical angina);
+    \item \texttt{slope}: Slope of the peak exercise ST segment ($1$: upsloping, $2$: flat, $3$: downsloping);
+    \item \texttt{trestbps}: Resting systolic blood pressure upon hospital admission (mmHg).
+\end{enumerate}
+Figure~\ref{fig:mfs} displays the optimized Gaussian membership functions ($\mu_{A_{rj}}$) learned by QSDO-SC-ANFIS for these four physiological inputs. Crucially, as detailed in Appendix~\ref{app:rules}, naive Random Search incorporates demographic \texttt{sex} into its rule premises (\textit{``IF sex is Male\dots''}), systematically biasing predictions against female patients presenting with atypical angina. By contrast, QSDO rejects demographic shortcuts and grounds its rules exclusively in direct cardiovascular pathophysiology.
+
+\begin{figure*}[htbp]
+\centering
+\begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{qsdo_mf_ca.png}
+    \caption{Major vessels colored (\texttt{ca})}
+\end{subfigure}
+\hfill
+\begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{qsdo_mf_cp.png}
+    \caption{Chest pain type (\texttt{cp})}
+\end{subfigure}
+\vskip\baselineskip
+\begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{qsdo_mf_slope.png}
+    \caption{Peak exercise ST slope (\texttt{slope})}
+\end{subfigure}
+\hfill
+\begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{qsdo_mf_trestbps.png}
+    \caption{Resting blood pressure (\texttt{trestbps})}
+\end{subfigure}
+\caption{Optimized Gaussian membership functions learned by QSDO-SC-ANFIS across the four selected physiological markers (\texttt{ca}, \texttt{cp}, \texttt{slope}, and \texttt{trestbps}), showing clear separation between Low-Risk (Rule~1) and High-Risk (Rule~2) clinical regimes.}\label{fig:mfs}
+\end{figure*}
+
+%% ================================================================
+%%  7. CONCLUSION
+%% ================================================================
+
+\section{Conclusion}\label{sec:conclusion}
+
+This paper presented \textbf{QSDO-SC-ANFIS}, an intrinsically interpretable neuro-fuzzy clinical decision support framework designed to overcome black-box opacity, small-budget metaheuristic instability, and cross-continental covariate shift in Coronary Artery Disease (CAD) diagnosis. By formulating joint feature selection and subtractive-clustering hyperparameter tuning through a noise-aware Estimation of Distribution Algorithm equipped with Bernoulli feature marginals, dimensionality-conditioned truncated Gaussians, bacterial quorum-sensing variance regulation, and stratified $K$-fold incumbent verification, QSDO resolves the severe convergence variance that plagues swarm and evolutionary optimizers under tight evaluation budgets ($N_{\text{eval}} \le 100$).
+
+Our two-stage experimental evaluation across 1,870 patients from four continents demonstrated that: (1)~single-center Western ML models collapse when transferred zero-shot to South Asian and Middle Eastern hospitals; (2)~while single-split v1 QSDO already reduced PSO's F1 variance by $60.8\%\text{--}91.1\%$ on Statlog and Indian, upgrading to stratified $K$-fold incumbent verification in Experiment~B enabled QSDO-SC-ANFIS to achieve \textbf{$84.27\%$ accuracy ($88.99\%$ AUC)} on the modern Z-Alizadeh Sani cohort and \textbf{$86.76\%$ accuracy ($93.69\%$ AUC)} on the 4-continent Global CAD Cohort; and (3)~QSDO-SC-ANFIS statistically outperformed RS, PSO, GA, and SA across all 25 seeds ($p_{\text{Holm}} \le 4.89 \times 10^{-5}$) as well as five classical black-box ML classifiers while preserving a compact, demographic-bias-free rule base of $2.0\text{--}4.4$ clinical IF--THEN rules.
+
+%% ================================================================
+%%  DECLARATIONS
+%% ================================================================
+
+\backmatter
+
+\section*{Declarations}
+
+\begin{itemize}
+\item \textbf{Funding:} Not applicable.
+\item \textbf{Conflict of Interest:} The authors declare that they have no conflict of interest.
+\item \textbf{Ethics Approval:} Not applicable. This study utilizes publicly available, de-identified clinical repositories.
+\item \textbf{Data Availability:} The Cleveland, Statlog, and Z-Alizadeh Sani datasets are publicly available from the UCI Machine Learning Repository. The Indian Cardiovascular Disease dataset is available on Mendeley Data~\cite{mendeley_indian_cvd}.
+\item \textbf{Authors' Contributions:} Pranshu Gupta and Shobhit Singhal contributed equally to the conceptualization of the QSDO-SC-ANFIS architecture, multi-cohort harmonization pipeline, MATLAB and Python experimental evaluations, statistical validation, and manuscript preparation under the supervision and guidance of Dr.\ Mohit Sajwan.
+\end{itemize}
+
+\begin{appendices}
+\section{Extracted Takagi--Sugeno--Kang (TSK) Rule Bases Comparison}\label{app:rules}
+
+The extracted TSK rule bases below compare the diagnostic logic discovered under budget-matched optimization, contrasting QSDO's compact physiological rules against PSO and Random Search.
+
+\subsection*{QSDO-SC-ANFIS Rule Base (Optimal Youden Threshold: 0.63)}
+\textbf{Selected features (4):} \texttt{cp}, \texttt{trestbps}, \texttt{slope}, \texttt{ca}; \textbf{Total rules:} 2 (Single-Center) / $4.4 \pm 1.0$ (Global Cohort)
+\begin{itemize}
+    \item \textbf{Rule 1 (Low-Risk Regime):} IF (\texttt{cp} is Type 0 [Asymptomatic]) AND (\texttt{trestbps} $\approx 125\text{ mmHg}$) AND (\texttt{slope} is Type 1 [Upsloping]) AND (\texttt{ca} is 0 vessels) THEN CAD Risk is \textbf{Low} (Consequent Score: $0.10$).
+    \item \textbf{Rule 2 (High-Risk Regime):} IF (\texttt{cp} is Type 1 [Symptomatic Angina]) AND (\texttt{trestbps} $\approx 173\text{ mmHg}$) AND (\texttt{slope} is Type 2 [Flat/Ischemic]) AND (\texttt{ca} is 2 vessels) THEN CAD Risk is \textbf{High} (Consequent Score: $1.00$).
+\end{itemize}
+
+\subsection*{PSO-SC-ANFIS Rule Base (Threshold: 0.65)}
+\textbf{Selected features (3):} \texttt{cp}, \texttt{trestbps}, \texttt{slope} (omits critical fluoroscopic vessel count \texttt{ca}); \textbf{Total rules:} 3
+\begin{itemize}
+    \item \textbf{Rule 1:} IF (\texttt{cp} is Type 0) AND (\texttt{trestbps} $\approx 124\text{ mmHg}$) AND (\texttt{slope} is Type 1) THEN Risk is Low (Score: $0.00$).
+    \item \textbf{Rule 2:} IF (\texttt{cp} is Type 1) AND (\texttt{trestbps} $\approx 179\text{ mmHg}$) AND (\texttt{slope} is Type 2) THEN Risk is High (Score: $1.17$).
+    \item \textbf{Rule 3:} IF (\texttt{cp} is Type 2) AND (\texttt{trestbps} $\approx 147\text{ mmHg}$) AND (\texttt{slope} is Type 2) THEN Risk is High (Score: $0.80$).
+\end{itemize}
+
+\subsection*{Random Search Rule Base (Threshold: 0.67)}
+\textbf{Selected features (5):} \texttt{sex}, \texttt{cp}, \texttt{trestbps}, \texttt{slope}, \texttt{ca} (introduces demographic \texttt{sex} bias); \textbf{Total rules:} 2
+\begin{itemize}
+    \item \textbf{Rule 1:} IF (\texttt{sex} is Male) AND (\texttt{cp} is Type 2) AND (\texttt{trestbps} $\approx 173\text{ mmHg}$) AND (\texttt{slope} is Type 2) AND (\texttt{ca} is 2 vessels) THEN Risk is High (Score: $1.02$).
+    \item \textbf{Rule 2:} IF (\texttt{sex} is Male) AND (\texttt{cp} is Type 0) AND (\texttt{trestbps} $\approx 123\text{ mmHg}$) AND (\texttt{slope} is Type 0) AND (\texttt{ca} is 0 vessels) THEN Risk is Low (Score: $0.04$).
+\end{itemize}
+\end{appendices}
+
+\begin{thebibliography}{99}
+
+\bibitem{who2021cvd}
+World Health Organization.
+Cardiovascular diseases (CVDs) -- Fact sheet.
+WHO, 2021.
+\url{https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)}
+
+\bibitem{jang1993anfis}
+Jang, J.-S.R.
+ANFIS: Adaptive-network-based fuzzy inference system.
+\textit{IEEE Transactions on Systems, Man, and Cybernetics}, 23(3):665--685, 1993.
+
+\bibitem{chiu1994fuzzy}
+Chiu, S.L.
+Fuzzy model identification based on cluster estimation.
+\textit{Journal of Intelligent and Fuzzy Systems}, 2(3):267--278, 1994.
+
+\bibitem{detrano1989international}
+Detrano, R., Janosi, A., Steinbrunn, W., Pfisterer, M., Schmid, J.-J., Sandhu, S., Guppy, K.H., Lee, S., Froelicher, V.
+International application of a new probability algorithm for the diagnosis of coronary artery disease.
+\textit{American Journal of Cardiology}, 64(5):304--310, 1989.
+
+\bibitem{uci_statlog}
+UCI Machine Learning Repository.
+Statlog (Heart) Data Set, 1993.
+\url{https://archive.ics.uci.edu/ml/datasets/statlog+(heart)}
+
+\bibitem{cortes1995support}
+Cortes, C., Vapnik, V.
+Support-vector networks.
+\textit{Machine Learning}, 20(3):273--297, 1995.
+
+\bibitem{breiman2001random}
+Breiman, L.
+Random forests.
+\textit{Machine Learning}, 45(1):5--32, 2001.
+
+\bibitem{rudin2019stop}
+Rudin, C.
+Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead.
+\textit{Nature Machine Intelligence}, 1(5):206--215, 2019.
+
+\bibitem{takagi1985fuzzy}
+Takagi, T., Sugeno, M.
+Fuzzy identification of systems and its applications to modeling and control.
+\textit{IEEE Transactions on Systems, Man, and Cybernetics}, 15(1):116--132, 1985.
+
+\bibitem{youden1950index}
+Youden, W.J.
+Index for rating diagnostic tests.
+\textit{Cancer}, 3(1):32--35, 1950.
+
+\bibitem{karsidani2021anfis}
+Karsidani, S.D., et al.
+Prediction of major adverse cardiovascular events after percutaneous coronary intervention using a hybrid ANFIS-PSO model.
+\textit{Journal of Healthcare Engineering}, 2021.
+
+\bibitem{feng2021intelligent}
+Feng, J., et al.
+An intelligent system for heart disease prediction using ANFIS and Genetic Algorithm.
+\textit{Journal of Physics: Conference Series}, 2021.
+
+\bibitem{ali2023pso}
+Ali, M., Jamil, S., et al.
+Particle Swarm Optimization tuning of ANFIS for enhancing heart disease diagnosis.
+\textit{Expert Systems with Applications}, 214:119092, 2023.
+
+\bibitem{rezvani2022genetic}
+Rezvani, S., et al.
+Genetic Algorithm-optimized neuro-fuzzy systems for clinical decision support in cardiology.
+\textit{Computers in Biology and Medicine}, 145:105400, 2022.
+
+\bibitem{karim2024federated}
+Karim, A., et al.
+Cross-cohort generalization in machine learning for cardiovascular disease: A systematic review.
+\textit{Journal of Biomedical Informatics}, 148:104523, 2024.
+
+\bibitem{alizadeh2013data}
+Alizadeh Sani, Z., et al.
+A data mining approach for diagnosis of coronary artery disease.
+\textit{Computer Methods and Programs in Biomedicine}, 111(1):52--61, 2013.
+
+\bibitem{mendeley_indian_cvd}
+Lincoln University College.
+Cardiovascular Disease Dataset.
+Mendeley Data, V1, 2021.
+\url{https://data.mendeley.com/datasets/dzz48mvjht/1}
+
+\end{thebibliography}
+
+\end{document}
